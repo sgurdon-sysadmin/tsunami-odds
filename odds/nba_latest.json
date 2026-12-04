@@ -1,119 +1,119 @@
 {
  "sport": "nba",
- "fetched_at": "2026-12-03T21:00:24.851043+00:00",
- "credits_remaining": "467",
+ "fetched_at": "2026-12-04T10:40:20.421610+00:00",
+ "credits_remaining": "457",
  "books": "draftkings,fanduel,betmgm,caesars,espnbet,fanatics",
  "prop_markets": "player_points,player_points_rebounds_assists",
  "games": [
   {
-   "id": "8710b631f69438db26a552b01d05929e",
+   "id": "9a5909940102f54ed4492ad19236373b",
    "sport_key": "basketball_nba",
    "sport_title": "NBA",
-   "commence_time": "2026-12-04T00:40:00Z",
-   "home_team": "Miami Heat",
-   "away_team": "Washington Wizards",
+   "commence_time": "2026-12-05T00:10:00Z",
+   "home_team": "Atlanta Hawks",
+   "away_team": "Philadelphia 76ers",
    "bookmakers": [
     {
-     "key": "fanduel",
-     "title": "FanDuel",
-     "last_update": "2026-12-03T20:59:55Z",
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-04T10:40:17Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-03T20:59:55Z",
+       "last_update": "2026-12-04T10:40:17Z",
        "outcomes": [
         {
-         "name": "Miami Heat",
-         "price": -450
+         "name": "Atlanta Hawks",
+         "price": -101
         },
         {
-         "name": "Washington Wizards",
-         "price": 350
+         "name": "Philadelphia 76ers",
+         "price": -117
         }
        ]
       },
       {
        "key": "spreads",
-       "last_update": "2026-12-03T20:59:55Z",
+       "last_update": "2026-12-04T10:40:17Z",
        "outcomes": [
         {
-         "name": "Miami Heat",
-         "price": -105,
-         "point": -10.5
+         "name": "Atlanta Hawks",
+         "price": -110,
+         "point": 1.5
         },
         {
-         "name": "Washington Wizards",
-         "price": -115,
-         "point": 10.5
+         "name": "Philadelphia 76ers",
+         "price": -110,
+         "point": -1.5
         }
        ]
       },
       {
        "key": "totals",
-       "last_update": "2026-12-03T20:59:55Z",
+       "last_update": "2026-12-04T10:40:17Z",
        "outcomes": [
         {
          "name": "Over",
-         "price": -105,
-         "point": 231.5
+         "price": -115,
+         "point": 226.5
         },
         {
          "name": "Under",
-         "price": -115,
-         "point": 231.5
+         "price": -105,
+         "point": 226.5
         }
        ]
       }
      ]
     },
     {
-     "key": "draftkings",
-     "title": "DraftKings",
-     "last_update": "2026-12-03T20:59:25Z",
+     "key": "fanduel",
+     "title": "FanDuel",
+     "last_update": "2026-12-04T10:39:13Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-03T20:59:25Z",
+       "last_update": "2026-12-04T10:39:13Z",
        "outcomes": [
         {
-         "name": "Miami Heat",
-         "price": -449
+         "name": "Atlanta Hawks",
+         "price": -102
         },
         {
-         "name": "Washington Wizards",
-         "price": 348
+         "name": "Philadelphia 76ers",
+         "price": -116
         }
        ]
       },
       {
        "key": "spreads",
-       "last_update": "2026-12-03T20:59:25Z",
+       "last_update": "2026-12-04T10:39:13Z",
        "outcomes": [
         {
-         "name": "Miami Heat",
-         "price": -110,
-         "point": -10.5
+         "name": "Atlanta Hawks",
+         "price": -115,
+         "point": 1.5
         },
         {
-         "name": "Washington Wizards",
-         "price": -110,
-         "point": 10.5
+         "name": "Philadelphia 76ers",
+         "price": -105,
+         "point": -1.5
         }
        ]
       },
       {
        "key": "totals",
-       "last_update": "2026-12-03T20:59:25Z",
+       "last_update": "2026-12-04T10:39:13Z",
        "outcomes": [
         {
          "name": "Over",
-         "price": -111,
-         "point": 231.5
+         "price": -105,
+         "point": 227.5
         },
         {
          "name": "Under",
-         "price": -109,
-         "point": 231.5
+         "price": -115,
+         "point": 227.5
         }
        ]
       }
@@ -122,51 +122,51 @@
     {
      "key": "espnbet",
      "title": "theScore Bet",
-     "last_update": "2026-12-03T21:00:04Z",
+     "last_update": "2026-12-04T10:40:05Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-03T21:00:04Z",
+       "last_update": "2026-12-04T10:40:05Z",
        "outcomes": [
         {
-         "name": "Miami Heat",
-         "price": -450
+         "name": "Atlanta Hawks",
+         "price": 100
         },
         {
-         "name": "Washington Wizards",
-         "price": 340
+         "name": "Philadelphia 76ers",
+         "price": -120
         }
        ]
       },
       {
        "key": "spreads",
-       "last_update": "2026-12-03T21:00:04Z",
+       "last_update": "2026-12-04T10:40:05Z",
        "outcomes": [
         {
-         "name": "Miami Heat",
+         "name": "Atlanta Hawks",
          "price": -110,
-         "point": -10.5
+         "point": 1.5
         },
         {
-         "name": "Washington Wizards",
+         "name": "Philadelphia 76ers",
          "price": -110,
-         "point": 10.5
+         "point": -1.5
         }
        ]
       },
       {
        "key": "totals",
-       "last_update": "2026-12-03T21:00:04Z",
+       "last_update": "2026-12-04T10:40:05Z",
        "outcomes": [
         {
          "name": "Over",
-         "price": -115,
-         "point": 230.5
+         "price": -105,
+         "point": 227.5
         },
         {
          "name": "Under",
-         "price": -105,
-         "point": 230.5
+         "price": -115,
+         "point": 227.5
         }
        ]
       }
@@ -175,51 +175,51 @@
     {
      "key": "betmgm",
      "title": "BetMGM",
-     "last_update": "2026-12-03T21:00:23Z",
+     "last_update": "2026-12-04T10:39:57Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-03T21:00:23Z",
+       "last_update": "2026-12-04T10:39:57Z",
        "outcomes": [
         {
-         "name": "Miami Heat",
-         "price": -450
+         "name": "Atlanta Hawks",
+         "price": 100
         },
         {
-         "name": "Washington Wizards",
-         "price": 340
+         "name": "Philadelphia 76ers",
+         "price": -120
         }
        ]
       },
       {
        "key": "spreads",
-       "last_update": "2026-12-03T21:00:23Z",
+       "last_update": "2026-12-04T10:39:57Z",
        "outcomes": [
         {
-         "name": "Miami Heat",
-         "price": -108,
-         "point": -10.5
+         "name": "Atlanta Hawks",
+         "price": -110,
+         "point": 1.5
         },
         {
-         "name": "Washington Wizards",
-         "price": -110,
-         "point": 10.5
+         "name": "Philadelphia 76ers",
+         "price": -108,
+         "point": -1.5
         }
        ]
       },
       {
        "key": "totals",
-       "last_update": "2026-12-03T21:00:23Z",
+       "last_update": "2026-12-04T10:39:57Z",
        "outcomes": [
         {
          "name": "Over",
-         "price": -110,
-         "point": 230.5
+         "price": -112,
+         "point": 226.5
         },
         {
          "name": "Under",
-         "price": -108,
-         "point": 230.5
+         "price": -105,
+         "point": 226.5
         }
        ]
       }
@@ -228,3760 +228,636 @@
    ],
    "props": [
     {
-     "key": "fanduel",
-     "title": "FanDuel",
-     "markets": [
-      {
-       "key": "player_points",
-       "last_update": "2026-12-03T21:00:01Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Davion Mitchell",
-         "price": 102,
-         "point": 14.5
-        },
-        {
-         "name": "Under",
-         "description": "Davion Mitchell",
-         "price": -130,
-         "point": 14.5
-        },
-        {
-         "name": "Over",
-         "description": "Tre Johnson",
-         "price": 104,
-         "point": 6.5
-        },
-        {
-         "name": "Under",
-         "description": "Tre Johnson",
-         "price": -132,
-         "point": 6.5
-        },
-        {
-         "name": "Over",
-         "description": "Giannis Antetokounmpo",
-         "price": -104,
-         "point": 29.5
-        },
-        {
-         "name": "Under",
-         "description": "Giannis Antetokounmpo",
-         "price": -122,
-         "point": 29.5
-        },
-        {
-         "name": "Over",
-         "description": "Andrew Wiggins",
-         "price": -122,
-         "point": 7.5
-        },
-        {
-         "name": "Under",
-         "description": "Andrew Wiggins",
-         "price": -104,
-         "point": 7.5
-        },
-        {
-         "name": "Over",
-         "description": "Trae Young",
-         "price": -122,
-         "point": 15.5
-        },
-        {
-         "name": "Under",
-         "description": "Trae Young",
-         "price": -104,
-         "point": 15.5
-        },
-        {
-         "name": "Over",
-         "description": "Alex Sarr",
-         "price": -122,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Alex Sarr",
-         "price": -104,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Bilal Coulibaly",
-         "price": -125,
-         "point": 6.5
-        },
-        {
-         "name": "Under",
-         "description": "Bilal Coulibaly",
-         "price": -102,
-         "point": 6.5
-        },
-        {
-         "name": "Over",
-         "description": "Bobby Portis",
-         "price": -102,
-         "point": 7.5
-        },
-        {
-         "name": "Under",
-         "description": "Bobby Portis",
-         "price": -125,
-         "point": 7.5
-        },
-        {
-         "name": "Over",
-         "description": "AJ Dybantsa",
-         "price": -113,
-         "point": 16.5
-        },
-        {
-         "name": "Under",
-         "description": "AJ Dybantsa",
-         "price": -113,
-         "point": 16.5
-        },
-        {
-         "name": "Over",
-         "description": "Kyshawn George",
-         "price": -122,
-         "point": 15.5
-        },
-        {
-         "name": "Under",
-         "description": "Kyshawn George",
-         "price": -104,
-         "point": 15.5
-        },
-        {
-         "name": "Over",
-         "description": "Pelle Larsson",
-         "price": -128,
-         "point": 10.5
-        },
-        {
-         "name": "Under",
-         "description": "Pelle Larsson",
-         "price": 100,
-         "point": 10.5
-        },
-        {
-         "name": "Over",
-         "description": "Bam Adebayo",
-         "price": -115,
-         "point": 18.5
-        },
-        {
-         "name": "Under",
-         "description": "Bam Adebayo",
-         "price": -111,
-         "point": 18.5
-        },
-        {
-         "name": "Over",
-         "description": "Klay Thompson",
-         "price": -115,
-         "point": 13.5
-        },
-        {
-         "name": "Under",
-         "description": "Klay Thompson",
-         "price": -111,
-         "point": 13.5
-        },
-        {
-         "name": "Over",
-         "description": "Ryan Conwell",
-         "price": -111,
-         "point": 7.5
-        },
-        {
-         "name": "Under",
-         "description": "Ryan Conwell",
-         "price": -115,
-         "point": 7.5
-        },
-        {
-         "name": "Over",
-         "description": "Anthony Davis",
-         "price": -108,
-         "point": 22.5
-        },
-        {
-         "name": "Under",
-         "description": "Anthony Davis",
-         "price": -118,
-         "point": 22.5
-        }
-       ]
-      },
-      {
-       "key": "player_points_rebounds_assists",
-       "last_update": "2026-12-03T21:00:01Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Davion Mitchell",
-         "price": -113,
-         "point": 25.5
-        },
-        {
-         "name": "Under",
-         "description": "Davion Mitchell",
-         "price": -113,
-         "point": 25.5
-        },
-        {
-         "name": "Over",
-         "description": "Giannis Antetokounmpo",
-         "price": -113,
-         "point": 47.5
-        },
-        {
-         "name": "Under",
-         "description": "Giannis Antetokounmpo",
-         "price": -113,
-         "point": 47.5
-        },
-        {
-         "name": "Over",
-         "description": "Trae Young",
-         "price": -113,
-         "point": 26.5
-        },
-        {
-         "name": "Under",
-         "description": "Trae Young",
-         "price": -113,
-         "point": 26.5
-        },
-        {
-         "name": "Over",
-         "description": "AJ Dybantsa",
-         "price": -122,
-         "point": 26.5
-        },
-        {
-         "name": "Under",
-         "description": "AJ Dybantsa",
-         "price": -104,
-         "point": 26.5
-        },
-        {
-         "name": "Over",
-         "description": "Anthony Davis",
-         "price": -115,
-         "point": 34.5
-        },
-        {
-         "name": "Under",
-         "description": "Anthony Davis",
-         "price": -111,
-         "point": 34.5
-        },
-        {
-         "name": "Over",
-         "description": "Pelle Larsson",
-         "price": -120,
-         "point": 17.5
-        },
-        {
-         "name": "Under",
-         "description": "Pelle Larsson",
-         "price": -106,
-         "point": 17.5
-        },
-        {
-         "name": "Over",
-         "description": "Kyshawn George",
-         "price": -115,
-         "point": 24.5
-        },
-        {
-         "name": "Under",
-         "description": "Kyshawn George",
-         "price": -111,
-         "point": 24.5
-        },
-        {
-         "name": "Over",
-         "description": "Bam Adebayo",
-         "price": -120,
-         "point": 31.5
-        },
-        {
-         "name": "Under",
-         "description": "Bam Adebayo",
-         "price": -106,
-         "point": 31.5
-        },
-        {
-         "name": "Over",
-         "description": "Klay Thompson",
-         "price": 100,
-         "point": 18.5
-        },
-        {
-         "name": "Under",
-         "description": "Klay Thompson",
-         "price": -128,
-         "point": 18.5
-        }
-       ]
-      }
-     ]
-    },
-    {
      "key": "draftkings",
      "title": "DraftKings",
      "markets": [
       {
        "key": "player_points",
-       "last_update": "2026-12-03T20:59:30Z",
+       "last_update": "2026-12-04T10:40:12Z",
        "outcomes": [
         {
          "name": "Over",
-         "description": "Giannis Antetokounmpo",
-         "price": -123,
-         "point": 28.5
+         "description": "Tyrese Maxey",
+         "price": -102,
+         "point": 25.5
         },
         {
          "name": "Under",
-         "description": "Giannis Antetokounmpo",
-         "price": -104,
-         "point": 28.5
+         "description": "Tyrese Maxey",
+         "price": -125,
+         "point": 25.5
         },
         {
          "name": "Over",
-         "description": "Anthony Davis",
-         "price": -123,
-         "point": 22.5
+         "description": "Joel Embiid",
+         "price": -106,
+         "point": 23.5
         },
         {
          "name": "Under",
-         "description": "Anthony Davis",
+         "description": "Joel Embiid",
+         "price": -120,
+         "point": 23.5
+        },
+        {
+         "name": "Over",
+         "description": "Jalen Johnson",
          "price": -103,
-         "point": 22.5
-        },
-        {
-         "name": "Over",
-         "description": "Bam Adebayo",
-         "price": -116,
-         "point": 18.5
+         "point": 23.5
         },
         {
          "name": "Under",
-         "description": "Bam Adebayo",
-         "price": -110,
-         "point": 18.5
-        },
-        {
-         "name": "Over",
-         "description": "AJ Dybantsa",
-         "price": -121,
-         "point": 16.5
-        },
-        {
-         "name": "Under",
-         "description": "AJ Dybantsa",
-         "price": -105,
-         "point": 16.5
-        },
-        {
-         "name": "Over",
-         "description": "Kyshawn George",
-         "price": -108,
-         "point": 16.5
-        },
-        {
-         "name": "Under",
-         "description": "Kyshawn George",
-         "price": -118,
-         "point": 16.5
-        },
-        {
-         "name": "Over",
-         "description": "Trae Young",
+         "description": "Jalen Johnson",
          "price": -124,
-         "point": 15.5
-        },
-        {
-         "name": "Under",
-         "description": "Trae Young",
-         "price": -103,
-         "point": 15.5
+         "point": 23.5
         },
         {
          "name": "Over",
-         "description": "Klay Thompson",
-         "price": 101,
-         "point": 14.5
+         "description": "Nickeil Alexander-Walker",
+         "price": -119,
+         "point": 20.5
         },
         {
          "name": "Under",
-         "description": "Klay Thompson",
-         "price": -128,
-         "point": 14.5
+         "description": "Nickeil Alexander-Walker",
+         "price": -108,
+         "point": 20.5
         },
         {
          "name": "Over",
-         "description": "Davion Mitchell",
-         "price": -127,
-         "point": 13.5
+         "description": "LeBron James",
+         "price": -102,
+         "point": 19.5
         },
         {
          "name": "Under",
-         "description": "Davion Mitchell",
-         "price": 100,
-         "point": 13.5
+         "description": "LeBron James",
+         "price": -125,
+         "point": 19.5
         },
         {
          "name": "Over",
-         "description": "Pelle Larsson",
-         "price": -122,
-         "point": 10.5
-        },
-        {
-         "name": "Under",
-         "description": "Pelle Larsson",
+         "description": "Onyeka Okongwu",
          "price": -104,
+         "point": 14.5
+        },
+        {
+         "name": "Under",
+         "description": "Onyeka Okongwu",
+         "price": -123,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "VJ Edgecombe",
+         "price": -101,
+         "point": 14.5
+        },
+        {
+         "name": "Under",
+         "description": "VJ Edgecombe",
+         "price": -127,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "Aaron Wiggins",
+         "price": -103,
+         "point": 11.5
+        },
+        {
+         "name": "Under",
+         "description": "Aaron Wiggins",
+         "price": -124,
+         "point": 11.5
+        },
+        {
+         "name": "Over",
+         "description": "Dyson Daniels",
+         "price": -120,
+         "point": 10.5
+        },
+        {
+         "name": "Under",
+         "description": "Dyson Daniels",
+         "price": -107,
          "point": 10.5
         },
         {
          "name": "Over",
-         "description": "Alex Sarr",
-         "price": -117,
+         "description": "Luguentz Dort",
+         "price": -113,
+         "point": 9.5
+        },
+        {
+         "name": "Under",
+         "description": "Luguentz Dort",
+         "price": -112,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Dominick Barlow",
+         "price": -110,
+         "point": 9.5
+        },
+        {
+         "name": "Under",
+         "description": "Dominick Barlow",
+         "price": -116,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Anfernee Simons",
+         "price": -119,
          "point": 8.5
         },
         {
          "name": "Under",
-         "description": "Alex Sarr",
-         "price": -109,
+         "description": "Anfernee Simons",
+         "price": -107,
          "point": 8.5
         },
         {
          "name": "Over",
-         "description": "Andrew Wiggins",
-         "price": 102,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Andrew Wiggins",
+         "description": "Kingston Flemings",
          "price": -129,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Ryan Conwell",
-         "price": -121,
          "point": 7.5
         },
         {
          "name": "Under",
-         "description": "Ryan Conwell",
-         "price": -105,
-         "point": 7.5
-        },
-        {
-         "name": "Over",
-         "description": "Bilal Coulibaly",
-         "price": -121,
-         "point": 6.5
-        },
-        {
-         "name": "Under",
-         "description": "Bilal Coulibaly",
-         "price": -105,
-         "point": 6.5
-        },
-        {
-         "name": "Over",
-         "description": "Tre Johnson",
-         "price": -101,
-         "point": 6.5
-        },
-        {
-         "name": "Under",
-         "description": "Tre Johnson",
-         "price": -126,
-         "point": 6.5
-        }
-       ]
-      },
-      {
-       "key": "player_points_rebounds_assists",
-       "last_update": "2026-12-03T20:59:30Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Giannis Antetokounmpo",
-         "price": -111,
-         "point": 47.5
-        },
-        {
-         "name": "Under",
-         "description": "Giannis Antetokounmpo",
-         "price": -118,
-         "point": 47.5
-        },
-        {
-         "name": "Over",
-         "description": "Anthony Davis",
-         "price": -115,
-         "point": 35.5
-        },
-        {
-         "name": "Under",
-         "description": "Anthony Davis",
-         "price": -114,
-         "point": 35.5
-        },
-        {
-         "name": "Over",
-         "description": "Bam Adebayo",
-         "price": -123,
-         "point": 31.5
-        },
-        {
-         "name": "Under",
-         "description": "Bam Adebayo",
-         "price": -107,
-         "point": 31.5
-        },
-        {
-         "name": "Over",
-         "description": "AJ Dybantsa",
-         "price": -123,
-         "point": 26.5
-        },
-        {
-         "name": "Under",
-         "description": "AJ Dybantsa",
-         "price": -107,
-         "point": 26.5
-        },
-        {
-         "name": "Over",
-         "description": "Trae Young",
-         "price": -119,
-         "point": 26.5
-        },
-        {
-         "name": "Under",
-         "description": "Trae Young",
-         "price": -110,
-         "point": 26.5
-        },
-        {
-         "name": "Over",
-         "description": "Davion Mitchell",
-         "price": -115,
-         "point": 25.5
-        },
-        {
-         "name": "Under",
-         "description": "Davion Mitchell",
-         "price": -115,
-         "point": 25.5
-        },
-        {
-         "name": "Over",
-         "description": "Kyshawn George",
-         "price": -106,
-         "point": 25.5
-        },
-        {
-         "name": "Under",
-         "description": "Kyshawn George",
-         "price": -125,
-         "point": 25.5
-        },
-        {
-         "name": "Over",
-         "description": "Klay Thompson",
-         "price": -116,
-         "point": 18.5
-        },
-        {
-         "name": "Under",
-         "description": "Klay Thompson",
-         "price": -113,
-         "point": 18.5
-        },
-        {
-         "name": "Over",
-         "description": "Pelle Larsson",
-         "price": -119,
-         "point": 17.5
-        },
-        {
-         "name": "Under",
-         "description": "Pelle Larsson",
-         "price": -110,
-         "point": 17.5
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "espnbet",
-     "title": "theScore Bet",
-     "markets": [
-      {
-       "key": "player_points",
-       "last_update": "2026-12-03T21:00:11Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Giannis Antetokounmpo",
-         "price": -105,
-         "point": 29.5
-        },
-        {
-         "name": "Under",
-         "description": "Giannis Antetokounmpo",
-         "price": -125,
-         "point": 29.5
-        },
-        {
-         "name": "Over",
-         "description": "Anthony Davis",
-         "price": -110,
-         "point": 22.5
-        },
-        {
-         "name": "Under",
-         "description": "Anthony Davis",
-         "price": -120,
-         "point": 22.5
-        },
-        {
-         "name": "Over",
-         "description": "Bam Adebayo",
-         "price": -115,
-         "point": 18.5
-        },
-        {
-         "name": "Under",
-         "description": "Bam Adebayo",
-         "price": -115,
-         "point": 18.5
-        },
-        {
-         "name": "Over",
-         "description": "AJ Dybantsa",
-         "price": -115,
-         "point": 16.5
-        },
-        {
-         "name": "Under",
-         "description": "AJ Dybantsa",
-         "price": -115,
-         "point": 16.5
-        },
-        {
-         "name": "Over",
-         "description": "Trae Young",
-         "price": -125,
-         "point": 15.5
-        },
-        {
-         "name": "Under",
-         "description": "Trae Young",
-         "price": -105,
-         "point": 15.5
-        },
-        {
-         "name": "Over",
-         "description": "Kyshawn George",
-         "price": -125,
-         "point": 15.5
-        },
-        {
-         "name": "Under",
-         "description": "Kyshawn George",
-         "price": -105,
-         "point": 15.5
-        },
-        {
-         "name": "Over",
-         "description": "Klay Thompson",
-         "price": -115,
-         "point": 13.5
-        },
-        {
-         "name": "Under",
-         "description": "Klay Thompson",
-         "price": -115,
-         "point": 13.5
-        },
-        {
-         "name": "Over",
-         "description": "Davion Mitchell",
-         "price": 100,
-         "point": 14.5
-        },
-        {
-         "name": "Under",
-         "description": "Davion Mitchell",
-         "price": -130,
-         "point": 14.5
-        },
-        {
-         "name": "Over",
-         "description": "Pelle Larsson",
-         "price": -125,
-         "point": 10.5
-        },
-        {
-         "name": "Under",
-         "description": "Pelle Larsson",
-         "price": -105,
-         "point": 10.5
-        },
-        {
-         "name": "Over",
-         "description": "Tre Johnson",
-         "price": 100,
-         "point": 6.5
-        },
-        {
-         "name": "Under",
-         "description": "Tre Johnson",
-         "price": -130,
-         "point": 6.5
-        },
-        {
-         "name": "Over",
-         "description": "Andrew Wiggins",
-         "price": -125,
-         "point": 7.5
-        },
-        {
-         "name": "Under",
-         "description": "Andrew Wiggins",
-         "price": -105,
-         "point": 7.5
-        },
-        {
-         "name": "Over",
-         "description": "Alex Sarr",
-         "price": -125,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Alex Sarr",
-         "price": -105,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Bobby Portis",
-         "price": -105,
-         "point": 7.5
-        },
-        {
-         "name": "Under",
-         "description": "Bobby Portis",
-         "price": -125,
-         "point": 7.5
-        },
-        {
-         "name": "Over",
-         "description": "Ryan Conwell",
-         "price": -110,
-         "point": 7.5
-        },
-        {
-         "name": "Under",
-         "description": "Ryan Conwell",
-         "price": -120,
-         "point": 7.5
-        },
-        {
-         "name": "Over",
-         "description": "Bilal Coulibaly",
-         "price": -125,
-         "point": 6.5
-        },
-        {
-         "name": "Under",
-         "description": "Bilal Coulibaly",
-         "price": -105,
-         "point": 6.5
-        }
-       ]
-      },
-      {
-       "key": "player_points_rebounds_assists",
-       "last_update": "2026-12-03T21:00:11Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Giannis Antetokounmpo",
-         "price": -115,
-         "point": 47.5
-        },
-        {
-         "name": "Under",
-         "description": "Giannis Antetokounmpo",
-         "price": -115,
-         "point": 47.5
-        },
-        {
-         "name": "Over",
-         "description": "Anthony Davis",
-         "price": -105,
-         "point": 35.5
-        },
-        {
-         "name": "Under",
-         "description": "Anthony Davis",
-         "price": -125,
-         "point": 35.5
-        },
-        {
-         "name": "Over",
-         "description": "Bam Adebayo",
-         "price": -120,
-         "point": 31.5
-        },
-        {
-         "name": "Under",
-         "description": "Bam Adebayo",
-         "price": -110,
-         "point": 31.5
-        },
-        {
-         "name": "Over",
-         "description": "Trae Young",
-         "price": -110,
-         "point": 26.5
-        },
-        {
-         "name": "Under",
-         "description": "Trae Young",
-         "price": -120,
-         "point": 26.5
-        },
-        {
-         "name": "Over",
-         "description": "AJ Dybantsa",
-         "price": -120,
-         "point": 26.5
-        },
-        {
-         "name": "Under",
-         "description": "AJ Dybantsa",
-         "price": -110,
-         "point": 26.5
-        },
-        {
-         "name": "Over",
-         "description": "Davion Mitchell",
-         "price": -110,
-         "point": 25.5
-        },
-        {
-         "name": "Under",
-         "description": "Davion Mitchell",
-         "price": -120,
-         "point": 25.5
-        },
-        {
-         "name": "Over",
-         "description": "Kyshawn George",
-         "price": -125,
-         "point": 24.5
-        },
-        {
-         "name": "Under",
-         "description": "Kyshawn George",
-         "price": -105,
-         "point": 24.5
-        },
-        {
-         "name": "Over",
-         "description": "Klay Thompson",
-         "price": -115,
-         "point": 18.5
-        },
-        {
-         "name": "Under",
-         "description": "Klay Thompson",
-         "price": -115,
-         "point": 18.5
-        },
-        {
-         "name": "Over",
-         "description": "Alex Sarr",
-         "price": -125,
-         "point": 15.5
-        },
-        {
-         "name": "Under",
-         "description": "Alex Sarr",
-         "price": -105,
-         "point": 15.5
-        },
-        {
-         "name": "Over",
-         "description": "Andrew Wiggins",
-         "price": -105,
-         "point": 13.5
-        },
-        {
-         "name": "Under",
-         "description": "Andrew Wiggins",
-         "price": -125,
-         "point": 13.5
-        },
-        {
-         "name": "Over",
-         "description": "Pelle Larsson",
-         "price": -120,
-         "point": 17.5
-        },
-        {
-         "name": "Under",
-         "description": "Pelle Larsson",
-         "price": -110,
-         "point": 17.5
-        },
-        {
-         "name": "Over",
-         "description": "Bilal Coulibaly",
-         "price": -105,
-         "point": 11.5
-        },
-        {
-         "name": "Under",
-         "description": "Bilal Coulibaly",
-         "price": -125,
-         "point": 11.5
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "betmgm",
-     "title": "BetMGM",
-     "markets": [
-      {
-       "key": "player_points",
-       "last_update": "2026-12-03T20:59:34Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Kyshawn George",
-         "price": -125,
-         "point": 15.5
-        },
-        {
-         "name": "Under",
-         "description": "Kyshawn George",
-         "price": -105,
-         "point": 15.5
-        },
-        {
-         "name": "Over",
-         "description": "Ryan Conwell",
-         "price": 105,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Ryan Conwell",
-         "price": -145,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Trae Young",
-         "price": -105,
-         "point": 16.5
-        },
-        {
-         "name": "Under",
-         "description": "Trae Young",
-         "price": -125,
-         "point": 16.5
-        },
-        {
-         "name": "Over",
-         "description": "Bam Adebayo",
-         "price": 100,
-         "point": 19.5
-        },
-        {
-         "name": "Under",
-         "description": "Bam Adebayo",
-         "price": -135,
-         "point": 19.5
-        },
-        {
-         "name": "Over",
-         "description": "Klay Thompson",
-         "price": -135,
-         "point": 12.5
-        },
-        {
-         "name": "Under",
-         "description": "Klay Thompson",
-         "price": 100,
-         "point": 12.5
-        },
-        {
-         "name": "Over",
-         "description": "Pelle Larsson",
-         "price": 100,
-         "point": 11.5
-        },
-        {
-         "name": "Under",
-         "description": "Pelle Larsson",
-         "price": -135,
-         "point": 11.5
-        },
-        {
-         "name": "Over",
-         "description": "Anthony Davis",
-         "price": -125,
-         "point": 22.5
-        },
-        {
-         "name": "Under",
-         "description": "Anthony Davis",
-         "price": -105,
-         "point": 22.5
-        },
-        {
-         "name": "Over",
-         "description": "AJ Dybantsa",
-         "price": -125,
-         "point": 16.5
-        },
-        {
-         "name": "Under",
-         "description": "AJ Dybantsa",
-         "price": -105,
-         "point": 16.5
-        },
-        {
-         "name": "Over",
-         "description": "Tre Johnson",
-         "price": -125,
-         "point": 6.5
-        },
-        {
-         "name": "Under",
-         "description": "Tre Johnson",
-         "price": -105,
-         "point": 6.5
-        },
-        {
-         "name": "Over",
-         "description": "Bilal Coulibaly",
-         "price": -110,
-         "point": 6.5
-        },
-        {
-         "name": "Under",
-         "description": "Bilal Coulibaly",
-         "price": -120,
-         "point": 6.5
-        },
-        {
-         "name": "Over",
-         "description": "Davion Mitchell",
-         "price": -125,
-         "point": 13.5
-        },
-        {
-         "name": "Under",
-         "description": "Davion Mitchell",
-         "price": -105,
-         "point": 13.5
-        },
-        {
-         "name": "Over",
-         "description": "Andrew Wiggins",
-         "price": -135,
-         "point": 7.5
-        },
-        {
-         "name": "Under",
-         "description": "Andrew Wiggins",
-         "price": 100,
-         "point": 7.5
-        },
-        {
-         "name": "Over",
-         "description": "Alex Sarr",
-         "price": -135,
-         "point": 7.5
-        },
-        {
-         "name": "Under",
-         "description": "Alex Sarr",
-         "price": 100,
-         "point": 7.5
-        },
-        {
-         "name": "Over",
-         "description": "Giannis Antetokounmpo",
-         "price": -115,
-         "point": 29.5
-        },
-        {
-         "name": "Under",
-         "description": "Giannis Antetokounmpo",
-         "price": -115,
-         "point": 29.5
-        }
-       ]
-      },
-      {
-       "key": "player_points_rebounds_assists",
-       "last_update": "2026-12-03T20:59:34Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Kyshawn George",
-         "price": -120,
-         "point": 24.5
-        },
-        {
-         "name": "Under",
-         "description": "Kyshawn George",
-         "price": -110,
-         "point": 24.5
-        },
-        {
-         "name": "Over",
-         "description": "Anthony Davis",
-         "price": -125,
-         "point": 34.5
-        },
-        {
-         "name": "Under",
-         "description": "Anthony Davis",
-         "price": -105,
-         "point": 34.5
-        },
-        {
-         "name": "Over",
-         "description": "Klay Thompson",
-         "price": -111,
-         "point": 17.5
-        },
-        {
-         "name": "Under",
-         "description": "Klay Thompson",
-         "price": -120,
-         "point": 17.5
-        },
-        {
-         "name": "Over",
-         "description": "Davion Mitchell",
-         "price": -110,
-         "point": 25.5
-        },
-        {
-         "name": "Under",
-         "description": "Davion Mitchell",
-         "price": -120,
-         "point": 25.5
-        },
-        {
-         "name": "Over",
-         "description": "AJ Dybantsa",
-         "price": -105,
-         "point": 27.5
-        },
-        {
-         "name": "Under",
-         "description": "AJ Dybantsa",
-         "price": -125,
-         "point": 27.5
-        },
-        {
-         "name": "Over",
-         "description": "Bam Adebayo",
-         "price": -120,
-         "point": 32.5
-        },
-        {
-         "name": "Under",
-         "description": "Bam Adebayo",
-         "price": -110,
-         "point": 32.5
-        },
-        {
-         "name": "Over",
-         "description": "Pelle Larsson",
-         "price": -135,
-         "point": 17.5
-        },
-        {
-         "name": "Under",
-         "description": "Pelle Larsson",
-         "price": 100,
-         "point": 17.5
-        },
-        {
-         "name": "Over",
-         "description": "Trae Young",
-         "price": -125,
-         "point": 26.5
-        },
-        {
-         "name": "Under",
-         "description": "Trae Young",
-         "price": -105,
-         "point": 26.5
-        },
-        {
-         "name": "Over",
-         "description": "Giannis Antetokounmpo",
-         "price": -111,
-         "point": 48.5
-        },
-        {
-         "name": "Under",
-         "description": "Giannis Antetokounmpo",
-         "price": -120,
-         "point": 48.5
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "3501807d08043d51846c1b0560635af4",
-   "sport_key": "basketball_nba",
-   "sport_title": "NBA",
-   "commence_time": "2026-12-04T01:10:00Z",
-   "home_team": "Chicago Bulls",
-   "away_team": "Cleveland Cavaliers",
-   "bookmakers": [
-    {
-     "key": "fanduel",
-     "title": "FanDuel",
-     "last_update": "2026-12-03T20:59:55Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-03T20:59:55Z",
-       "outcomes": [
-        {
-         "name": "Chicago Bulls",
-         "price": 144
-        },
-        {
-         "name": "Cleveland Cavaliers",
-         "price": -172
-        }
-       ]
-      },
-      {
-       "key": "spreads",
-       "last_update": "2026-12-03T20:59:55Z",
-       "outcomes": [
-        {
-         "name": "Chicago Bulls",
-         "price": -114,
-         "point": 4.5
-        },
-        {
-         "name": "Cleveland Cavaliers",
-         "price": -106,
-         "point": -4.5
-        }
-       ]
-      },
-      {
-       "key": "totals",
-       "last_update": "2026-12-03T20:59:55Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "price": -108,
-         "point": 237.5
-        },
-        {
-         "name": "Under",
-         "price": -112,
-         "point": 237.5
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "draftkings",
-     "title": "DraftKings",
-     "last_update": "2026-12-03T20:59:25Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-03T20:59:25Z",
-       "outcomes": [
-        {
-         "name": "Chicago Bulls",
-         "price": 150
-        },
-        {
-         "name": "Cleveland Cavaliers",
-         "price": -179
-        }
-       ]
-      },
-      {
-       "key": "spreads",
-       "last_update": "2026-12-03T20:59:25Z",
-       "outcomes": [
-        {
-         "name": "Chicago Bulls",
-         "price": -112,
-         "point": 4.5
-        },
-        {
-         "name": "Cleveland Cavaliers",
-         "price": -108,
-         "point": -4.5
-        }
-       ]
-      },
-      {
-       "key": "totals",
-       "last_update": "2026-12-03T20:59:25Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "price": -115,
-         "point": 236.5
-        },
-        {
-         "name": "Under",
-         "price": -105,
-         "point": 236.5
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "espnbet",
-     "title": "theScore Bet",
-     "last_update": "2026-12-03T21:00:04Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-03T21:00:04Z",
-       "outcomes": [
-        {
-         "name": "Chicago Bulls",
-         "price": 155
-        },
-        {
-         "name": "Cleveland Cavaliers",
-         "price": -185
-        }
-       ]
-      },
-      {
-       "key": "spreads",
-       "last_update": "2026-12-03T21:00:04Z",
-       "outcomes": [
-        {
-         "name": "Chicago Bulls",
-         "price": -105,
-         "point": 4.5
-        },
-        {
-         "name": "Cleveland Cavaliers",
-         "price": -115,
-         "point": -4.5
-        }
-       ]
-      },
-      {
-       "key": "totals",
-       "last_update": "2026-12-03T21:00:04Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "price": -105,
-         "point": 237.5
-        },
-        {
-         "name": "Under",
-         "price": -115,
-         "point": 237.5
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "betmgm",
-     "title": "BetMGM",
-     "last_update": "2026-12-03T21:00:23Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-03T21:00:23Z",
-       "outcomes": [
-        {
-         "name": "Chicago Bulls",
-         "price": 145
-        },
-        {
-         "name": "Cleveland Cavaliers",
-         "price": -175
-        }
-       ]
-      },
-      {
-       "key": "spreads",
-       "last_update": "2026-12-03T21:00:23Z",
-       "outcomes": [
-        {
-         "name": "Chicago Bulls",
-         "price": -112,
-         "point": 4.5
-        },
-        {
-         "name": "Cleveland Cavaliers",
-         "price": -105,
-         "point": -4.5
-        }
-       ]
-      },
-      {
-       "key": "totals",
-       "last_update": "2026-12-03T21:00:23Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "price": -110,
-         "point": 236.5
-        },
-        {
-         "name": "Under",
-         "price": -108,
-         "point": 236.5
-        }
-       ]
-      }
-     ]
-    }
-   ],
-   "props": [
-    {
-     "key": "fanduel",
-     "title": "FanDuel",
-     "markets": [
-      {
-       "key": "player_points",
-       "last_update": "2026-12-03T21:00:11Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Meleek Thomas",
-         "price": 102,
-         "point": 10.5
-        },
-        {
-         "name": "Under",
-         "description": "Meleek Thomas",
-         "price": -136,
-         "point": 10.5
-        },
-        {
-         "name": "Over",
-         "description": "James Harden",
-         "price": -106,
-         "point": 20.5
-        },
-        {
-         "name": "Under",
-         "description": "James Harden",
-         "price": -125,
-         "point": 20.5
-        },
-        {
-         "name": "Over",
-         "description": "Josh Giddey",
-         "price": -112,
-         "point": 13.5
-        },
-        {
-         "name": "Under",
-         "description": "Josh Giddey",
-         "price": -118,
-         "point": 13.5
-        },
-        {
-         "name": "Over",
-         "description": "Peyton Watson",
-         "price": -136,
-         "point": 11.5
-        },
-        {
-         "name": "Under",
-         "description": "Peyton Watson",
-         "price": 102,
-         "point": 11.5
-        },
-        {
-         "name": "Over",
-         "description": "Sam Merrill",
-         "price": -122,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Sam Merrill",
-         "price": -108,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Tre Jones",
-         "price": -128,
-         "point": 12.5
-        },
-        {
-         "name": "Under",
-         "description": "Tre Jones",
-         "price": -104,
-         "point": 12.5
-        },
-        {
-         "name": "Over",
-         "description": "Nic Claxton",
-         "price": -125,
-         "point": 7.5
-        },
-        {
-         "name": "Under",
-         "description": "Nic Claxton",
-         "price": -106,
-         "point": 7.5
-        },
-        {
-         "name": "Over",
-         "description": "Jarrett Allen",
-         "price": -108,
-         "point": 15.5
-        },
-        {
-         "name": "Under",
-         "description": "Jarrett Allen",
-         "price": -122,
-         "point": 15.5
-        },
-        {
-         "name": "Over",
-         "description": "Matas Buzelis",
-         "price": -106,
-         "point": 19.5
-        },
-        {
-         "name": "Under",
-         "description": "Matas Buzelis",
-         "price": -125,
-         "point": 19.5
-        },
-        {
-         "name": "Over",
-         "description": "Donovan Mitchell",
-         "price": -132,
-         "point": 27.5
-        },
-        {
-         "name": "Under",
-         "description": "Donovan Mitchell",
-         "price": 100,
-         "point": 27.5
-        },
-        {
-         "name": "Over",
-         "description": "Patrick Williams",
-         "price": -114,
-         "point": 6.5
-        },
-        {
-         "name": "Under",
-         "description": "Patrick Williams",
-         "price": -114,
-         "point": 6.5
-        },
-        {
-         "name": "Over",
-         "description": "Jaylon Tyson",
-         "price": -102,
-         "point": 9.5
-        },
-        {
-         "name": "Under",
-         "description": "Jaylon Tyson",
-         "price": -130,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Buddy Hield",
-         "price": 100,
-         "point": 13.5
-        },
-        {
-         "name": "Under",
-         "description": "Buddy Hield",
-         "price": -132,
-         "point": 13.5
-        },
-        {
-         "name": "Over",
-         "description": "Isaac Okoro",
-         "price": -112,
-         "point": 9.5
-        },
-        {
-         "name": "Under",
-         "description": "Isaac Okoro",
-         "price": -118,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Jalen Smith",
-         "price": -118,
-         "point": 15.5
-        },
-        {
-         "name": "Under",
-         "description": "Jalen Smith",
-         "price": -112,
-         "point": 15.5
-        }
-       ]
-      },
-      {
-       "key": "player_points_rebounds_assists",
-       "last_update": "2026-12-03T21:00:11Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Josh Giddey",
-         "price": -110,
-         "point": 30.5
-        },
-        {
-         "name": "Under",
-         "description": "Josh Giddey",
-         "price": -120,
-         "point": 30.5
-        },
-        {
-         "name": "Over",
-         "description": "James Harden",
-         "price": -112,
-         "point": 32.5
-        },
-        {
-         "name": "Under",
-         "description": "James Harden",
-         "price": -118,
-         "point": 32.5
-        },
-        {
-         "name": "Over",
-         "description": "Jalen Smith",
-         "price": -110,
-         "point": 26.5
-        },
-        {
-         "name": "Under",
-         "description": "Jalen Smith",
-         "price": -120,
-         "point": 26.5
-        },
-        {
-         "name": "Over",
-         "description": "Nic Claxton",
-         "price": -112,
-         "point": 14.5
-        },
-        {
-         "name": "Under",
-         "description": "Nic Claxton",
-         "price": -118,
-         "point": 14.5
-        },
-        {
-         "name": "Over",
-         "description": "Jarrett Allen",
-         "price": -108,
-         "point": 27.5
-        },
-        {
-         "name": "Under",
-         "description": "Jarrett Allen",
-         "price": -122,
-         "point": 27.5
-        },
-        {
-         "name": "Over",
-         "description": "Donovan Mitchell",
-         "price": -104,
-         "point": 38.5
-        },
-        {
-         "name": "Under",
-         "description": "Donovan Mitchell",
-         "price": -128,
-         "point": 38.5
-        },
-        {
-         "name": "Over",
-         "description": "Peyton Watson",
-         "price": -108,
-         "point": 19.5
-        },
-        {
-         "name": "Under",
-         "description": "Peyton Watson",
-         "price": -122,
-         "point": 19.5
-        },
-        {
-         "name": "Over",
-         "description": "Tre Jones",
-         "price": -122,
-         "point": 20.5
-        },
-        {
-         "name": "Under",
-         "description": "Tre Jones",
-         "price": -108,
-         "point": 20.5
-        },
-        {
-         "name": "Over",
-         "description": "Jaylon Tyson",
-         "price": -114,
-         "point": 16.5
-        },
-        {
-         "name": "Under",
-         "description": "Jaylon Tyson",
-         "price": -114,
-         "point": 16.5
-        },
-        {
-         "name": "Over",
-         "description": "Matas Buzelis",
-         "price": -122,
-         "point": 26.5
-        },
-        {
-         "name": "Under",
-         "description": "Matas Buzelis",
-         "price": -108,
-         "point": 26.5
-        },
-        {
-         "name": "Over",
-         "description": "Buddy Hield",
-         "price": -108,
-         "point": 19.5
-        },
-        {
-         "name": "Under",
-         "description": "Buddy Hield",
-         "price": -122,
-         "point": 19.5
-        },
-        {
-         "name": "Over",
-         "description": "Isaac Okoro",
-         "price": -106,
-         "point": 14.5
-        },
-        {
-         "name": "Under",
-         "description": "Isaac Okoro",
-         "price": -125,
-         "point": 14.5
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "draftkings",
-     "title": "DraftKings",
-     "markets": [
-      {
-       "key": "player_points",
-       "last_update": "2026-12-03T21:00:00Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Donovan Mitchell",
-         "price": -119,
-         "point": 27.5
-        },
-        {
-         "name": "Under",
-         "description": "Donovan Mitchell",
-         "price": -107,
-         "point": 27.5
-        },
-        {
-         "name": "Over",
-         "description": "Matas Buzelis",
-         "price": -104,
-         "point": 19.5
-        },
-        {
-         "name": "Under",
-         "description": "Matas Buzelis",
-         "price": -122,
-         "point": 19.5
-        },
-        {
-         "name": "Over",
-         "description": "James Harden",
-         "price": -103,
-         "point": 19.5
-        },
-        {
-         "name": "Under",
-         "description": "James Harden",
-         "price": -124,
-         "point": 19.5
-        },
-        {
-         "name": "Over",
-         "description": "Jalen Smith",
-         "price": -121,
-         "point": 15.5
-        },
-        {
-         "name": "Under",
-         "description": "Jalen Smith",
-         "price": -105,
-         "point": 15.5
-        },
-        {
-         "name": "Over",
-         "description": "Jarrett Allen",
-         "price": -106,
-         "point": 15.5
-        },
-        {
-         "name": "Under",
-         "description": "Jarrett Allen",
-         "price": -120,
-         "point": 15.5
-        },
-        {
-         "name": "Over",
-         "description": "Josh Giddey",
-         "price": -108,
-         "point": 13.5
-        },
-        {
-         "name": "Under",
-         "description": "Josh Giddey",
-         "price": -118,
-         "point": 13.5
-        },
-        {
-         "name": "Over",
-         "description": "Buddy Hield",
-         "price": -102,
-         "point": 13.5
-        },
-        {
-         "name": "Under",
-         "description": "Buddy Hield",
-         "price": -125,
-         "point": 13.5
-        },
-        {
-         "name": "Over",
-         "description": "Tre Jones",
-         "price": -116,
-         "point": 12.5
-        },
-        {
-         "name": "Under",
-         "description": "Tre Jones",
-         "price": -110,
-         "point": 12.5
-        },
-        {
-         "name": "Over",
-         "description": "Peyton Watson",
-         "price": -119,
-         "point": 11.5
-        },
-        {
-         "name": "Under",
-         "description": "Peyton Watson",
-         "price": -107,
-         "point": 11.5
-        },
-        {
-         "name": "Over",
-         "description": "Meleek Thomas",
-         "price": -112,
-         "point": 10.5
-        },
-        {
-         "name": "Under",
-         "description": "Meleek Thomas",
-         "price": -114,
-         "point": 10.5
-        },
-        {
-         "name": "Over",
-         "description": "Isaac Okoro",
-         "price": -102,
-         "point": 9.5
-        },
-        {
-         "name": "Under",
-         "description": "Isaac Okoro",
-         "price": -126,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Jaylon Tyson",
-         "price": -101,
-         "point": 9.5
-        },
-        {
-         "name": "Under",
-         "description": "Jaylon Tyson",
-         "price": -126,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Sam Merrill",
-         "price": -126,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Sam Merrill",
-         "price": -101,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Nic Claxton",
-         "price": -127,
-         "point": 7.5
-        },
-        {
-         "name": "Under",
-         "description": "Nic Claxton",
-         "price": 100,
-         "point": 7.5
-        },
-        {
-         "name": "Over",
-         "description": "Patrick Williams",
-         "price": -105,
-         "point": 6.5
-        },
-        {
-         "name": "Under",
-         "description": "Patrick Williams",
-         "price": -121,
-         "point": 6.5
-        }
-       ]
-      },
-      {
-       "key": "player_points_rebounds_assists",
-       "last_update": "2026-12-03T21:00:00Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Donovan Mitchell",
-         "price": -124,
-         "point": 37.5
-        },
-        {
-         "name": "Under",
-         "description": "Donovan Mitchell",
-         "price": -106,
-         "point": 37.5
-        },
-        {
-         "name": "Over",
-         "description": "James Harden",
-         "price": -110,
-         "point": 31.5
-        },
-        {
-         "name": "Under",
-         "description": "James Harden",
-         "price": -120,
-         "point": 31.5
-        },
-        {
-         "name": "Over",
-         "description": "Josh Giddey",
-         "price": -119,
-         "point": 30.5
-        },
-        {
-         "name": "Under",
-         "description": "Josh Giddey",
-         "price": -111,
-         "point": 30.5
-        },
-        {
-         "name": "Over",
-         "description": "Jarrett Allen",
-         "price": -110,
-         "point": 27.5
-        },
-        {
-         "name": "Under",
-         "description": "Jarrett Allen",
-         "price": -119,
-         "point": 27.5
-        },
-        {
-         "name": "Over",
-         "description": "Matas Buzelis",
-         "price": -117,
-         "point": 26.5
-        },
-        {
-         "name": "Under",
-         "description": "Matas Buzelis",
-         "price": -112,
-         "point": 26.5
-        },
-        {
-         "name": "Over",
-         "description": "Jalen Smith",
-         "price": -112,
-         "point": 26.5
-        },
-        {
-         "name": "Under",
-         "description": "Jalen Smith",
-         "price": -117,
-         "point": 26.5
-        },
-        {
-         "name": "Over",
-         "description": "Tre Jones",
-         "price": -116,
-         "point": 20.5
-        },
-        {
-         "name": "Under",
-         "description": "Tre Jones",
-         "price": -113,
-         "point": 20.5
-        },
-        {
-         "name": "Over",
-         "description": "Buddy Hield",
-         "price": -111,
-         "point": 19.5
-        },
-        {
-         "name": "Under",
-         "description": "Buddy Hield",
-         "price": -118,
-         "point": 19.5
-        },
-        {
-         "name": "Over",
-         "description": "Peyton Watson",
-         "price": -105,
-         "point": 19.5
-        },
-        {
-         "name": "Under",
-         "description": "Peyton Watson",
-         "price": -126,
-         "point": 19.5
-        },
-        {
-         "name": "Over",
-         "description": "Jaylon Tyson",
-         "price": -114,
-         "point": 16.5
-        },
-        {
-         "name": "Under",
-         "description": "Jaylon Tyson",
-         "price": -115,
-         "point": 16.5
-        },
-        {
-         "name": "Over",
-         "description": "Meleek Thomas",
-         "price": -107,
-         "point": 15.5
-        },
-        {
-         "name": "Under",
-         "description": "Meleek Thomas",
-         "price": -123,
-         "point": 15.5
-        },
-        {
-         "name": "Over",
-         "description": "Nic Claxton",
-         "price": -109,
-         "point": 14.5
-        },
-        {
-         "name": "Under",
-         "description": "Nic Claxton",
-         "price": -120,
-         "point": 14.5
-        },
-        {
-         "name": "Over",
-         "description": "Isaac Okoro",
-         "price": -101,
-         "point": 14.5
-        },
-        {
-         "name": "Under",
-         "description": "Isaac Okoro",
-         "price": -130,
-         "point": 14.5
-        },
-        {
-         "name": "Over",
-         "description": "Sam Merrill",
-         "price": -122,
-         "point": 13.5
-        },
-        {
-         "name": "Under",
-         "description": "Sam Merrill",
-         "price": -108,
-         "point": 13.5
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "espnbet",
-     "title": "theScore Bet",
-     "markets": [
-      {
-       "key": "player_points",
-       "last_update": "2026-12-03T21:00:14Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Donovan Mitchell",
-         "price": -125,
-         "point": 27.5
-        },
-        {
-         "name": "Under",
-         "description": "Donovan Mitchell",
-         "price": -105,
-         "point": 27.5
-        },
-        {
-         "name": "Over",
-         "description": "Matas Buzelis",
-         "price": -105,
-         "point": 19.5
-        },
-        {
-         "name": "Under",
-         "description": "Matas Buzelis",
-         "price": -125,
-         "point": 19.5
-        },
-        {
-         "name": "Over",
-         "description": "James Harden",
-         "price": -110,
-         "point": 20.5
-        },
-        {
-         "name": "Under",
-         "description": "James Harden",
-         "price": -120,
-         "point": 20.5
-        },
-        {
-         "name": "Over",
-         "description": "Jarrett Allen",
-         "price": -110,
-         "point": 15.5
-        },
-        {
-         "name": "Under",
-         "description": "Jarrett Allen",
-         "price": -120,
-         "point": 15.5
-        },
-        {
-         "name": "Over",
-         "description": "Buddy Hield",
-         "price": -125,
-         "point": 12.5
-        },
-        {
-         "name": "Under",
-         "description": "Buddy Hield",
-         "price": -105,
-         "point": 12.5
-        },
-        {
-         "name": "Over",
-         "description": "Jalen Smith",
-         "price": -120,
-         "point": 15.5
-        },
-        {
-         "name": "Under",
-         "description": "Jalen Smith",
-         "price": -110,
-         "point": 15.5
-        },
-        {
-         "name": "Over",
-         "description": "Josh Giddey",
-         "price": -115,
-         "point": 13.5
-        },
-        {
-         "name": "Under",
-         "description": "Josh Giddey",
-         "price": -115,
-         "point": 13.5
-        },
-        {
-         "name": "Over",
-         "description": "Meleek Thomas",
-         "price": -130,
-         "point": 9.5
-        },
-        {
-         "name": "Under",
-         "description": "Meleek Thomas",
-         "price": 100,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Tre Jones",
-         "price": -125,
-         "point": 12.5
-        },
-        {
-         "name": "Under",
-         "description": "Tre Jones",
-         "price": -105,
-         "point": 12.5
-        },
-        {
-         "name": "Over",
-         "description": "Peyton Watson",
-         "price": -105,
-         "point": 12.5
-        },
-        {
-         "name": "Under",
-         "description": "Peyton Watson",
-         "price": -125,
-         "point": 12.5
-        },
-        {
-         "name": "Over",
-         "description": "Isaac Okoro",
-         "price": -110,
-         "point": 9.5
-        },
-        {
-         "name": "Under",
-         "description": "Isaac Okoro",
-         "price": -120,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Sam Merrill",
-         "price": -115,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Sam Merrill",
-         "price": -115,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Jaylon Tyson",
-         "price": -105,
-         "point": 9.5
-        },
-        {
-         "name": "Under",
-         "description": "Jaylon Tyson",
-         "price": -125,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Patrick Williams",
-         "price": -115,
-         "point": 6.5
-        },
-        {
-         "name": "Under",
-         "description": "Patrick Williams",
-         "price": -115,
-         "point": 6.5
-        },
-        {
-         "name": "Over",
-         "description": "Nic Claxton",
-         "price": -125,
-         "point": 7.5
-        },
-        {
-         "name": "Under",
-         "description": "Nic Claxton",
-         "price": -105,
-         "point": 7.5
-        }
-       ]
-      },
-      {
-       "key": "player_points_rebounds_assists",
-       "last_update": "2026-12-03T21:00:14Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Donovan Mitchell",
-         "price": -105,
-         "point": 38.5
-        },
-        {
-         "name": "Under",
-         "description": "Donovan Mitchell",
-         "price": -125,
-         "point": 38.5
-        },
-        {
-         "name": "Over",
-         "description": "Josh Giddey",
-         "price": -120,
-         "point": 30.5
-        },
-        {
-         "name": "Under",
-         "description": "Josh Giddey",
-         "price": -110,
-         "point": 30.5
-        },
-        {
-         "name": "Over",
-         "description": "Jalen Smith",
-         "price": -110,
-         "point": 26.5
-        },
-        {
-         "name": "Under",
-         "description": "Jalen Smith",
-         "price": -120,
-         "point": 26.5
-        },
-        {
-         "name": "Over",
-         "description": "Matas Buzelis",
-         "price": -125,
-         "point": 26.5
-        },
-        {
-         "name": "Under",
-         "description": "Matas Buzelis",
-         "price": -105,
-         "point": 26.5
-        },
-        {
-         "name": "Over",
-         "description": "James Harden",
-         "price": -125,
-         "point": 31.5
-        },
-        {
-         "name": "Under",
-         "description": "James Harden",
-         "price": -105,
-         "point": 31.5
-        },
-        {
-         "name": "Over",
-         "description": "Jarrett Allen",
-         "price": -105,
-         "point": 27.5
-        },
-        {
-         "name": "Under",
-         "description": "Jarrett Allen",
-         "price": -125,
-         "point": 27.5
-        },
-        {
-         "name": "Over",
-         "description": "Tre Jones",
-         "price": -125,
-         "point": 20.5
-        },
-        {
-         "name": "Under",
-         "description": "Tre Jones",
-         "price": -105,
-         "point": 20.5
-        },
-        {
-         "name": "Over",
-         "description": "Buddy Hield",
-         "price": -110,
-         "point": 19.5
-        },
-        {
-         "name": "Under",
-         "description": "Buddy Hield",
-         "price": -120,
-         "point": 19.5
-        },
-        {
-         "name": "Over",
-         "description": "Peyton Watson",
-         "price": -110,
-         "point": 19.5
-        },
-        {
-         "name": "Under",
-         "description": "Peyton Watson",
-         "price": -120,
-         "point": 19.5
-        },
-        {
-         "name": "Over",
-         "description": "Jaylon Tyson",
-         "price": -115,
-         "point": 16.5
-        },
-        {
-         "name": "Under",
-         "description": "Jaylon Tyson",
-         "price": -115,
-         "point": 16.5
-        },
-        {
-         "name": "Over",
-         "description": "Sam Merrill",
-         "price": -120,
-         "point": 13.5
-        },
-        {
-         "name": "Under",
-         "description": "Sam Merrill",
-         "price": -110,
-         "point": 13.5
-        },
-        {
-         "name": "Over",
-         "description": "Nic Claxton",
-         "price": -110,
-         "point": 14.5
-        },
-        {
-         "name": "Under",
-         "description": "Nic Claxton",
-         "price": -120,
-         "point": 14.5
-        },
-        {
-         "name": "Over",
-         "description": "Isaac Okoro",
-         "price": -105,
-         "point": 14.5
-        },
-        {
-         "name": "Under",
-         "description": "Isaac Okoro",
-         "price": -125,
-         "point": 14.5
-        },
-        {
-         "name": "Over",
-         "description": "Meleek Thomas",
-         "price": -105,
-         "point": 15.5
-        },
-        {
-         "name": "Under",
-         "description": "Meleek Thomas",
-         "price": -125,
-         "point": 15.5
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "betmgm",
-     "title": "BetMGM",
-     "markets": [
-      {
-       "key": "player_points",
-       "last_update": "2026-12-03T20:56:41Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Jalen Smith",
-         "price": -120,
-         "point": 14.5
-        },
-        {
-         "name": "Under",
-         "description": "Jalen Smith",
-         "price": -110,
-         "point": 14.5
-        },
-        {
-         "name": "Over",
-         "description": "Patrick Williams",
-         "price": -105,
-         "point": 6.5
-        },
-        {
-         "name": "Under",
-         "description": "Patrick Williams",
-         "price": -125,
-         "point": 6.5
-        },
-        {
-         "name": "Over",
-         "description": "James Harden",
-         "price": -105,
-         "point": 20.5
-        },
-        {
-         "name": "Under",
-         "description": "James Harden",
-         "price": -125,
-         "point": 20.5
-        },
-        {
-         "name": "Over",
-         "description": "Donovan Mitchell",
-         "price": -120,
-         "point": 27.5
-        },
-        {
-         "name": "Under",
-         "description": "Donovan Mitchell",
-         "price": -110,
-         "point": 27.5
-        },
-        {
-         "name": "Over",
-         "description": "Matas Buzelis",
-         "price": -120,
-         "point": 18.5
-        },
-        {
-         "name": "Under",
-         "description": "Matas Buzelis",
-         "price": -110,
-         "point": 18.5
-        },
-        {
-         "name": "Over",
-         "description": "Josh Giddey",
-         "price": -115,
-         "point": 13.5
-        },
-        {
-         "name": "Under",
-         "description": "Josh Giddey",
-         "price": -115,
-         "point": 13.5
-        },
-        {
-         "name": "Over",
-         "description": "Nic Claxton",
-         "price": -120,
-         "point": 7.5
-        },
-        {
-         "name": "Under",
-         "description": "Nic Claxton",
-         "price": -110,
-         "point": 7.5
-        },
-        {
-         "name": "Over",
-         "description": "Sam Merrill",
-         "price": -120,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Sam Merrill",
-         "price": -110,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Isaac Okoro",
-         "price": -125,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Isaac Okoro",
-         "price": -105,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Jaylon Tyson",
-         "price": -115,
-         "point": 9.5
-        },
-        {
-         "name": "Under",
-         "description": "Jaylon Tyson",
-         "price": -115,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Meleek Thomas",
-         "price": -110,
-         "point": 10.5
-        },
-        {
-         "name": "Under",
-         "description": "Meleek Thomas",
-         "price": -120,
-         "point": 10.5
-        },
-        {
-         "name": "Over",
-         "description": "Buddy Hield",
-         "price": -105,
-         "point": 13.5
-        },
-        {
-         "name": "Under",
-         "description": "Buddy Hield",
-         "price": -125,
-         "point": 13.5
-        },
-        {
-         "name": "Over",
-         "description": "Jarrett Allen",
-         "price": -115,
-         "point": 15.5
-        },
-        {
-         "name": "Under",
-         "description": "Jarrett Allen",
-         "price": -115,
-         "point": 15.5
-        },
-        {
-         "name": "Over",
-         "description": "Peyton Watson",
-         "price": -135,
-         "point": 11.5
-        },
-        {
-         "name": "Under",
-         "description": "Peyton Watson",
-         "price": 100,
-         "point": 11.5
-        },
-        {
-         "name": "Over",
-         "description": "Tre Jones",
-         "price": -120,
-         "point": 12.5
-        },
-        {
-         "name": "Under",
-         "description": "Tre Jones",
-         "price": -110,
-         "point": 12.5
-        }
-       ]
-      },
-      {
-       "key": "player_points_rebounds_assists",
-       "last_update": "2026-12-03T20:56:41Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Jalen Smith",
-         "price": -115,
-         "point": 25.5
-        },
-        {
-         "name": "Under",
-         "description": "Jalen Smith",
-         "price": -115,
-         "point": 25.5
-        },
-        {
-         "name": "Over",
-         "description": "Matas Buzelis",
-         "price": -120,
-         "point": 26.5
-        },
-        {
-         "name": "Under",
-         "description": "Matas Buzelis",
-         "price": -111,
-         "point": 26.5
-        },
-        {
-         "name": "Over",
-         "description": "Donovan Mitchell",
-         "price": -120,
-         "point": 37.5
-        },
-        {
-         "name": "Under",
-         "description": "Donovan Mitchell",
-         "price": -110,
-         "point": 37.5
-        },
-        {
-         "name": "Over",
-         "description": "Isaac Okoro",
-         "price": -111,
-         "point": 13.5
-        },
-        {
-         "name": "Under",
-         "description": "Isaac Okoro",
-         "price": -120,
-         "point": 13.5
-        },
-        {
-         "name": "Over",
-         "description": "James Harden",
-         "price": -115,
-         "point": 32.5
-        },
-        {
-         "name": "Under",
-         "description": "James Harden",
-         "price": -115,
-         "point": 32.5
-        },
-        {
-         "name": "Over",
-         "description": "Josh Giddey",
-         "price": -115,
-         "point": 31.5
-        },
-        {
-         "name": "Under",
-         "description": "Josh Giddey",
-         "price": -115,
-         "point": 31.5
-        },
-        {
-         "name": "Over",
-         "description": "Jarrett Allen",
-         "price": -115,
-         "point": 27.5
-        },
-        {
-         "name": "Under",
-         "description": "Jarrett Allen",
-         "price": -115,
-         "point": 27.5
-        },
-        {
-         "name": "Over",
-         "description": "Buddy Hield",
-         "price": -120,
-         "point": 19.5
-        },
-        {
-         "name": "Under",
-         "description": "Buddy Hield",
-         "price": -111,
-         "point": 19.5
-        },
-        {
-         "name": "Over",
-         "description": "Peyton Watson",
-         "price": -111,
-         "point": 19.5
-        },
-        {
-         "name": "Under",
-         "description": "Peyton Watson",
-         "price": -118,
-         "point": 19.5
-        },
-        {
-         "name": "Over",
-         "description": "Tre Jones",
-         "price": -125,
-         "point": 20.5
-        },
-        {
-         "name": "Under",
-         "description": "Tre Jones",
-         "price": -105,
-         "point": 20.5
-        },
-        {
-         "name": "Over",
-         "description": "Sam Merrill",
-         "price": -111,
-         "point": 13.5
-        },
-        {
-         "name": "Under",
-         "description": "Sam Merrill",
-         "price": -120,
-         "point": 13.5
-        },
-        {
-         "name": "Over",
-         "description": "Meleek Thomas",
-         "price": -135,
-         "point": 14.5
-        },
-        {
-         "name": "Under",
-         "description": "Meleek Thomas",
-         "price": 100,
-         "point": 14.5
-        },
-        {
-         "name": "Over",
-         "description": "Nic Claxton",
-         "price": -135,
-         "point": 13.5
-        },
-        {
-         "name": "Under",
-         "description": "Nic Claxton",
-         "price": 100,
-         "point": 13.5
-        },
-        {
-         "name": "Over",
-         "description": "Jaylon Tyson",
-         "price": -120,
-         "point": 16.5
-        },
-        {
-         "name": "Under",
-         "description": "Jaylon Tyson",
-         "price": -110,
-         "point": 16.5
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "c2d0bca6e7481862bbe33b6af92850ed",
-   "sport_key": "basketball_nba",
-   "sport_title": "NBA",
-   "commence_time": "2026-12-04T03:10:00Z",
-   "home_team": "Portland Trail Blazers",
-   "away_team": "Utah Jazz",
-   "bookmakers": [
-    {
-     "key": "fanduel",
-     "title": "FanDuel",
-     "last_update": "2026-12-03T20:59:55Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-03T20:59:55Z",
-       "outcomes": [
-        {
-         "name": "Portland Trail Blazers",
-         "price": -370
-        },
-        {
-         "name": "Utah Jazz",
-         "price": 295
-        }
-       ]
-      },
-      {
-       "key": "spreads",
-       "last_update": "2026-12-03T20:59:55Z",
-       "outcomes": [
-        {
-         "name": "Portland Trail Blazers",
-         "price": -106,
-         "point": -10.5
-        },
-        {
-         "name": "Utah Jazz",
-         "price": -114,
-         "point": 10.5
-        }
-       ]
-      },
-      {
-       "key": "totals",
-       "last_update": "2026-12-03T20:59:55Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "price": -112,
-         "point": 225.5
-        },
-        {
-         "name": "Under",
-         "price": -108,
-         "point": 225.5
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "draftkings",
-     "title": "DraftKings",
-     "last_update": "2026-12-03T20:59:25Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-03T20:59:25Z",
-       "outcomes": [
-        {
-         "name": "Portland Trail Blazers",
-         "price": -423
-        },
-        {
-         "name": "Utah Jazz",
-         "price": 331
-        }
-       ]
-      },
-      {
-       "key": "spreads",
-       "last_update": "2026-12-03T20:59:25Z",
-       "outcomes": [
-        {
-         "name": "Portland Trail Blazers",
-         "price": -108,
-         "point": -10.5
-        },
-        {
-         "name": "Utah Jazz",
-         "price": -112,
-         "point": 10.5
-        }
-       ]
-      },
-      {
-       "key": "totals",
-       "last_update": "2026-12-03T20:59:25Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "price": -112,
-         "point": 225.5
-        },
-        {
-         "name": "Under",
-         "price": -108,
-         "point": 225.5
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "espnbet",
-     "title": "theScore Bet",
-     "last_update": "2026-12-03T21:00:04Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-03T21:00:04Z",
-       "outcomes": [
-        {
-         "name": "Portland Trail Blazers",
-         "price": -450
-        },
-        {
-         "name": "Utah Jazz",
-         "price": 340
-        }
-       ]
-      },
-      {
-       "key": "spreads",
-       "last_update": "2026-12-03T21:00:04Z",
-       "outcomes": [
-        {
-         "name": "Portland Trail Blazers",
-         "price": -110,
-         "point": -10.5
-        },
-        {
-         "name": "Utah Jazz",
-         "price": -110,
-         "point": 10.5
-        }
-       ]
-      },
-      {
-       "key": "totals",
-       "last_update": "2026-12-03T21:00:04Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "price": -110,
-         "point": 225.5
-        },
-        {
-         "name": "Under",
-         "price": -110,
-         "point": 225.5
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "betmgm",
-     "title": "BetMGM",
-     "last_update": "2026-12-03T21:00:23Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-03T21:00:23Z",
-       "outcomes": [
-        {
-         "name": "Portland Trail Blazers",
-         "price": -400
-        },
-        {
-         "name": "Utah Jazz",
-         "price": 310
-        }
-       ]
-      },
-      {
-       "key": "spreads",
-       "last_update": "2026-12-03T21:00:23Z",
-       "outcomes": [
-        {
-         "name": "Portland Trail Blazers",
-         "price": -108,
-         "point": -10.5
-        },
-        {
-         "name": "Utah Jazz",
-         "price": -110,
-         "point": 10.5
-        }
-       ]
-      },
-      {
-       "key": "totals",
-       "last_update": "2026-12-03T21:00:23Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "price": -110,
-         "point": 225.5
-        },
-        {
-         "name": "Under",
-         "price": -108,
-         "point": 225.5
-        }
-       ]
-      }
-     ]
-    }
-   ],
-   "props": [
-    {
-     "key": "fanduel",
-     "title": "FanDuel",
-     "markets": [
-      {
-       "key": "player_points",
-       "last_update": "2026-12-03T21:00:14Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Brice Sensabaugh",
-         "price": -108,
-         "point": 15.5
-        },
-        {
-         "name": "Under",
-         "description": "Brice Sensabaugh",
-         "price": -122,
-         "point": 15.5
-        },
-        {
-         "name": "Over",
-         "description": "Jaxson Hayes",
-         "price": 102,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Jaxson Hayes",
-         "price": -136,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Darryn Peterson",
-         "price": 104,
-         "point": 18.5
-        },
-        {
-         "name": "Under",
-         "description": "Darryn Peterson",
-         "price": -138,
-         "point": 18.5
-        },
-        {
-         "name": "Over",
-         "description": "Deni Avdija",
-         "price": 100,
-         "point": 24.5
-        },
-        {
-         "name": "Under",
-         "description": "Deni Avdija",
-         "price": -132,
-         "point": 24.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja Morant",
-         "price": -128,
-         "point": 17.5
-        },
-        {
-         "name": "Under",
-         "description": "Ja Morant",
-         "price": -104,
-         "point": 17.5
-        },
-        {
-         "name": "Over",
-         "description": "Toumani Camara",
-         "price": -118,
-         "point": 11.5
-        },
-        {
-         "name": "Under",
-         "description": "Toumani Camara",
-         "price": -112,
-         "point": 11.5
-        },
-        {
-         "name": "Over",
-         "description": "Jusuf Nurkic",
-         "price": -130,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Jusuf Nurkic",
-         "price": -102,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Ace Bailey",
-         "price": -102,
-         "point": 14.5
-        },
-        {
-         "name": "Under",
-         "description": "Ace Bailey",
-         "price": -130,
-         "point": 14.5
-        },
-        {
-         "name": "Over",
-         "description": "Jrue Holiday",
-         "price": -132,
-         "point": 13.5
-        },
-        {
-         "name": "Under",
-         "description": "Jrue Holiday",
-         "price": 100,
-         "point": 13.5
-        },
-        {
-         "name": "Over",
-         "description": "Sidy Cissoko",
-         "price": -112,
-         "point": 7.5
-        },
-        {
-         "name": "Under",
-         "description": "Sidy Cissoko",
-         "price": -118,
-         "point": 7.5
-        },
-        {
-         "name": "Over",
-         "description": "Keyonte George",
-         "price": -120,
-         "point": 20.5
-        },
-        {
-         "name": "Under",
-         "description": "Keyonte George",
-         "price": -110,
-         "point": 20.5
-        },
-        {
-         "name": "Over",
-         "description": "Scoot Henderson",
-         "price": -104,
-         "point": 13.5
-        },
-        {
-         "name": "Under",
-         "description": "Scoot Henderson",
-         "price": -128,
-         "point": 13.5
-        },
-        {
-         "name": "Over",
-         "description": "Donovan Clingan",
-         "price": -114,
-         "point": 11.5
-        },
-        {
-         "name": "Under",
-         "description": "Donovan Clingan",
-         "price": -114,
-         "point": 11.5
-        }
-       ]
-      },
-      {
-       "key": "player_points_rebounds_assists",
-       "last_update": "2026-12-03T21:00:14Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Brice Sensabaugh",
-         "price": -110,
-         "point": 22.5
-        },
-        {
-         "name": "Under",
-         "description": "Brice Sensabaugh",
-         "price": -120,
-         "point": 22.5
-        },
-        {
-         "name": "Over",
-         "description": "Darryn Peterson",
-         "price": -110,
-         "point": 26.5
-        },
-        {
-         "name": "Under",
-         "description": "Darryn Peterson",
-         "price": -122,
-         "point": 26.5
-        },
-        {
-         "name": "Over",
-         "description": "Toumani Camara",
-         "price": -110,
-         "point": 18.5
-        },
-        {
-         "name": "Under",
-         "description": "Toumani Camara",
-         "price": -120,
-         "point": 18.5
-        },
-        {
-         "name": "Over",
-         "description": "Deni Avdija",
-         "price": -122,
-         "point": 36.5
-        },
-        {
-         "name": "Under",
-         "description": "Deni Avdija",
-         "price": -108,
-         "point": 36.5
-        },
-        {
-         "name": "Over",
-         "description": "Jusuf Nurkic",
-         "price": -102,
-         "point": 24.5
-        },
-        {
-         "name": "Under",
-         "description": "Jusuf Nurkic",
-         "price": -130,
-         "point": 24.5
-        },
-        {
-         "name": "Over",
-         "description": "Ace Bailey",
-         "price": -118,
-         "point": 21.5
-        },
-        {
-         "name": "Under",
-         "description": "Ace Bailey",
-         "price": -112,
-         "point": 21.5
-        },
-        {
-         "name": "Over",
-         "description": "Jrue Holiday",
-         "price": -118,
-         "point": 22.5
-        },
-        {
-         "name": "Under",
-         "description": "Jrue Holiday",
-         "price": -112,
-         "point": 22.5
-        },
-        {
-         "name": "Over",
-         "description": "Sidy Cissoko",
-         "price": -102,
-         "point": 13.5
-        },
-        {
-         "name": "Under",
-         "description": "Sidy Cissoko",
-         "price": -130,
-         "point": 13.5
-        },
-        {
-         "name": "Over",
-         "description": "Scoot Henderson",
-         "price": -118,
-         "point": 18.5
-        },
-        {
-         "name": "Under",
-         "description": "Scoot Henderson",
-         "price": -112,
-         "point": 18.5
-        },
-        {
-         "name": "Over",
-         "description": "Donovan Clingan",
-         "price": -122,
-         "point": 25.5
-        },
-        {
-         "name": "Under",
-         "description": "Donovan Clingan",
-         "price": -108,
-         "point": 25.5
-        },
-        {
-         "name": "Over",
-         "description": "Keyonte George",
-         "price": -122,
-         "point": 29.5
-        },
-        {
-         "name": "Under",
-         "description": "Keyonte George",
-         "price": -110,
-         "point": 29.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja Morant",
-         "price": -118,
-         "point": 27.5
-        },
-        {
-         "name": "Under",
-         "description": "Ja Morant",
-         "price": -112,
-         "point": 27.5
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "draftkings",
-     "title": "DraftKings",
-     "markets": [
-      {
-       "key": "player_points",
-       "last_update": "2026-12-03T20:59:29Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Deni Avdija",
-         "price": -113,
-         "point": 23.5
-        },
-        {
-         "name": "Under",
-         "description": "Deni Avdija",
-         "price": -113,
-         "point": 23.5
-        },
-        {
-         "name": "Over",
-         "description": "Keyonte George",
-         "price": -116,
-         "point": 20.5
-        },
-        {
-         "name": "Under",
-         "description": "Keyonte George",
-         "price": -110,
-         "point": 20.5
-        },
-        {
-         "name": "Over",
-         "description": "Darryn Peterson",
-         "price": -109,
-         "point": 18.5
-        },
-        {
-         "name": "Under",
-         "description": "Darryn Peterson",
-         "price": -117,
-         "point": 18.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja Morant",
-         "price": -114,
-         "point": 17.5
-        },
-        {
-         "name": "Under",
-         "description": "Ja Morant",
-         "price": -112,
-         "point": 17.5
-        },
-        {
-         "name": "Over",
-         "description": "Brice Sensabaugh",
-         "price": -105,
-         "point": 15.5
-        },
-        {
-         "name": "Under",
-         "description": "Brice Sensabaugh",
-         "price": -121,
-         "point": 15.5
-        },
-        {
-         "name": "Over",
-         "description": "Ace Bailey",
-         "price": -104,
-         "point": 14.5
-        },
-        {
-         "name": "Under",
-         "description": "Ace Bailey",
-         "price": -123,
-         "point": 14.5
-        },
-        {
-         "name": "Over",
-         "description": "Jrue Holiday",
-         "price": -103,
-         "point": 14.5
-        },
-        {
-         "name": "Under",
-         "description": "Jrue Holiday",
-         "price": -124,
-         "point": 14.5
-        },
-        {
-         "name": "Over",
-         "description": "Scoot Henderson",
-         "price": -102,
-         "point": 13.5
-        },
-        {
-         "name": "Under",
-         "description": "Scoot Henderson",
-         "price": -125,
-         "point": 13.5
-        },
-        {
-         "name": "Over",
-         "description": "Donovan Clingan",
-         "price": -121,
-         "point": 11.5
-        },
-        {
-         "name": "Under",
-         "description": "Donovan Clingan",
-         "price": -106,
-         "point": 11.5
-        },
-        {
-         "name": "Over",
-         "description": "Toumani Camara",
-         "price": -119,
-         "point": 11.5
-        },
-        {
-         "name": "Under",
-         "description": "Toumani Camara",
-         "price": -107,
-         "point": 11.5
-        },
-        {
-         "name": "Over",
-         "description": "Jusuf Nurkic",
-         "price": -128,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Jusuf Nurkic",
+         "description": "Kingston Flemings",
          "price": 101,
-         "point": 8.5
+         "point": 7.5
         },
         {
          "name": "Over",
-         "description": "Jaxson Hayes",
-         "price": -106,
+         "description": "Kentavious Caldwell-Pope",
+         "price": -117,
+         "point": 4.5
+        },
+        {
+         "name": "Under",
+         "description": "Kentavious Caldwell-Pope",
+         "price": -109,
+         "point": 4.5
+        }
+       ]
+      },
+      {
+       "key": "player_points_rebounds_assists",
+       "last_update": "2026-12-04T10:40:12Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Jalen Johnson",
+         "price": -107,
+         "point": 41.5
+        },
+        {
+         "name": "Under",
+         "description": "Jalen Johnson",
+         "price": -123,
+         "point": 41.5
+        },
+        {
+         "name": "Over",
+         "description": "Joel Embiid",
+         "price": -114,
+         "point": 38.5
+        },
+        {
+         "name": "Under",
+         "description": "Joel Embiid",
+         "price": -116,
+         "point": 38.5
+        },
+        {
+         "name": "Over",
+         "description": "Tyrese Maxey",
+         "price": -105,
+         "point": 35.5
+        },
+        {
+         "name": "Under",
+         "description": "Tyrese Maxey",
+         "price": -125,
+         "point": 35.5
+        },
+        {
+         "name": "Over",
+         "description": "LeBron James",
+         "price": -111,
+         "point": 34.5
+        },
+        {
+         "name": "Under",
+         "description": "LeBron James",
+         "price": -119,
+         "point": 34.5
+        },
+        {
+         "name": "Over",
+         "description": "Nickeil Alexander-Walker",
+         "price": -108,
+         "point": 27.5
+        },
+        {
+         "name": "Under",
+         "description": "Nickeil Alexander-Walker",
+         "price": -121,
+         "point": 27.5
+        },
+        {
+         "name": "Over",
+         "description": "Dyson Daniels",
+         "price": -120,
+         "point": 26.5
+        },
+        {
+         "name": "Under",
+         "description": "Dyson Daniels",
+         "price": -110,
+         "point": 26.5
+        },
+        {
+         "name": "Over",
+         "description": "Onyeka Okongwu",
+         "price": -116,
+         "point": 25.5
+        },
+        {
+         "name": "Under",
+         "description": "Onyeka Okongwu",
+         "price": -113,
+         "point": 25.5
+        },
+        {
+         "name": "Over",
+         "description": "VJ Edgecombe",
+         "price": -107,
+         "point": 25.5
+        },
+        {
+         "name": "Under",
+         "description": "VJ Edgecombe",
+         "price": -122,
+         "point": 25.5
+        },
+        {
+         "name": "Over",
+         "description": "Aaron Wiggins",
+         "price": -105,
+         "point": 16.5
+        },
+        {
+         "name": "Under",
+         "description": "Aaron Wiggins",
+         "price": -125,
+         "point": 16.5
+        },
+        {
+         "name": "Over",
+         "description": "Kingston Flemings",
+         "price": -103,
+         "point": 15.5
+        },
+        {
+         "name": "Under",
+         "description": "Kingston Flemings",
+         "price": -128,
+         "point": 15.5
+        },
+        {
+         "name": "Over",
+         "description": "Anfernee Simons",
+         "price": -113,
+         "point": 12.5
+        },
+        {
+         "name": "Under",
+         "description": "Anfernee Simons",
+         "price": -116,
+         "point": 12.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "fanduel",
+     "title": "FanDuel",
+     "markets": [
+      {
+       "key": "player_points",
+       "last_update": "2026-12-04T10:40:05Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Kentavious Caldwell-Pope",
+         "price": -120,
+         "point": 4.5
+        },
+        {
+         "name": "Under",
+         "description": "Kentavious Caldwell-Pope",
+         "price": -110,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Anfernee Simons",
+         "price": -118,
          "point": 8.5
         },
         {
          "name": "Under",
-         "description": "Jaxson Hayes",
-         "price": -121,
+         "description": "Anfernee Simons",
+         "price": -112,
          "point": 8.5
         },
         {
          "name": "Over",
-         "description": "Sidy Cissoko",
-         "price": -125,
+         "description": "Nickeil Alexander-Walker",
+         "price": 100,
+         "point": 21.5
+        },
+        {
+         "name": "Under",
+         "description": "Nickeil Alexander-Walker",
+         "price": -132,
+         "point": 21.5
+        },
+        {
+         "name": "Over",
+         "description": "LeBron James",
+         "price": -114,
+         "point": 18.5
+        },
+        {
+         "name": "Under",
+         "description": "LeBron James",
+         "price": -114,
+         "point": 18.5
+        },
+        {
+         "name": "Over",
+         "description": "Tyrese Maxey",
+         "price": -102,
+         "point": 25.5
+        },
+        {
+         "name": "Under",
+         "description": "Tyrese Maxey",
+         "price": -130,
+         "point": 25.5
+        },
+        {
+         "name": "Over",
+         "description": "Dyson Daniels",
+         "price": -114,
+         "point": 10.5
+        },
+        {
+         "name": "Under",
+         "description": "Dyson Daniels",
+         "price": -114,
+         "point": 10.5
+        },
+        {
+         "name": "Over",
+         "description": "Aaron Wiggins",
+         "price": -122,
+         "point": 10.5
+        },
+        {
+         "name": "Under",
+         "description": "Aaron Wiggins",
+         "price": -108,
+         "point": 10.5
+        },
+        {
+         "name": "Over",
+         "description": "Luguentz Dort",
+         "price": -118,
+         "point": 9.5
+        },
+        {
+         "name": "Under",
+         "description": "Luguentz Dort",
+         "price": -112,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "VJ Edgecombe",
+         "price": -128,
+         "point": 13.5
+        },
+        {
+         "name": "Under",
+         "description": "VJ Edgecombe",
+         "price": -104,
+         "point": 13.5
+        },
+        {
+         "name": "Over",
+         "description": "Joel Embiid",
+         "price": -112,
+         "point": 23.5
+        },
+        {
+         "name": "Under",
+         "description": "Joel Embiid",
+         "price": -118,
+         "point": 23.5
+        },
+        {
+         "name": "Over",
+         "description": "Jalen Johnson",
+         "price": -122,
+         "point": 22.5
+        },
+        {
+         "name": "Under",
+         "description": "Jalen Johnson",
+         "price": -108,
+         "point": 22.5
+        },
+        {
+         "name": "Over",
+         "description": "Dominick Barlow",
+         "price": -110,
+         "point": 9.5
+        },
+        {
+         "name": "Under",
+         "description": "Dominick Barlow",
+         "price": -120,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Onyeka Okongwu",
+         "price": -110,
+         "point": 14.5
+        },
+        {
+         "name": "Under",
+         "description": "Onyeka Okongwu",
+         "price": -120,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "Kingston Flemings",
+         "price": -132,
          "point": 7.5
         },
         {
          "name": "Under",
-         "description": "Sidy Cissoko",
-         "price": -102,
+         "description": "Kingston Flemings",
+         "price": 100,
          "point": 7.5
         }
        ]
       },
       {
        "key": "player_points_rebounds_assists",
-       "last_update": "2026-12-03T20:59:29Z",
+       "last_update": "2026-12-04T10:40:05Z",
        "outcomes": [
         {
          "name": "Over",
-         "description": "Deni Avdija",
-         "price": -120,
-         "point": 36.5
+         "description": "LeBron James",
+         "price": -114,
+         "point": 34.5
         },
         {
          "name": "Under",
-         "description": "Deni Avdija",
-         "price": -109,
-         "point": 36.5
+         "description": "LeBron James",
+         "price": -114,
+         "point": 34.5
         },
         {
          "name": "Over",
-         "description": "Keyonte George",
-         "price": -124,
-         "point": 29.5
+         "description": "Jalen Johnson",
+         "price": -128,
+         "point": 39.5
         },
         {
          "name": "Under",
-         "description": "Keyonte George",
-         "price": -106,
-         "point": 29.5
+         "description": "Jalen Johnson",
+         "price": -104,
+         "point": 39.5
         },
         {
          "name": "Over",
-         "description": "Ja Morant",
-         "price": -110,
-         "point": 27.5
-        },
-        {
-         "name": "Under",
-         "description": "Ja Morant",
-         "price": -120,
-         "point": 27.5
-        },
-        {
-         "name": "Over",
-         "description": "Darryn Peterson",
+         "description": "Nickeil Alexander-Walker",
          "price": -106,
          "point": 27.5
         },
         {
          "name": "Under",
-         "description": "Darryn Peterson",
-         "price": -124,
-         "point": 27.5
-        },
-        {
-         "name": "Over",
-         "description": "Donovan Clingan",
-         "price": -105,
-         "point": 26.5
-        },
-        {
-         "name": "Under",
-         "description": "Donovan Clingan",
-         "price": -126,
-         "point": 26.5
-        },
-        {
-         "name": "Over",
-         "description": "Jusuf Nurkic",
-         "price": -126,
-         "point": 23.5
-        },
-        {
-         "name": "Under",
-         "description": "Jusuf Nurkic",
-         "price": -105,
-         "point": 23.5
-        },
-        {
-         "name": "Over",
-         "description": "Jrue Holiday",
-         "price": -117,
-         "point": 22.5
-        },
-        {
-         "name": "Under",
-         "description": "Jrue Holiday",
-         "price": -113,
-         "point": 22.5
-        },
-        {
-         "name": "Over",
-         "description": "Brice Sensabaugh",
+         "description": "Nickeil Alexander-Walker",
          "price": -125,
-         "point": 21.5
-        },
-        {
-         "name": "Under",
-         "description": "Brice Sensabaugh",
-         "price": -105,
-         "point": 21.5
+         "point": 27.5
         },
         {
          "name": "Over",
-         "description": "Ace Bailey",
+         "description": "Anfernee Simons",
+         "price": -114,
+         "point": 12.5
+        },
+        {
+         "name": "Under",
+         "description": "Anfernee Simons",
+         "price": -114,
+         "point": 12.5
+        },
+        {
+         "name": "Over",
+         "description": "Tyrese Maxey",
          "price": -122,
-         "point": 21.5
+         "point": 34.5
         },
         {
          "name": "Under",
-         "description": "Ace Bailey",
+         "description": "Tyrese Maxey",
          "price": -108,
-         "point": 21.5
+         "point": 34.5
         },
         {
          "name": "Over",
-         "description": "Scoot Henderson",
-         "price": -119,
-         "point": 18.5
+         "description": "Joel Embiid",
+         "price": -106,
+         "point": 38.5
         },
         {
          "name": "Under",
-         "description": "Scoot Henderson",
-         "price": -111,
-         "point": 18.5
+         "description": "Joel Embiid",
+         "price": -125,
+         "point": 38.5
         },
         {
          "name": "Over",
-         "description": "Toumani Camara",
-         "price": -119,
-         "point": 18.5
+         "description": "Onyeka Okongwu",
+         "price": -125,
+         "point": 25.5
         },
         {
          "name": "Under",
-         "description": "Toumani Camara",
-         "price": -111,
-         "point": 18.5
+         "description": "Onyeka Okongwu",
+         "price": -106,
+         "point": 25.5
         },
         {
          "name": "Over",
-         "description": "Sidy Cissoko",
-         "price": -111,
-         "point": 13.5
+         "description": "Dyson Daniels",
+         "price": -108,
+         "point": 26.5
         },
         {
          "name": "Under",
-         "description": "Sidy Cissoko",
-         "price": -118,
-         "point": 13.5
+         "description": "Dyson Daniels",
+         "price": -122,
+         "point": 26.5
+        },
+        {
+         "name": "Over",
+         "description": "Aaron Wiggins",
+         "price": -122,
+         "point": 15.5
+        },
+        {
+         "name": "Under",
+         "description": "Aaron Wiggins",
+         "price": -108,
+         "point": 15.5
+        },
+        {
+         "name": "Over",
+         "description": "Kingston Flemings",
+         "price": -130,
+         "point": 14.5
+        },
+        {
+         "name": "Under",
+         "description": "Kingston Flemings",
+         "price": -102,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "VJ Edgecombe",
+         "price": -122,
+         "point": 24.5
+        },
+        {
+         "name": "Under",
+         "description": "VJ Edgecombe",
+         "price": -108,
+         "point": 24.5
         }
        ]
       }
@@ -3993,325 +869,349 @@
      "markets": [
       {
        "key": "player_points",
-       "last_update": "2026-12-03T21:00:13Z",
+       "last_update": "2026-12-04T10:40:04Z",
        "outcomes": [
         {
          "name": "Over",
-         "description": "Deni Avdija",
-         "price": -125,
-         "point": 23.5
+         "description": "Tyrese Maxey",
+         "price": -105,
+         "point": 25.5
         },
         {
          "name": "Under",
-         "description": "Deni Avdija",
-         "price": -105,
-         "point": 23.5
+         "description": "Tyrese Maxey",
+         "price": -125,
+         "point": 25.5
         },
         {
          "name": "Over",
-         "description": "Keyonte George",
-         "price": -120,
+         "description": "Jalen Johnson",
+         "price": -125,
+         "point": 22.5
+        },
+        {
+         "name": "Under",
+         "description": "Jalen Johnson",
+         "price": -105,
+         "point": 22.5
+        },
+        {
+         "name": "Over",
+         "description": "Nickeil Alexander-Walker",
+         "price": -125,
          "point": 20.5
         },
         {
          "name": "Under",
-         "description": "Keyonte George",
-         "price": -110,
+         "description": "Nickeil Alexander-Walker",
+         "price": -105,
          "point": 20.5
         },
         {
          "name": "Over",
-         "description": "Ja Morant",
-         "price": -105,
+         "description": "Joel Embiid",
+         "price": -115,
+         "point": 23.5
+        },
+        {
+         "name": "Under",
+         "description": "Joel Embiid",
+         "price": -115,
+         "point": 23.5
+        },
+        {
+         "name": "Over",
+         "description": "LeBron James",
+         "price": -115,
          "point": 18.5
         },
         {
          "name": "Under",
-         "description": "Ja Morant",
-         "price": -125,
+         "description": "LeBron James",
+         "price": -115,
          "point": 18.5
         },
         {
          "name": "Over",
-         "description": "Darryn Peterson",
-         "price": -125,
-         "point": 17.5
-        },
-        {
-         "name": "Under",
-         "description": "Darryn Peterson",
-         "price": -105,
-         "point": 17.5
-        },
-        {
-         "name": "Over",
-         "description": "Brice Sensabaugh",
+         "description": "Onyeka Okongwu",
          "price": -110,
-         "point": 15.5
-        },
-        {
-         "name": "Under",
-         "description": "Brice Sensabaugh",
-         "price": -120,
-         "point": 15.5
-        },
-        {
-         "name": "Over",
-         "description": "Donovan Clingan",
-         "price": -115,
-         "point": 11.5
-        },
-        {
-         "name": "Under",
-         "description": "Donovan Clingan",
-         "price": -115,
-         "point": 11.5
-        },
-        {
-         "name": "Over",
-         "description": "Scoot Henderson",
-         "price": -105,
-         "point": 13.5
-        },
-        {
-         "name": "Under",
-         "description": "Scoot Henderson",
-         "price": -125,
-         "point": 13.5
-        },
-        {
-         "name": "Over",
-         "description": "Toumani Camara",
-         "price": -120,
-         "point": 11.5
-        },
-        {
-         "name": "Under",
-         "description": "Toumani Camara",
-         "price": -110,
-         "point": 11.5
-        },
-        {
-         "name": "Over",
-         "description": "Ace Bailey",
-         "price": -105,
          "point": 14.5
         },
         {
          "name": "Under",
-         "description": "Ace Bailey",
-         "price": -125,
+         "description": "Onyeka Okongwu",
+         "price": -120,
          "point": 14.5
         },
         {
          "name": "Over",
-         "description": "Jrue Holiday",
-         "price": -130,
+         "description": "VJ Edgecombe",
+         "price": -125,
          "point": 13.5
         },
         {
          "name": "Under",
-         "description": "Jrue Holiday",
-         "price": 100,
+         "description": "VJ Edgecombe",
+         "price": -105,
          "point": 13.5
         },
         {
          "name": "Over",
-         "description": "Jaxson Hayes",
-         "price": 105,
-         "point": 8.5
+         "description": "Aaron Wiggins",
+         "price": -125,
+         "point": 10.5
         },
         {
          "name": "Under",
-         "description": "Jaxson Hayes",
-         "price": -140,
-         "point": 8.5
+         "description": "Aaron Wiggins",
+         "price": -105,
+         "point": 10.5
         },
         {
          "name": "Over",
-         "description": "Jusuf Nurkic",
+         "description": "Kingston Flemings",
          "price": -130,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Jusuf Nurkic",
-         "price": 100,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Sidy Cissoko",
-         "price": -115,
          "point": 7.5
         },
         {
          "name": "Under",
-         "description": "Sidy Cissoko",
-         "price": -115,
+         "description": "Kingston Flemings",
+         "price": 100,
          "point": 7.5
         },
         {
          "name": "Over",
-         "description": "Josh Okogie",
-         "price": 100,
-         "point": 5.5
+         "description": "Anfernee Simons",
+         "price": -120,
+         "point": 8.5
         },
         {
          "name": "Under",
-         "description": "Josh Okogie",
-         "price": -130,
-         "point": 5.5
+         "description": "Anfernee Simons",
+         "price": -110,
+         "point": 8.5
+        },
+        {
+         "name": "Over",
+         "description": "Dominick Barlow",
+         "price": -110,
+         "point": 9.5
+        },
+        {
+         "name": "Under",
+         "description": "Dominick Barlow",
+         "price": -120,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Dyson Daniels",
+         "price": -115,
+         "point": 10.5
+        },
+        {
+         "name": "Under",
+         "description": "Dyson Daniels",
+         "price": -115,
+         "point": 10.5
+        },
+        {
+         "name": "Over",
+         "description": "Luguentz Dort",
+         "price": -115,
+         "point": 9.5
+        },
+        {
+         "name": "Under",
+         "description": "Luguentz Dort",
+         "price": -115,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Kentavious Caldwell-Pope",
+         "price": -120,
+         "point": 4.5
+        },
+        {
+         "name": "Under",
+         "description": "Kentavious Caldwell-Pope",
+         "price": -110,
+         "point": 4.5
         }
        ]
       },
       {
        "key": "player_points_rebounds_assists",
-       "last_update": "2026-12-03T21:00:13Z",
+       "last_update": "2026-12-04T10:40:04Z",
        "outcomes": [
         {
          "name": "Over",
-         "description": "Deni Avdija",
-         "price": -125,
-         "point": 36.5
+         "description": "Jalen Johnson",
+         "price": -120,
+         "point": 40.5
         },
         {
          "name": "Under",
-         "description": "Deni Avdija",
-         "price": -105,
-         "point": 36.5
+         "description": "Jalen Johnson",
+         "price": -110,
+         "point": 40.5
         },
         {
          "name": "Over",
-         "description": "Jrue Holiday",
-         "price": -115,
-         "point": 22.5
+         "description": "Joel Embiid",
+         "price": -110,
+         "point": 38.5
         },
         {
          "name": "Under",
-         "description": "Jrue Holiday",
-         "price": -115,
-         "point": 22.5
+         "description": "Joel Embiid",
+         "price": -120,
+         "point": 38.5
         },
         {
          "name": "Over",
-         "description": "Ja Morant",
-         "price": -115,
+         "description": "Tyrese Maxey",
+         "price": -120,
+         "point": 34.5
+        },
+        {
+         "name": "Under",
+         "description": "Tyrese Maxey",
+         "price": -110,
+         "point": 34.5
+        },
+        {
+         "name": "Over",
+         "description": "LeBron James",
+         "price": -110,
+         "point": 34.5
+        },
+        {
+         "name": "Under",
+         "description": "LeBron James",
+         "price": -120,
+         "point": 34.5
+        },
+        {
+         "name": "Over",
+         "description": "Nickeil Alexander-Walker",
+         "price": -110,
          "point": 27.5
         },
         {
          "name": "Under",
-         "description": "Ja Morant",
-         "price": -115,
+         "description": "Nickeil Alexander-Walker",
+         "price": -120,
          "point": 27.5
         },
         {
          "name": "Over",
-         "description": "Keyonte George",
+         "description": "Onyeka Okongwu",
          "price": -120,
-         "point": 29.5
+         "point": 25.5
         },
         {
          "name": "Under",
-         "description": "Keyonte George",
+         "description": "Onyeka Okongwu",
          "price": -110,
-         "point": 29.5
+         "point": 25.5
         },
         {
          "name": "Over",
-         "description": "Donovan Clingan",
-         "price": -105,
+         "description": "Dyson Daniels",
+         "price": -115,
          "point": 26.5
         },
         {
          "name": "Under",
-         "description": "Donovan Clingan",
+         "description": "Dyson Daniels",
+         "price": -115,
+         "point": 26.5
+        },
+        {
+         "name": "Over",
+         "description": "VJ Edgecombe",
          "price": -125,
-         "point": 26.5
-        },
-        {
-         "name": "Over",
-         "description": "Jusuf Nurkic",
-         "price": -120,
-         "point": 23.5
+         "point": 24.5
         },
         {
          "name": "Under",
-         "description": "Jusuf Nurkic",
-         "price": -110,
-         "point": 23.5
-        },
-        {
-         "name": "Over",
-         "description": "Darryn Peterson",
-         "price": -120,
-         "point": 26.5
-        },
-        {
-         "name": "Under",
-         "description": "Darryn Peterson",
-         "price": -110,
-         "point": 26.5
-        },
-        {
-         "name": "Over",
-         "description": "Brice Sensabaugh",
+         "description": "VJ Edgecombe",
          "price": -105,
-         "point": 22.5
-        },
-        {
-         "name": "Under",
-         "description": "Brice Sensabaugh",
-         "price": -125,
-         "point": 22.5
+         "point": 24.5
         },
         {
          "name": "Over",
-         "description": "Scoot Henderson",
+         "description": "Aaron Wiggins",
          "price": -125,
-         "point": 18.5
+         "point": 15.5
         },
         {
          "name": "Under",
-         "description": "Scoot Henderson",
+         "description": "Aaron Wiggins",
          "price": -105,
-         "point": 18.5
+         "point": 15.5
         },
         {
          "name": "Over",
-         "description": "Toumani Camara",
-         "price": -120,
-         "point": 18.5
+         "description": "Dominick Barlow",
+         "price": -105,
+         "point": 17.5
         },
         {
          "name": "Under",
-         "description": "Toumani Camara",
-         "price": -110,
-         "point": 18.5
+         "description": "Dominick Barlow",
+         "price": -125,
+         "point": 17.5
         },
         {
          "name": "Over",
-         "description": "Ace Bailey",
-         "price": -120,
-         "point": 21.5
+         "description": "Kingston Flemings",
+         "price": -105,
+         "point": 15.5
         },
         {
          "name": "Under",
-         "description": "Ace Bailey",
-         "price": -110,
-         "point": 21.5
+         "description": "Kingston Flemings",
+         "price": -125,
+         "point": 15.5
         },
         {
          "name": "Over",
-         "description": "Sidy Cissoko",
-         "price": -110,
-         "point": 13.5
+         "description": "Luguentz Dort",
+         "price": -105,
+         "point": 14.5
         },
         {
          "name": "Under",
-         "description": "Sidy Cissoko",
-         "price": -120,
-         "point": 13.5
+         "description": "Luguentz Dort",
+         "price": -125,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "Anfernee Simons",
+         "price": -115,
+         "point": 12.5
+        },
+        {
+         "name": "Under",
+         "description": "Anfernee Simons",
+         "price": -115,
+         "point": 12.5
+        },
+        {
+         "name": "Over",
+         "description": "Kentavious Caldwell-Pope",
+         "price": -125,
+         "point": 8.5
+        },
+        {
+         "name": "Under",
+         "description": "Kentavious Caldwell-Pope",
+         "price": -105,
+         "point": 8.5
         }
        ]
       }
@@ -4323,265 +1223,1697 @@
      "markets": [
       {
        "key": "player_points",
-       "last_update": "2026-12-03T20:58:17Z",
+       "last_update": "2026-12-04T10:39:18Z",
        "outcomes": [
         {
          "name": "Over",
-         "description": "Deni Avdija",
-         "price": -120,
-         "point": 23.5
-        },
-        {
-         "name": "Under",
-         "description": "Deni Avdija",
-         "price": -110,
-         "point": 23.5
-        },
-        {
-         "name": "Over",
-         "description": "Jusuf Nurkic",
-         "price": -115,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Jusuf Nurkic",
-         "price": -115,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Sidy Cissoko",
-         "price": -130,
-         "point": 7.5
-        },
-        {
-         "name": "Under",
-         "description": "Sidy Cissoko",
-         "price": -105,
-         "point": 7.5
-        },
-        {
-         "name": "Over",
-         "description": "Ace Bailey",
-         "price": -125,
-         "point": 13.5
-        },
-        {
-         "name": "Under",
-         "description": "Ace Bailey",
-         "price": -105,
-         "point": 13.5
-        },
-        {
-         "name": "Over",
-         "description": "Brice Sensabaugh",
-         "price": -111,
-         "point": 15.5
-        },
-        {
-         "name": "Under",
-         "description": "Brice Sensabaugh",
-         "price": -120,
-         "point": 15.5
-        },
-        {
-         "name": "Over",
-         "description": "Donovan Clingan",
-         "price": -120,
-         "point": 11.5
-        },
-        {
-         "name": "Under",
-         "description": "Donovan Clingan",
-         "price": -111,
-         "point": 11.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja Morant",
-         "price": -125,
-         "point": 17.5
-        },
-        {
-         "name": "Under",
-         "description": "Ja Morant",
-         "price": -105,
-         "point": 17.5
-        },
-        {
-         "name": "Over",
-         "description": "Toumani Camara",
+         "description": "Aaron Wiggins",
          "price": -135,
-         "point": 11.5
+         "point": 10.5
         },
         {
          "name": "Under",
-         "description": "Toumani Camara",
+         "description": "Aaron Wiggins",
          "price": 100,
-         "point": 11.5
+         "point": 10.5
         },
         {
          "name": "Over",
-         "description": "Keyonte George",
-         "price": -120,
-         "point": 20.5
-        },
-        {
-         "name": "Under",
-         "description": "Keyonte George",
-         "price": -110,
-         "point": 20.5
-        },
-        {
-         "name": "Over",
-         "description": "Jaxson Hayes",
-         "price": -110,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Jaxson Hayes",
-         "price": -120,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Darryn Peterson",
+         "description": "Onyeka Okongwu",
          "price": -105,
+         "point": 14.5
+        },
+        {
+         "name": "Under",
+         "description": "Onyeka Okongwu",
+         "price": -125,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "Dyson Daniels",
+         "price": -115,
+         "point": 10.5
+        },
+        {
+         "name": "Under",
+         "description": "Dyson Daniels",
+         "price": -115,
+         "point": 10.5
+        },
+        {
+         "name": "Over",
+         "description": "Tyrese Maxey",
+         "price": -125,
+         "point": 24.5
+        },
+        {
+         "name": "Under",
+         "description": "Tyrese Maxey",
+         "price": -105,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "Nickeil Alexander-Walker",
+         "price": -105,
+         "point": 21.5
+        },
+        {
+         "name": "Under",
+         "description": "Nickeil Alexander-Walker",
+         "price": -125,
+         "point": 21.5
+        },
+        {
+         "name": "Over",
+         "description": "Joel Embiid",
+         "price": -120,
+         "point": 23.5
+        },
+        {
+         "name": "Under",
+         "description": "Joel Embiid",
+         "price": -110,
+         "point": 23.5
+        },
+        {
+         "name": "Over",
+         "description": "Kentavious Caldwell-Pope",
+         "price": 120,
+         "point": 5.5
+        },
+        {
+         "name": "Under",
+         "description": "Kentavious Caldwell-Pope",
+         "price": -160,
+         "point": 5.5
+        },
+        {
+         "name": "Over",
+         "description": "LeBron James",
+         "price": -110,
          "point": 18.5
         },
         {
          "name": "Under",
-         "description": "Darryn Peterson",
-         "price": -125,
+         "description": "LeBron James",
+         "price": -120,
          "point": 18.5
         },
         {
          "name": "Over",
-         "description": "Scoot Henderson",
-         "price": -120,
-         "point": 13.5
+         "description": "Anfernee Simons",
+         "price": -111,
+         "point": 8.5
         },
         {
          "name": "Under",
-         "description": "Scoot Henderson",
+         "description": "Anfernee Simons",
+         "price": -118,
+         "point": 8.5
+        },
+        {
+         "name": "Over",
+         "description": "Dominick Barlow",
          "price": -110,
-         "point": 13.5
+         "point": 9.5
+        },
+        {
+         "name": "Under",
+         "description": "Dominick Barlow",
+         "price": -120,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "VJ Edgecombe",
+         "price": -105,
+         "point": 14.5
+        },
+        {
+         "name": "Under",
+         "description": "VJ Edgecombe",
+         "price": -130,
+         "point": 14.5
         }
        ]
       },
       {
        "key": "player_points_rebounds_assists",
-       "last_update": "2026-12-03T20:58:17Z",
+       "last_update": "2026-12-04T10:39:18Z",
        "outcomes": [
         {
          "name": "Over",
-         "description": "Keyonte George",
+         "description": "Aaron Wiggins",
          "price": -120,
-         "point": 29.5
+         "point": 15.5
         },
         {
          "name": "Under",
-         "description": "Keyonte George",
+         "description": "Aaron Wiggins",
          "price": -110,
-         "point": 29.5
+         "point": 15.5
         },
         {
          "name": "Over",
-         "description": "Ace Bailey",
-         "price": -110,
-         "point": 21.5
-        },
-        {
-         "name": "Under",
-         "description": "Ace Bailey",
-         "price": -120,
-         "point": 21.5
-        },
-        {
-         "name": "Over",
-         "description": "Donovan Clingan",
-         "price": -110,
-         "point": 26.5
-        },
-        {
-         "name": "Under",
-         "description": "Donovan Clingan",
-         "price": -120,
-         "point": 26.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja Morant",
+         "description": "Nickeil Alexander-Walker",
          "price": -120,
          "point": 27.5
         },
         {
          "name": "Under",
-         "description": "Ja Morant",
+         "description": "Nickeil Alexander-Walker",
          "price": -110,
          "point": 27.5
         },
         {
          "name": "Over",
-         "description": "Jusuf Nurkic",
-         "price": -105,
-         "point": 23.5
+         "description": "LeBron James",
+         "price": -115,
+         "point": 33.5
         },
         {
          "name": "Under",
-         "description": "Jusuf Nurkic",
+         "description": "LeBron James",
+         "price": -115,
+         "point": 33.5
+        },
+        {
+         "name": "Over",
+         "description": "Dyson Daniels",
+         "price": -110,
+         "point": 26.5
+        },
+        {
+         "name": "Under",
+         "description": "Dyson Daniels",
+         "price": -120,
+         "point": 26.5
+        },
+        {
+         "name": "Over",
+         "description": "Onyeka Okongwu",
+         "price": -120,
+         "point": 25.5
+        },
+        {
+         "name": "Under",
+         "description": "Onyeka Okongwu",
+         "price": -110,
+         "point": 25.5
+        },
+        {
+         "name": "Over",
+         "description": "Tyrese Maxey",
+         "price": -120,
+         "point": 34.5
+        },
+        {
+         "name": "Under",
+         "description": "Tyrese Maxey",
+         "price": -110,
+         "point": 34.5
+        },
+        {
+         "name": "Over",
+         "description": "VJ Edgecombe",
          "price": -125,
-         "point": 23.5
-        },
-        {
-         "name": "Over",
-         "description": "Deni Avdija",
-         "price": -115,
-         "point": 36.5
+         "point": 24.5
         },
         {
          "name": "Under",
-         "description": "Deni Avdija",
-         "price": -115,
-         "point": 36.5
+         "description": "VJ Edgecombe",
+         "price": -105,
+         "point": 24.5
         },
         {
          "name": "Over",
-         "description": "Brice Sensabaugh",
+         "description": "Joel Embiid",
+         "price": -105,
+         "point": 38.5
+        },
+        {
+         "name": "Under",
+         "description": "Joel Embiid",
+         "price": -125,
+         "point": 38.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "efc7c7c4a8de1f77ebb8ecd5d7282038",
+   "sport_key": "basketball_nba",
+   "sport_title": "NBA",
+   "commence_time": "2026-12-05T02:40:00Z",
+   "home_team": "Dallas Mavericks",
+   "away_team": "San Antonio Spurs",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-04T10:40:17Z",
+     "markets": [
+      {
+       "key": "h2h",
+       "last_update": "2026-12-04T10:40:17Z",
+       "outcomes": [
+        {
+         "name": "Dallas Mavericks",
+         "price": 276
+        },
+        {
+         "name": "San Antonio Spurs",
+         "price": -345
+        }
+       ]
+      },
+      {
+       "key": "spreads",
+       "last_update": "2026-12-04T10:40:17Z",
+       "outcomes": [
+        {
+         "name": "Dallas Mavericks",
+         "price": -110,
+         "point": 8.5
+        },
+        {
+         "name": "San Antonio Spurs",
+         "price": -110,
+         "point": -8.5
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-04T10:40:17Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": -110,
+         "point": 224.5
+        },
+        {
+         "name": "Under",
+         "price": -110,
+         "point": 224.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "fanduel",
+     "title": "FanDuel",
+     "last_update": "2026-12-04T10:39:13Z",
+     "markets": [
+      {
+       "key": "h2h",
+       "last_update": "2026-12-04T10:39:13Z",
+       "outcomes": [
+        {
+         "name": "Dallas Mavericks",
+         "price": 285
+        },
+        {
+         "name": "San Antonio Spurs",
+         "price": -355
+        }
+       ]
+      },
+      {
+       "key": "spreads",
+       "last_update": "2026-12-04T10:39:13Z",
+       "outcomes": [
+        {
+         "name": "Dallas Mavericks",
+         "price": -105,
+         "point": 8.5
+        },
+        {
+         "name": "San Antonio Spurs",
+         "price": -115,
+         "point": -8.5
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-04T10:39:13Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": -114,
+         "point": 224.5
+        },
+        {
+         "name": "Under",
+         "price": -106,
+         "point": 224.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "espnbet",
+     "title": "theScore Bet",
+     "last_update": "2026-12-04T10:40:05Z",
+     "markets": [
+      {
+       "key": "h2h",
+       "last_update": "2026-12-04T10:40:05Z",
+       "outcomes": [
+        {
+         "name": "Dallas Mavericks",
+         "price": 280
+        },
+        {
+         "name": "San Antonio Spurs",
+         "price": -360
+        }
+       ]
+      },
+      {
+       "key": "spreads",
+       "last_update": "2026-12-04T10:40:05Z",
+       "outcomes": [
+        {
+         "name": "Dallas Mavericks",
+         "price": -110,
+         "point": 8.5
+        },
+        {
+         "name": "San Antonio Spurs",
+         "price": -110,
+         "point": -8.5
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-04T10:40:05Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": -105,
+         "point": 225.5
+        },
+        {
+         "name": "Under",
+         "price": -115,
+         "point": 225.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "betmgm",
+     "title": "BetMGM",
+     "last_update": "2026-12-04T10:39:57Z",
+     "markets": [
+      {
+       "key": "h2h",
+       "last_update": "2026-12-04T10:39:57Z",
+       "outcomes": [
+        {
+         "name": "Dallas Mavericks",
+         "price": 280
+        },
+        {
+         "name": "San Antonio Spurs",
+         "price": -350
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-04T10:39:57Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": -112,
+         "point": 224.5
+        },
+        {
+         "name": "Under",
+         "price": -105,
+         "point": 224.5
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "markets": [
+      {
+       "key": "player_points",
+       "last_update": "2026-12-04T10:39:52Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Victor Wembanyama",
+         "price": -105,
+         "point": 31.5
+        },
+        {
+         "name": "Under",
+         "description": "Victor Wembanyama",
+         "price": -122,
+         "point": 31.5
+        },
+        {
+         "name": "Over",
+         "description": "Cooper Flagg",
+         "price": -124,
+         "point": 24.5
+        },
+        {
+         "name": "Under",
+         "description": "Cooper Flagg",
+         "price": -103,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "Kyrie Irving",
          "price": -111,
          "point": 22.5
         },
         {
          "name": "Under",
-         "description": "Brice Sensabaugh",
+         "description": "Kyrie Irving",
+         "price": -114,
+         "point": 22.5
+        },
+        {
+         "name": "Over",
+         "description": "Dylan Harper",
+         "price": -112,
+         "point": 17.5
+        },
+        {
+         "name": "Under",
+         "description": "Dylan Harper",
+         "price": -114,
+         "point": 17.5
+        },
+        {
+         "name": "Over",
+         "description": "Stephon Castle",
+         "price": -105,
+         "point": 17.5
+        },
+        {
+         "name": "Under",
+         "description": "Stephon Castle",
+         "price": -121,
+         "point": 17.5
+        },
+        {
+         "name": "Over",
+         "description": "De'Aaron Fox",
+         "price": -107,
+         "point": 12.5
+        },
+        {
+         "name": "Under",
+         "description": "De'Aaron Fox",
+         "price": -119,
+         "point": 12.5
+        },
+        {
+         "name": "Over",
+         "description": "P.J. Washington",
+         "price": -105,
+         "point": 12.5
+        },
+        {
+         "name": "Under",
+         "description": "P.J. Washington",
+         "price": -121,
+         "point": 12.5
+        },
+        {
+         "name": "Over",
+         "description": "Devin Vassell",
+         "price": -127,
+         "point": 10.5
+        },
+        {
+         "name": "Under",
+         "description": "Devin Vassell",
+         "price": -101,
+         "point": 10.5
+        },
+        {
+         "name": "Over",
+         "description": "Naji Marshall",
+         "price": -123,
+         "point": 10.5
+        },
+        {
+         "name": "Under",
+         "description": "Naji Marshall",
+         "price": -104,
+         "point": 10.5
+        },
+        {
+         "name": "Over",
+         "description": "Julian Champagnie",
+         "price": 103,
+         "point": 9.5
+        },
+        {
+         "name": "Under",
+         "description": "Julian Champagnie",
+         "price": -131,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Zaccharie Risacher",
+         "price": -123,
+         "point": 8.5
+        },
+        {
+         "name": "Under",
+         "description": "Zaccharie Risacher",
+         "price": -104,
+         "point": 8.5
+        },
+        {
+         "name": "Over",
+         "description": "Daniel Gafford",
+         "price": -122,
+         "point": 7.5
+        },
+        {
+         "name": "Under",
+         "description": "Daniel Gafford",
+         "price": -104,
+         "point": 7.5
+        },
+        {
+         "name": "Over",
+         "description": "Keldon Johnson",
+         "price": -118,
+         "point": 7.5
+        },
+        {
+         "name": "Under",
+         "description": "Keldon Johnson",
+         "price": -108,
+         "point": 7.5
+        },
+        {
+         "name": "Over",
+         "description": "Morez Johnson Jr.",
+         "price": -104,
+         "point": 5.5
+        },
+        {
+         "name": "Under",
+         "description": "Morez Johnson Jr.",
+         "price": -122,
+         "point": 5.5
+        }
+       ]
+      },
+      {
+       "key": "player_points_rebounds_assists",
+       "last_update": "2026-12-04T10:39:52Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Victor Wembanyama",
+         "price": -121,
+         "point": 46.5
+        },
+        {
+         "name": "Under",
+         "description": "Victor Wembanyama",
+         "price": -109,
+         "point": 46.5
+        },
+        {
+         "name": "Over",
+         "description": "Cooper Flagg",
+         "price": -123,
+         "point": 38.5
+        },
+        {
+         "name": "Under",
+         "description": "Cooper Flagg",
+         "price": -107,
+         "point": 38.5
+        },
+        {
+         "name": "Over",
+         "description": "Kyrie Irving",
+         "price": -118,
+         "point": 31.5
+        },
+        {
+         "name": "Under",
+         "description": "Kyrie Irving",
+         "price": -111,
+         "point": 31.5
+        },
+        {
+         "name": "Over",
+         "description": "Stephon Castle",
+         "price": -105,
+         "point": 29.5
+        },
+        {
+         "name": "Under",
+         "description": "Stephon Castle",
+         "price": -125,
+         "point": 29.5
+        },
+        {
+         "name": "Over",
+         "description": "Dylan Harper",
+         "price": -117,
+         "point": 27.5
+        },
+        {
+         "name": "Under",
+         "description": "Dylan Harper",
+         "price": -112,
+         "point": 27.5
+        },
+        {
+         "name": "Over",
+         "description": "De'Aaron Fox",
+         "price": -111,
+         "point": 21.5
+        },
+        {
+         "name": "Under",
+         "description": "De'Aaron Fox",
+         "price": -118,
+         "point": 21.5
+        },
+        {
+         "name": "Over",
+         "description": "P.J. Washington",
+         "price": -108,
+         "point": 20.5
+        },
+        {
+         "name": "Under",
+         "description": "P.J. Washington",
+         "price": -122,
+         "point": 20.5
+        },
+        {
+         "name": "Over",
+         "description": "Devin Vassell",
+         "price": -127,
+         "point": 17.5
+        },
+        {
+         "name": "Under",
+         "description": "Devin Vassell",
+         "price": -104,
+         "point": 17.5
+        },
+        {
+         "name": "Over",
+         "description": "Naji Marshall",
+         "price": -117,
+         "point": 16.5
+        },
+        {
+         "name": "Under",
+         "description": "Naji Marshall",
+         "price": -112,
+         "point": 16.5
+        },
+        {
+         "name": "Over",
+         "description": "Daniel Gafford",
+         "price": -106,
+         "point": 16.5
+        },
+        {
+         "name": "Under",
+         "description": "Daniel Gafford",
+         "price": -124,
+         "point": 16.5
+        },
+        {
+         "name": "Over",
+         "description": "Julian Champagnie",
+         "price": -115,
+         "point": 15.5
+        },
+        {
+         "name": "Under",
+         "description": "Julian Champagnie",
+         "price": -115,
+         "point": 15.5
+        },
+        {
+         "name": "Over",
+         "description": "Zaccharie Risacher",
+         "price": -103,
+         "point": 15.5
+        },
+        {
+         "name": "Under",
+         "description": "Zaccharie Risacher",
+         "price": -128,
+         "point": 15.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "fanduel",
+     "title": "FanDuel",
+     "markets": [
+      {
+       "key": "player_points",
+       "last_update": "2026-12-04T10:40:12Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "P.J. Washington",
+         "price": -104,
+         "point": 12.5
+        },
+        {
+         "name": "Under",
+         "description": "P.J. Washington",
+         "price": -128,
+         "point": 12.5
+        },
+        {
+         "name": "Over",
+         "description": "Cooper Flagg",
+         "price": -112,
+         "point": 24.5
+        },
+        {
+         "name": "Under",
+         "description": "Cooper Flagg",
+         "price": -118,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "Dylan Harper",
+         "price": -110,
+         "point": 17.5
+        },
+        {
+         "name": "Under",
+         "description": "Dylan Harper",
+         "price": -120,
+         "point": 17.5
+        },
+        {
+         "name": "Over",
+         "description": "Kyrie Irving",
+         "price": -118,
+         "point": 22.5
+        },
+        {
+         "name": "Under",
+         "description": "Kyrie Irving",
+         "price": -112,
+         "point": 22.5
+        },
+        {
+         "name": "Over",
+         "description": "Daniel Gafford",
+         "price": -118,
+         "point": 7.5
+        },
+        {
+         "name": "Under",
+         "description": "Daniel Gafford",
+         "price": -112,
+         "point": 7.5
+        },
+        {
+         "name": "Over",
+         "description": "De'Aaron Fox",
+         "price": -114,
+         "point": 12.5
+        },
+        {
+         "name": "Under",
+         "description": "De'Aaron Fox",
+         "price": -114,
+         "point": 12.5
+        },
+        {
+         "name": "Over",
+         "description": "Victor Wembanyama",
+         "price": -102,
+         "point": 30.5
+        },
+        {
+         "name": "Under",
+         "description": "Victor Wembanyama",
+         "price": -130,
+         "point": 30.5
+        },
+        {
+         "name": "Over",
+         "description": "Naji Marshall",
+         "price": -118,
+         "point": 10.5
+        },
+        {
+         "name": "Under",
+         "description": "Naji Marshall",
+         "price": -112,
+         "point": 10.5
+        },
+        {
+         "name": "Over",
+         "description": "Morez Johnson Jr.",
+         "price": 102,
+         "point": 5.5
+        },
+        {
+         "name": "Under",
+         "description": "Morez Johnson Jr.",
+         "price": -136,
+         "point": 5.5
+        },
+        {
+         "name": "Over",
+         "description": "Zaccharie Risacher",
+         "price": -106,
+         "point": 8.5
+        },
+        {
+         "name": "Under",
+         "description": "Zaccharie Risacher",
+         "price": -125,
+         "point": 8.5
+        },
+        {
+         "name": "Over",
+         "description": "Devin Vassell",
+         "price": -120,
+         "point": 10.5
+        },
+        {
+         "name": "Under",
+         "description": "Devin Vassell",
+         "price": -110,
+         "point": 10.5
+        },
+        {
+         "name": "Over",
+         "description": "Keldon Johnson",
+         "price": -106,
+         "point": 7.5
+        },
+        {
+         "name": "Under",
+         "description": "Keldon Johnson",
+         "price": -125,
+         "point": 7.5
+        },
+        {
+         "name": "Over",
+         "description": "Stephon Castle",
+         "price": -118,
+         "point": 16.5
+        },
+        {
+         "name": "Under",
+         "description": "Stephon Castle",
+         "price": -112,
+         "point": 16.5
+        },
+        {
+         "name": "Over",
+         "description": "Julian Champagnie",
+         "price": 100,
+         "point": 9.5
+        },
+        {
+         "name": "Under",
+         "description": "Julian Champagnie",
+         "price": -132,
+         "point": 9.5
+        }
+       ]
+      },
+      {
+       "key": "player_points_rebounds_assists",
+       "last_update": "2026-12-04T10:40:12Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "P.J. Washington",
+         "price": -128,
+         "point": 19.5
+        },
+        {
+         "name": "Under",
+         "description": "P.J. Washington",
+         "price": -104,
+         "point": 19.5
+        },
+        {
+         "name": "Over",
+         "description": "Kyrie Irving",
+         "price": -114,
+         "point": 31.5
+        },
+        {
+         "name": "Under",
+         "description": "Kyrie Irving",
+         "price": -114,
+         "point": 31.5
+        },
+        {
+         "name": "Over",
+         "description": "Stephon Castle",
+         "price": -106,
+         "point": 28.5
+        },
+        {
+         "name": "Under",
+         "description": "Stephon Castle",
+         "price": -125,
+         "point": 28.5
+        },
+        {
+         "name": "Over",
+         "description": "Devin Vassell",
+         "price": -120,
+         "point": 17.5
+        },
+        {
+         "name": "Under",
+         "description": "Devin Vassell",
+         "price": -110,
+         "point": 17.5
+        },
+        {
+         "name": "Over",
+         "description": "Naji Marshall",
+         "price": -122,
+         "point": 16.5
+        },
+        {
+         "name": "Under",
+         "description": "Naji Marshall",
+         "price": -108,
+         "point": 16.5
+        },
+        {
+         "name": "Over",
+         "description": "Cooper Flagg",
+         "price": -112,
+         "point": 38.5
+        },
+        {
+         "name": "Under",
+         "description": "Cooper Flagg",
+         "price": -118,
+         "point": 38.5
+        },
+        {
+         "name": "Over",
+         "description": "Dylan Harper",
+         "price": -110,
+         "point": 27.5
+        },
+        {
+         "name": "Under",
+         "description": "Dylan Harper",
+         "price": -120,
+         "point": 27.5
+        },
+        {
+         "name": "Over",
+         "description": "Victor Wembanyama",
+         "price": -114,
+         "point": 45.5
+        },
+        {
+         "name": "Under",
+         "description": "Victor Wembanyama",
+         "price": -114,
+         "point": 45.5
+        },
+        {
+         "name": "Over",
+         "description": "De'Aaron Fox",
+         "price": -122,
+         "point": 21.5
+        },
+        {
+         "name": "Under",
+         "description": "De'Aaron Fox",
+         "price": -108,
+         "point": 21.5
+        },
+        {
+         "name": "Over",
+         "description": "Julian Champagnie",
+         "price": -106,
+         "point": 15.5
+        },
+        {
+         "name": "Under",
+         "description": "Julian Champagnie",
+         "price": -125,
+         "point": 15.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "espnbet",
+     "title": "theScore Bet",
+     "markets": [
+      {
+       "key": "player_points",
+       "last_update": "2026-12-04T10:39:42Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Victor Wembanyama",
+         "price": -105,
+         "point": 30.5
+        },
+        {
+         "name": "Under",
+         "description": "Victor Wembanyama",
+         "price": -125,
+         "point": 30.5
+        },
+        {
+         "name": "Over",
+         "description": "Kyrie Irving",
+         "price": -120,
+         "point": 22.5
+        },
+        {
+         "name": "Under",
+         "description": "Kyrie Irving",
+         "price": -110,
+         "point": 22.5
+        },
+        {
+         "name": "Over",
+         "description": "Cooper Flagg",
+         "price": -110,
+         "point": 24.5
+        },
+        {
+         "name": "Under",
+         "description": "Cooper Flagg",
+         "price": -120,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "Stephon Castle",
+         "price": -120,
+         "point": 16.5
+        },
+        {
+         "name": "Under",
+         "description": "Stephon Castle",
+         "price": -110,
+         "point": 16.5
+        },
+        {
+         "name": "Over",
+         "description": "Dylan Harper",
+         "price": -110,
+         "point": 17.5
+        },
+        {
+         "name": "Under",
+         "description": "Dylan Harper",
+         "price": -120,
+         "point": 17.5
+        },
+        {
+         "name": "Over",
+         "description": "P.J. Washington",
+         "price": -105,
+         "point": 12.5
+        },
+        {
+         "name": "Under",
+         "description": "P.J. Washington",
+         "price": -125,
+         "point": 12.5
+        },
+        {
+         "name": "Over",
+         "description": "De'Aaron Fox",
+         "price": -115,
+         "point": 12.5
+        },
+        {
+         "name": "Under",
+         "description": "De'Aaron Fox",
+         "price": -115,
+         "point": 12.5
+        },
+        {
+         "name": "Over",
+         "description": "Devin Vassell",
+         "price": -110,
+         "point": 10.5
+        },
+        {
+         "name": "Under",
+         "description": "Devin Vassell",
+         "price": -120,
+         "point": 10.5
+        },
+        {
+         "name": "Over",
+         "description": "Naji Marshall",
+         "price": -120,
+         "point": 10.5
+        },
+        {
+         "name": "Under",
+         "description": "Naji Marshall",
+         "price": -110,
+         "point": 10.5
+        },
+        {
+         "name": "Over",
+         "description": "Zaccharie Risacher",
+         "price": -110,
+         "point": 8.5
+        },
+        {
+         "name": "Under",
+         "description": "Zaccharie Risacher",
+         "price": -120,
+         "point": 8.5
+        },
+        {
+         "name": "Over",
+         "description": "Keldon Johnson",
+         "price": -110,
+         "point": 7.5
+        },
+        {
+         "name": "Under",
+         "description": "Keldon Johnson",
+         "price": -120,
+         "point": 7.5
+        },
+        {
+         "name": "Over",
+         "description": "Julian Champagnie",
+         "price": 100,
+         "point": 9.5
+        },
+        {
+         "name": "Under",
+         "description": "Julian Champagnie",
+         "price": -130,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Morez Johnson Jr.",
+         "price": 100,
+         "point": 5.5
+        },
+        {
+         "name": "Under",
+         "description": "Morez Johnson Jr.",
+         "price": -130,
+         "point": 5.5
+        },
+        {
+         "name": "Over",
+         "description": "Daniel Gafford",
+         "price": -120,
+         "point": 7.5
+        },
+        {
+         "name": "Under",
+         "description": "Daniel Gafford",
+         "price": -110,
+         "point": 7.5
+        }
+       ]
+      },
+      {
+       "key": "player_points_rebounds_assists",
+       "last_update": "2026-12-04T10:39:42Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Cooper Flagg",
+         "price": -120,
+         "point": 38.5
+        },
+        {
+         "name": "Under",
+         "description": "Cooper Flagg",
+         "price": -110,
+         "point": 38.5
+        },
+        {
+         "name": "Over",
+         "description": "Victor Wembanyama",
+         "price": -105,
+         "point": 46.5
+        },
+        {
+         "name": "Under",
+         "description": "Victor Wembanyama",
+         "price": -125,
+         "point": 46.5
+        },
+        {
+         "name": "Over",
+         "description": "Kyrie Irving",
+         "price": -115,
+         "point": 31.5
+        },
+        {
+         "name": "Under",
+         "description": "Kyrie Irving",
+         "price": -115,
+         "point": 31.5
+        },
+        {
+         "name": "Over",
+         "description": "Dylan Harper",
+         "price": -110,
+         "point": 27.5
+        },
+        {
+         "name": "Under",
+         "description": "Dylan Harper",
+         "price": -120,
+         "point": 27.5
+        },
+        {
+         "name": "Over",
+         "description": "Stephon Castle",
+         "price": -115,
+         "point": 28.5
+        },
+        {
+         "name": "Under",
+         "description": "Stephon Castle",
+         "price": -115,
+         "point": 28.5
+        },
+        {
+         "name": "Over",
+         "description": "De'Aaron Fox",
+         "price": -115,
+         "point": 21.5
+        },
+        {
+         "name": "Under",
+         "description": "De'Aaron Fox",
+         "price": -115,
+         "point": 21.5
+        },
+        {
+         "name": "Over",
+         "description": "P.J. Washington",
+         "price": -105,
+         "point": 20.5
+        },
+        {
+         "name": "Under",
+         "description": "P.J. Washington",
+         "price": -125,
+         "point": 20.5
+        },
+        {
+         "name": "Over",
+         "description": "Naji Marshall",
+         "price": -120,
+         "point": 16.5
+        },
+        {
+         "name": "Under",
+         "description": "Naji Marshall",
+         "price": -110,
+         "point": 16.5
+        },
+        {
+         "name": "Over",
+         "description": "Devin Vassell",
+         "price": -125,
+         "point": 17.5
+        },
+        {
+         "name": "Under",
+         "description": "Devin Vassell",
+         "price": -105,
+         "point": 17.5
+        },
+        {
+         "name": "Over",
+         "description": "Zaccharie Risacher",
+         "price": -130,
+         "point": 14.5
+        },
+        {
+         "name": "Under",
+         "description": "Zaccharie Risacher",
+         "price": -105,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "Daniel Gafford",
+         "price": -105,
+         "point": 16.5
+        },
+        {
+         "name": "Under",
+         "description": "Daniel Gafford",
+         "price": -125,
+         "point": 16.5
+        },
+        {
+         "name": "Over",
+         "description": "Julian Champagnie",
+         "price": -115,
+         "point": 15.5
+        },
+        {
+         "name": "Under",
+         "description": "Julian Champagnie",
+         "price": -115,
+         "point": 15.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "betmgm",
+     "title": "BetMGM",
+     "markets": [
+      {
+       "key": "player_points",
+       "last_update": "2026-12-04T10:39:19Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Devin Vassell",
+         "price": -105,
+         "point": 11.5
+        },
+        {
+         "name": "Under",
+         "description": "Devin Vassell",
+         "price": -125,
+         "point": 11.5
+        },
+        {
+         "name": "Over",
+         "description": "Zaccharie Risacher",
+         "price": 100,
+         "point": 8.5
+        },
+        {
+         "name": "Under",
+         "description": "Zaccharie Risacher",
+         "price": -135,
+         "point": 8.5
+        },
+        {
+         "name": "Over",
+         "description": "De'Aaron Fox",
+         "price": -105,
+         "point": 12.5
+        },
+        {
+         "name": "Under",
+         "description": "De'Aaron Fox",
+         "price": -125,
+         "point": 12.5
+        },
+        {
+         "name": "Over",
+         "description": "Daniel Gafford",
+         "price": -125,
+         "point": 7.5
+        },
+        {
+         "name": "Under",
+         "description": "Daniel Gafford",
+         "price": -105,
+         "point": 7.5
+        },
+        {
+         "name": "Over",
+         "description": "Kyrie Irving",
+         "price": -111,
+         "point": 22.5
+        },
+        {
+         "name": "Under",
+         "description": "Kyrie Irving",
          "price": -120,
          "point": 22.5
         },
         {
          "name": "Over",
-         "description": "Darryn Peterson",
+         "description": "Dylan Harper",
+         "price": -140,
+         "point": 16.5
+        },
+        {
+         "name": "Under",
+         "description": "Dylan Harper",
+         "price": 105,
+         "point": 16.5
+        },
+        {
+         "name": "Over",
+         "description": "Cooper Flagg",
+         "price": -105,
+         "point": 24.5
+        },
+        {
+         "name": "Under",
+         "description": "Cooper Flagg",
+         "price": -125,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "P.J. Washington",
+         "price": -105,
+         "point": 12.5
+        },
+        {
+         "name": "Under",
+         "description": "P.J. Washington",
+         "price": -125,
+         "point": 12.5
+        },
+        {
+         "name": "Over",
+         "description": "Stephon Castle",
+         "price": -110,
+         "point": 16.5
+        },
+        {
+         "name": "Under",
+         "description": "Stephon Castle",
          "price": -120,
+         "point": 16.5
+        },
+        {
+         "name": "Over",
+         "description": "Victor Wembanyama",
+         "price": -115,
+         "point": 30.5
+        },
+        {
+         "name": "Under",
+         "description": "Victor Wembanyama",
+         "price": -115,
+         "point": 30.5
+        },
+        {
+         "name": "Over",
+         "description": "Julian Champagnie",
+         "price": -105,
+         "point": 9.5
+        },
+        {
+         "name": "Under",
+         "description": "Julian Champagnie",
+         "price": -125,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Naji Marshall",
+         "price": -115,
+         "point": 10.5
+        },
+        {
+         "name": "Under",
+         "description": "Naji Marshall",
+         "price": -115,
+         "point": 10.5
+        },
+        {
+         "name": "Over",
+         "description": "Keldon Johnson",
+         "price": -111,
+         "point": 7.5
+        },
+        {
+         "name": "Under",
+         "description": "Keldon Johnson",
+         "price": -118,
+         "point": 7.5
+        }
+       ]
+      },
+      {
+       "key": "player_points_rebounds_assists",
+       "last_update": "2026-12-04T10:39:19Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Devin Vassell",
+         "price": -110,
+         "point": 18.5
+        },
+        {
+         "name": "Under",
+         "description": "Devin Vassell",
+         "price": -120,
+         "point": 18.5
+        },
+        {
+         "name": "Over",
+         "description": "Dylan Harper",
+         "price": -115,
          "point": 26.5
         },
         {
          "name": "Under",
-         "description": "Darryn Peterson",
-         "price": -110,
+         "description": "Dylan Harper",
+         "price": -115,
          "point": 26.5
         },
         {
          "name": "Over",
-         "description": "Scoot Henderson",
-         "price": -110,
-         "point": 19.5
+         "description": "Kyrie Irving",
+         "price": -120,
+         "point": 31.5
         },
         {
          "name": "Under",
-         "description": "Scoot Henderson",
+         "description": "Kyrie Irving",
+         "price": -110,
+         "point": 31.5
+        },
+        {
+         "name": "Over",
+         "description": "Cooper Flagg",
+         "price": -111,
+         "point": 38.5
+        },
+        {
+         "name": "Under",
+         "description": "Cooper Flagg",
+         "price": -118,
+         "point": 38.5
+        },
+        {
+         "name": "Over",
+         "description": "Stephon Castle",
+         "price": -110,
+         "point": 28.5
+        },
+        {
+         "name": "Under",
+         "description": "Stephon Castle",
          "price": -120,
-         "point": 19.5
+         "point": 28.5
+        },
+        {
+         "name": "Over",
+         "description": "P.J. Washington",
+         "price": -110,
+         "point": 20.5
+        },
+        {
+         "name": "Under",
+         "description": "P.J. Washington",
+         "price": -120,
+         "point": 20.5
+        },
+        {
+         "name": "Over",
+         "description": "Victor Wembanyama",
+         "price": -115,
+         "point": 46.5
+        },
+        {
+         "name": "Under",
+         "description": "Victor Wembanyama",
+         "price": -115,
+         "point": 46.5
+        },
+        {
+         "name": "Over",
+         "description": "Julian Champagnie",
+         "price": -115,
+         "point": 15.5
+        },
+        {
+         "name": "Under",
+         "description": "Julian Champagnie",
+         "price": -115,
+         "point": 15.5
+        },
+        {
+         "name": "Over",
+         "description": "De'Aaron Fox",
+         "price": -105,
+         "point": 22.5
+        },
+        {
+         "name": "Under",
+         "description": "De'Aaron Fox",
+         "price": -125,
+         "point": 22.5
         }
        ]
       }
