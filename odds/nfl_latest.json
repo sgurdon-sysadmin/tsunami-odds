@@ -1,7 +1,7 @@
 {
  "sport": "nfl",
- "fetched_at": "2026-12-25T03:15:08.179729+00:00",
- "credits_remaining": "197",
+ "fetched_at": "2026-12-25T14:21:40.350369+00:00",
+ "credits_remaining": "188",
  "books": "draftkings,fanduel,betmgm,caesars,espnbet,fanatics",
  "prop_markets": "player_anytime_td,player_tds_over",
  "games": [
@@ -16,82 +16,29 @@
     {
      "key": "draftkings",
      "title": "DraftKings",
-     "last_update": "2026-12-25T03:15:04Z",
+     "last_update": "2026-12-25T14:21:08Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-25T03:15:04Z",
+       "last_update": "2026-12-25T14:21:08Z",
        "outcomes": [
         {
          "name": "Chicago Bears",
-         "price": -173
+         "price": -181
         },
         {
          "name": "Green Bay Packers",
-         "price": 146
+         "price": 152
         }
        ]
       },
       {
        "key": "spreads",
-       "last_update": "2026-12-25T03:15:04Z",
+       "last_update": "2026-12-25T14:21:08Z",
        "outcomes": [
         {
          "name": "Chicago Bears",
-         "price": -118,
-         "point": -3.0
-        },
-        {
-         "name": "Green Bay Packers",
-         "price": -101,
-         "point": 3.0
-        }
-       ]
-      },
-      {
-       "key": "totals",
-       "last_update": "2026-12-25T03:15:04Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "price": -107,
-         "point": 48.5
-        },
-        {
-         "name": "Under",
-         "price": -113,
-         "point": 48.5
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "fanduel",
-     "title": "FanDuel",
-     "last_update": "2026-12-25T03:14:49Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-25T03:14:49Z",
-       "outcomes": [
-        {
-         "name": "Chicago Bears",
-         "price": -176
-        },
-        {
-         "name": "Green Bay Packers",
-         "price": 148
-        }
-       ]
-      },
-      {
-       "key": "spreads",
-       "last_update": "2026-12-25T03:14:49Z",
-       "outcomes": [
-        {
-         "name": "Chicago Bears",
-         "price": -104,
+         "price": -103,
          "point": -3.5
         },
         {
@@ -103,16 +50,69 @@
       },
       {
        "key": "totals",
-       "last_update": "2026-12-25T03:14:49Z",
+       "last_update": "2026-12-25T14:21:08Z",
        "outcomes": [
         {
          "name": "Over",
-         "price": -116,
+         "price": -114,
          "point": 47.5
         },
         {
          "name": "Under",
-         "price": -104,
+         "price": -105,
+         "point": 47.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "fanduel",
+     "title": "FanDuel",
+     "last_update": "2026-12-25T14:21:21Z",
+     "markets": [
+      {
+       "key": "h2h",
+       "last_update": "2026-12-25T14:21:21Z",
+       "outcomes": [
+        {
+         "name": "Chicago Bears",
+         "price": -172
+        },
+        {
+         "name": "Green Bay Packers",
+         "price": 144
+        }
+       ]
+      },
+      {
+       "key": "spreads",
+       "last_update": "2026-12-25T14:21:21Z",
+       "outcomes": [
+        {
+         "name": "Chicago Bears",
+         "price": 100,
+         "point": -3.5
+        },
+        {
+         "name": "Green Bay Packers",
+         "price": -120,
+         "point": 3.5
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-25T14:21:21Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": -115,
+         "point": 47.5
+        },
+        {
+         "name": "Under",
+         "price": -105,
          "point": 47.5
         }
        ]
@@ -122,11 +122,11 @@
     {
      "key": "espnbet",
      "title": "theScore Bet",
-     "last_update": "2026-12-25T03:14:40Z",
+     "last_update": "2026-12-25T14:20:53Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-25T03:14:40Z",
+       "last_update": "2026-12-25T14:20:53Z",
        "outcomes": [
         {
          "name": "Chicago Bears",
@@ -140,7 +140,7 @@
       },
       {
        "key": "spreads",
-       "last_update": "2026-12-25T03:14:40Z",
+       "last_update": "2026-12-25T14:20:53Z",
        "outcomes": [
         {
          "name": "Chicago Bears",
@@ -156,7 +156,7 @@
       },
       {
        "key": "totals",
-       "last_update": "2026-12-25T03:14:40Z",
+       "last_update": "2026-12-25T14:20:53Z",
        "outcomes": [
         {
          "name": "Over",
@@ -175,15 +175,15 @@
     {
      "key": "betmgm",
      "title": "BetMGM",
-     "last_update": "2026-12-25T03:15:03Z",
+     "last_update": "2026-12-25T14:21:34Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-25T03:15:03Z",
+       "last_update": "2026-12-25T14:21:34Z",
        "outcomes": [
         {
          "name": "Chicago Bears",
-         "price": -190
+         "price": -185
         },
         {
          "name": "Green Bay Packers",
@@ -193,23 +193,23 @@
       },
       {
        "key": "spreads",
-       "last_update": "2026-12-25T03:15:03Z",
+       "last_update": "2026-12-25T14:21:34Z",
        "outcomes": [
         {
          "name": "Chicago Bears",
-         "price": -105,
-         "point": -3.5
+         "price": -120,
+         "point": -3.0
         },
         {
          "name": "Green Bay Packers",
-         "price": -112,
-         "point": 3.5
+         "price": 100,
+         "point": 3.0
         }
        ]
       },
       {
        "key": "totals",
-       "last_update": "2026-12-25T03:15:03Z",
+       "last_update": "2026-12-25T14:21:34Z",
        "outcomes": [
         {
          "name": "Over",
@@ -233,480 +233,12 @@
      "markets": [
       {
        "key": "player_anytime_td",
-       "last_update": "2026-12-25T03:15:02Z",
+       "last_update": "2026-12-25T14:19:23Z",
        "outcomes": [
         {
          "name": "Yes",
          "description": "Josh Jacobs",
-         "price": -135
-        },
-        {
-         "name": "Yes",
-         "description": "D'Andre Swift",
-         "price": 100
-        },
-        {
-         "name": "Yes",
-         "description": "Christian Watson",
-         "price": 115
-        },
-        {
-         "name": "Yes",
-         "description": "Matthew Golden",
-         "price": 120
-        },
-        {
-         "name": "Yes",
-         "description": "Kyle Monangai",
-         "price": 130
-        },
-        {
-         "name": "Yes",
-         "description": "Rome Odunze",
-         "price": 160
-        },
-        {
-         "name": "Yes",
-         "description": "Luther Burden III",
-         "price": 175
-        },
-        {
-         "name": "Yes",
-         "description": "Colston Loveland",
-         "price": 205
-        },
-        {
-         "name": "Yes",
-         "description": "Caleb Williams",
-         "price": 425
-        },
-        {
-         "name": "Yes",
-         "description": "Kalif Raymond",
-         "price": 450
-        },
-        {
-         "name": "Yes",
-         "description": "Savion Williams",
-         "price": 450
-        },
-        {
-         "name": "Yes",
-         "description": "Chicago Bears D/ST",
-         "price": 450
-        },
-        {
-         "name": "Yes",
-         "description": "Jonnu Smith",
-         "price": 475
-        },
-        {
-         "name": "Yes",
-         "description": "Green Bay Packers D/ST",
-         "price": 500
-        },
-        {
-         "name": "Yes",
-         "description": "Sam Roush",
-         "price": 650
-        },
-        {
-         "name": "Yes",
-         "description": "Chris Brooks",
-         "price": 750
-        },
-        {
-         "name": "Yes",
-         "description": "Jordan Love",
-         "price": 850
-        },
-        {
-         "name": "Yes",
-         "description": "Zavion Thomas",
-         "price": 950
-        },
-        {
-         "name": "Yes",
-         "description": "Mark Redman",
-         "price": 1400
-        },
-        {
-         "name": "Yes",
-         "description": "Qadir Ismail",
-         "price": 1700
-        },
-        {
-         "name": "Yes",
-         "description": "Kaleb Johnson",
-         "price": 1700
-        },
-        {
-         "name": "Yes",
-         "description": "Hayden Large",
-         "price": 1800
-        },
-        {
-         "name": "Yes",
-         "description": "Tanner Arkin",
-         "price": 1800
-        },
-        {
-         "name": "Yes",
-         "description": "Bo Melton",
-         "price": 1900
-        },
-        {
-         "name": "Yes",
-         "description": "MarShawn Lloyd",
-         "price": 1900
-        },
-        {
-         "name": "Yes",
-         "description": "Skyy Moore",
-         "price": 2000
-        },
-        {
-         "name": "Yes",
-         "description": "Jahdae Walker",
-         "price": 2500
-        },
-        {
-         "name": "Yes",
-         "description": "Roschon Johnson",
-         "price": 2500
-        },
-        {
-         "name": "Yes",
-         "description": "Salvon Ahmed",
-         "price": 3000
-        },
-        {
-         "name": "Yes",
-         "description": "J. Michael Sturdivant",
-         "price": 4000
-        }
-       ]
-      },
-      {
-       "key": "player_tds_over",
-       "last_update": "2026-12-25T03:15:02Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Josh Jacobs",
-         "price": 425,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "D'Andre Swift",
-         "price": 650,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Christian Watson",
-         "price": 700,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Matthew Golden",
-         "price": 750,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Kyle Monangai",
-         "price": 850,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Rome Odunze",
-         "price": 1200,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Luther Burden III",
-         "price": 1400,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Colston Loveland",
-         "price": 1700,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Chicago Bears D/ST",
-         "price": 4000,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Savion Williams",
-         "price": 5000,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Caleb Williams",
-         "price": 5000,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Green Bay Packers D/ST",
-         "price": 5000,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Jonnu Smith",
-         "price": 5500,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Kalif Raymond",
-         "price": 5500,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Sam Roush",
-         "price": 7500,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Chris Brooks",
-         "price": 9000,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Jordan Love",
-         "price": 10000,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Zavion Thomas",
-         "price": 11000,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Mark Redman",
-         "price": 16000,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Qadir Ismail",
-         "price": 17000,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Kaleb Johnson",
-         "price": 19000,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Bo Melton",
-         "price": 20000,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Hayden Large",
-         "price": 20000,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Tanner Arkin",
-         "price": 20000,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "MarShawn Lloyd",
-         "price": 20000,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Roschon Johnson",
-         "price": 20000,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Skyy Moore",
-         "price": 20000,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Jahdae Walker",
-         "price": 20000,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "J. Michael Sturdivant",
-         "price": 25000,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Salvon Ahmed",
-         "price": 25000,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Josh Jacobs",
-         "price": 1900,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Christian Watson",
-         "price": 3000,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "D'Andre Swift",
-         "price": 3500,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Matthew Golden",
-         "price": 3500,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Kyle Monangai",
-         "price": 4000,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Rome Odunze",
-         "price": 7000,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Luther Burden III",
-         "price": 8000,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Colston Loveland",
-         "price": 10000,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Chicago Bears D/ST",
-         "price": 17000,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Caleb Williams",
-         "price": 18000,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Green Bay Packers D/ST",
-         "price": 18000,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Savion Williams",
-         "price": 19000,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Jonnu Smith",
-         "price": 19000,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Kalif Raymond",
-         "price": 19000,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Zavion Thomas",
-         "price": 25000,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Jordan Love",
-         "price": 25000,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Chris Brooks",
-         "price": 25000,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Qadir Ismail",
-         "price": 25000,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Skyy Moore",
-         "price": 25000,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Sam Roush",
-         "price": 25000,
-         "point": 2.5
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "fanduel",
-     "title": "FanDuel",
-     "markets": [
-      {
-       "key": "player_anytime_td",
-       "last_update": "2026-12-25T03:14:35Z",
-       "outcomes": [
-        {
-         "name": "Yes",
-         "description": "Josh Jacobs",
-         "price": -145
+         "price": -130
         },
         {
          "name": "Yes",
@@ -726,12 +258,474 @@
         {
          "name": "Yes",
          "description": "Kyle Monangai",
-         "price": 125
+         "price": 130
         },
         {
          "name": "Yes",
          "description": "Rome Odunze",
-         "price": 160
+         "price": 170
+        },
+        {
+         "name": "Yes",
+         "description": "Luther Burden III",
+         "price": 175
+        },
+        {
+         "name": "Yes",
+         "description": "Colston Loveland",
+         "price": 225
+        },
+        {
+         "name": "Yes",
+         "description": "Savion Williams",
+         "price": 400
+        },
+        {
+         "name": "Yes",
+         "description": "Caleb Williams",
+         "price": 425
+        },
+        {
+         "name": "Yes",
+         "description": "Chicago Bears D/ST",
+         "price": 425
+        },
+        {
+         "name": "Yes",
+         "description": "Kalif Raymond",
+         "price": 475
+        },
+        {
+         "name": "Yes",
+         "description": "Jonnu Smith",
+         "price": 500
+        },
+        {
+         "name": "Yes",
+         "description": "Green Bay Packers D/ST",
+         "price": 500
+        },
+        {
+         "name": "Yes",
+         "description": "Sam Roush",
+         "price": 700
+        },
+        {
+         "name": "Yes",
+         "description": "Jordan Love",
+         "price": 800
+        },
+        {
+         "name": "Yes",
+         "description": "Zavion Thomas",
+         "price": 900
+        },
+        {
+         "name": "Yes",
+         "description": "Chris Brooks",
+         "price": 900
+        },
+        {
+         "name": "Yes",
+         "description": "Mark Redman",
+         "price": 1500
+        },
+        {
+         "name": "Yes",
+         "description": "Hayden Large",
+         "price": 1800
+        },
+        {
+         "name": "Yes",
+         "description": "Kaleb Johnson",
+         "price": 1800
+        },
+        {
+         "name": "Yes",
+         "description": "Tanner Arkin",
+         "price": 1800
+        },
+        {
+         "name": "Yes",
+         "description": "Qadir Ismail",
+         "price": 1900
+        },
+        {
+         "name": "Yes",
+         "description": "Bo Melton",
+         "price": 1900
+        },
+        {
+         "name": "Yes",
+         "description": "Skyy Moore",
+         "price": 2200
+        },
+        {
+         "name": "Yes",
+         "description": "MarShawn Lloyd",
+         "price": 2200
+        },
+        {
+         "name": "Yes",
+         "description": "Jahdae Walker",
+         "price": 2800
+        },
+        {
+         "name": "Yes",
+         "description": "Roschon Johnson",
+         "price": 2800
+        },
+        {
+         "name": "Yes",
+         "description": "J. Michael Sturdivant",
+         "price": 3500
+        },
+        {
+         "name": "Yes",
+         "description": "Salvon Ahmed",
+         "price": 3500
+        }
+       ]
+      },
+      {
+       "key": "player_tds_over",
+       "last_update": "2026-12-25T14:19:23Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Josh Jacobs",
+         "price": 475,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "D'Andre Swift",
+         "price": 600,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Christian Watson",
+         "price": 750,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Kyle Monangai",
+         "price": 850,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Matthew Golden",
+         "price": 850,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Luther Burden III",
+         "price": 1300,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Rome Odunze",
+         "price": 1300,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Colston Loveland",
+         "price": 1700,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Chicago Bears D/ST",
+         "price": 4000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Savion Williams",
+         "price": 4500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Caleb Williams",
+         "price": 4500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Green Bay Packers D/ST",
+         "price": 5000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Kalif Raymond",
+         "price": 5000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Jonnu Smith",
+         "price": 5500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Jordan Love",
+         "price": 9000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Sam Roush",
+         "price": 9000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Zavion Thomas",
+         "price": 12000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Chris Brooks",
+         "price": 13000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Mark Redman",
+         "price": 18000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Hayden Large",
+         "price": 19000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Tanner Arkin",
+         "price": 19000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Skyy Moore",
+         "price": 19000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Bo Melton",
+         "price": 20000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Kaleb Johnson",
+         "price": 20000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Qadir Ismail",
+         "price": 20000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "MarShawn Lloyd",
+         "price": 20000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Jahdae Walker",
+         "price": 20000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "J. Michael Sturdivant",
+         "price": 25000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Salvon Ahmed",
+         "price": 25000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Jacobs",
+         "price": 2200,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "D'Andre Swift",
+         "price": 3000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Christian Watson",
+         "price": 3500,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Matthew Golden",
+         "price": 4000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Kyle Monangai",
+         "price": 4500,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Luther Burden III",
+         "price": 6000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Rome Odunze",
+         "price": 7000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Colston Loveland",
+         "price": 9000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Savion Williams",
+         "price": 16000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Chicago Bears D/ST",
+         "price": 16000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Green Bay Packers D/ST",
+         "price": 18000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Jordan Love",
+         "price": 19000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Caleb Williams",
+         "price": 19000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Jonnu Smith",
+         "price": 19000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Kalif Raymond",
+         "price": 20000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Mark Redman",
+         "price": 25000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Zavion Thomas",
+         "price": 25000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Chris Brooks",
+         "price": 25000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Bo Melton",
+         "price": 25000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Sam Roush",
+         "price": 25000,
+         "point": 2.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "fanduel",
+     "title": "FanDuel",
+     "markets": [
+      {
+       "key": "player_anytime_td",
+       "last_update": "2026-12-25T14:21:32Z",
+       "outcomes": [
+        {
+         "name": "Yes",
+         "description": "Josh Jacobs",
+         "price": -130
+        },
+        {
+         "name": "Yes",
+         "description": "D'Andre Swift",
+         "price": -105
+        },
+        {
+         "name": "Yes",
+         "description": "Christian Watson",
+         "price": 115
+        },
+        {
+         "name": "Yes",
+         "description": "Matthew Golden",
+         "price": 130
+        },
+        {
+         "name": "Yes",
+         "description": "Kyle Monangai",
+         "price": 130
+        },
+        {
+         "name": "Yes",
+         "description": "Rome Odunze",
+         "price": 170
         },
         {
          "name": "Yes",
@@ -741,37 +735,32 @@
         {
          "name": "Yes",
          "description": "Colston Loveland",
-         "price": 200
+         "price": 220
         },
         {
          "name": "Yes",
          "description": "Caleb Williams",
-         "price": 400
-        },
-        {
-         "name": "Yes",
-         "description": "Savion Williams",
          "price": 430
         },
         {
          "name": "Yes",
+         "description": "Savion Williams",
+         "price": 460
+        },
+        {
+         "name": "Yes",
          "description": "Kalif Raymond",
-         "price": 440
+         "price": 490
         },
         {
          "name": "Yes",
          "description": "Jonnu Smith",
-         "price": 480
+         "price": 500
         },
         {
          "name": "Yes",
          "description": "Sam Roush",
-         "price": 650
-        },
-        {
-         "name": "Yes",
-         "description": "Green Bay Packers Defense",
-         "price": 750
+         "price": 700
         },
         {
          "name": "Yes",
@@ -785,13 +774,18 @@
         },
         {
          "name": "Yes",
+         "description": "Green Bay Packers Defense",
+         "price": 800
+        },
+        {
+         "name": "Yes",
          "description": "Jordan Love",
          "price": 800
         },
         {
          "name": "Yes",
          "description": "Zavion Thomas",
-         "price": 1000
+         "price": 1100
         },
         {
          "name": "Yes",
@@ -801,68 +795,68 @@
         {
          "name": "Yes",
          "description": "Bo Melton",
-         "price": 1400
+         "price": 1500
         },
         {
          "name": "Yes",
          "description": "Tanner Arkin",
-         "price": 1400
+         "price": 1500
         },
         {
          "name": "Yes",
          "description": "Hayden Large",
-         "price": 2000
+         "price": 1700
         },
         {
          "name": "Yes",
          "description": "Qadir Ismail",
-         "price": 2000
-        },
-        {
-         "name": "Yes",
-         "description": "Kaleb Johnson",
-         "price": 2000
-        },
-        {
-         "name": "Yes",
-         "description": "MarShawn Lloyd",
-         "price": 2000
+         "price": 1700
         },
         {
          "name": "Yes",
          "description": "Jahdae Walker",
-         "price": 3000
-        },
-        {
-         "name": "Yes",
-         "description": "Salvon Ahmed",
-         "price": 3000
-        },
-        {
-         "name": "Yes",
-         "description": "Roschon Johnson",
-         "price": 3000
+         "price": 2500
         },
         {
          "name": "Yes",
          "description": "Skyy Moore",
+         "price": 2500
+        },
+        {
+         "name": "Yes",
+         "description": "Kaleb Johnson",
          "price": 3000
         },
         {
          "name": "Yes",
          "description": "J. Michael Sturdivant",
-         "price": 5500
+         "price": 3000
+        },
+        {
+         "name": "Yes",
+         "description": "MarShawn Lloyd",
+         "price": 3000
+        },
+        {
+         "name": "Yes",
+         "description": "Salvon Ahmed",
+         "price": 3500
+        },
+        {
+         "name": "Yes",
+         "description": "Roschon Johnson",
+         "price": 3500
         }
        ]
       },
       {
        "key": "player_tds_over",
-       "last_update": "2026-12-25T03:14:35Z",
+       "last_update": "2026-12-25T14:21:32Z",
        "outcomes": [
         {
          "name": "Over",
          "description": "Josh Jacobs",
-         "price": 450,
+         "price": 480,
          "point": 1.5
         },
         {
@@ -886,7 +880,7 @@
         {
          "name": "Over",
          "description": "Matthew Golden",
-         "price": 950,
+         "price": 900,
          "point": 1.5
         },
         {
@@ -898,13 +892,13 @@
         {
          "name": "Over",
          "description": "Luther Burden III",
-         "price": 1500,
+         "price": 1400,
          "point": 1.5
         },
         {
          "name": "Over",
          "description": "Colston Loveland",
-         "price": 1600,
+         "price": 1700,
          "point": 1.5
         },
         {
@@ -915,14 +909,14 @@
         },
         {
          "name": "Over",
-         "description": "Kalif Raymond",
+         "description": "Savion Williams",
          "price": 5000,
          "point": 1.5
         },
         {
          "name": "Over",
-         "description": "Savion Williams",
-         "price": 5500,
+         "description": "Kalif Raymond",
+         "price": 6000,
          "point": 1.5
         },
         {
@@ -939,25 +933,25 @@
         },
         {
          "name": "Over",
-         "description": "Chicago Bears Defense",
+         "description": "Green Bay Packers Defense",
          "price": 8000,
          "point": 1.5
         },
         {
          "name": "Over",
-         "description": "Jordan Love",
-         "price": 10000,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Green Bay Packers Defense",
-         "price": 10000,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
          "description": "Chris Brooks",
+         "price": 10000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Chicago Bears Defense",
+         "price": 10000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Jordan Love",
          "price": 12500,
          "point": 1.5
         },
@@ -982,18 +976,18 @@
         {
          "name": "Over",
          "description": "D'Andre Swift",
-         "price": 3300,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Christian Watson",
-         "price": 5000,
+         "price": 3000,
          "point": 2.5
         },
         {
          "name": "Over",
          "description": "Kyle Monangai",
+         "price": 5500,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Christian Watson",
          "price": 5500,
          "point": 2.5
         },
@@ -1005,20 +999,20 @@
         },
         {
          "name": "Over",
-         "description": "Rome Odunze",
-         "price": 8000,
+         "description": "Luther Burden III",
+         "price": 10000,
          "point": 2.5
         },
         {
          "name": "Over",
-         "description": "Luther Burden III",
-         "price": 12500,
+         "description": "Rome Odunze",
+         "price": 10000,
          "point": 2.5
         },
         {
          "name": "Over",
          "description": "Colston Loveland",
-         "price": 12500,
+         "price": 10000,
          "point": 2.5
         }
        ]
@@ -1031,24 +1025,24 @@
      "markets": [
       {
        "key": "player_tds_over",
-       "last_update": "2026-12-25T03:15:03Z",
+       "last_update": "2026-12-25T14:20:26Z",
        "outcomes": [
         {
          "name": "Over",
          "description": "Josh Jacobs",
-         "price": -140,
+         "price": -135,
          "point": 0.5
         },
         {
          "name": "Over",
          "description": "Josh Jacobs",
-         "price": 400,
+         "price": 450,
          "point": 1.5
         },
         {
          "name": "Over",
          "description": "Josh Jacobs",
-         "price": 1800,
+         "price": 2000,
          "point": 2.5
         },
         {
@@ -1060,13 +1054,13 @@
         {
          "name": "Over",
          "description": "D'Andre Swift",
-         "price": 600,
+         "price": 550,
          "point": 1.5
         },
         {
          "name": "Over",
          "description": "D'Andre Swift",
-         "price": 3000,
+         "price": 2500,
          "point": 2.5
         },
         {
@@ -1084,19 +1078,19 @@
         {
          "name": "Over",
          "description": "Christian Watson",
-         "price": 3000,
+         "price": 3500,
          "point": 2.5
         },
         {
          "name": "Over",
          "description": "Matthew Golden",
-         "price": 125,
+         "price": 130,
          "point": 0.5
         },
         {
          "name": "Over",
          "description": "Matthew Golden",
-         "price": 800,
+         "price": 850,
          "point": 1.5
         },
         {
@@ -1108,7 +1102,7 @@
         {
          "name": "Over",
          "description": "Kyle Monangai",
-         "price": 130,
+         "price": 135,
          "point": 0.5
         },
         {
@@ -1120,19 +1114,19 @@
         {
          "name": "Over",
          "description": "Kyle Monangai",
-         "price": 3500,
+         "price": 4000,
          "point": 2.5
         },
         {
          "name": "Over",
          "description": "Rome Odunze",
-         "price": 160,
+         "price": 165,
          "point": 0.5
         },
         {
          "name": "Over",
          "description": "Rome Odunze",
-         "price": 1200,
+         "price": 1300,
          "point": 1.5
         },
         {
@@ -1150,19 +1144,19 @@
         {
          "name": "Over",
          "description": "Luther Burden III",
-         "price": 1400,
+         "price": 1300,
          "point": 1.5
         },
         {
          "name": "Over",
          "description": "Luther Burden III",
-         "price": 6000,
+         "price": 5000,
          "point": 2.5
         },
         {
          "name": "Over",
          "description": "Colston Loveland",
-         "price": 200,
+         "price": 210,
          "point": 0.5
         },
         {
@@ -1198,7 +1192,7 @@
         {
          "name": "Over",
          "description": "Caleb Williams",
-         "price": 400,
+         "price": 425,
          "point": 0.5
         },
         {
@@ -1210,53 +1204,53 @@
         {
          "name": "Over",
          "description": "Caleb Williams",
+         "price": 7500,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Savion Williams",
+         "price": 425,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Savion Williams",
+         "price": 3500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Savion Williams",
          "price": 6000,
          "point": 2.5
         },
         {
          "name": "Over",
          "description": "Kalif Raymond",
-         "price": 425,
-         "point": 0.5
-        },
-        {
-         "name": "Over",
-         "description": "Kalif Raymond",
-         "price": 4000,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Kalif Raymond",
-         "price": 7500,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Savion Williams",
-         "price": 425,
-         "point": 0.5
-        },
-        {
-         "name": "Over",
-         "description": "Savion Williams",
-         "price": 4000,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Savion Williams",
-         "price": 7500,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Jonnu Smith",
          "price": 450,
          "point": 0.5
         },
         {
          "name": "Over",
+         "description": "Kalif Raymond",
+         "price": 4000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Kalif Raymond",
+         "price": 7500,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Jonnu Smith",
+         "price": 500,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
          "description": "Jonnu Smith",
          "price": 4000,
          "point": 1.5
@@ -1264,24 +1258,12 @@
         {
          "name": "Over",
          "description": "Sam Roush",
-         "price": 650,
+         "price": 700,
          "point": 0.5
         },
         {
          "name": "Over",
          "description": "Sam Roush",
-         "price": 6000,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Chris Brooks",
-         "price": 750,
-         "point": 0.5
-        },
-        {
-         "name": "Over",
-         "description": "Chris Brooks",
          "price": 6000,
          "point": 1.5
         },
@@ -1294,13 +1276,31 @@
         {
          "name": "Over",
          "description": "Jordan Love",
-         "price": 5000,
+         "price": 6000,
          "point": 1.5
         },
         {
          "name": "Over",
          "description": "Jordan Love",
-         "price": 10000,
+         "price": 7500,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Chris Brooks",
+         "price": 850,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Chris Brooks",
+         "price": 5000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Chris Brooks",
+         "price": 7500,
          "point": 2.5
         },
         {
@@ -1317,50 +1317,50 @@
         },
         {
          "name": "Over",
-         "description": "Zavion Thomas",
-         "price": 10000,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
          "description": "Mark Redman",
          "price": 1300,
          "point": 0.5
         },
         {
          "name": "Over",
-         "description": "Bo Melton",
-         "price": 1500,
-         "point": 0.5
-        },
-        {
-         "name": "Over",
-         "description": "Bo Melton",
-         "price": 6000,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Qadir Ismail",
-         "price": 1800,
-         "point": 0.5
-        },
-        {
-         "name": "Over",
-         "description": "Qadir Ismail",
-         "price": 15000,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Kaleb Johnson",
-         "price": 1800,
-         "point": 0.5
-        },
-        {
-         "name": "Over",
-         "description": "Kaleb Johnson",
+         "description": "Mark Redman",
          "price": 7500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Bo Melton",
+         "price": 1600,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Bo Melton",
+         "price": 7500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Qadir Ismail",
+         "price": 1800,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Qadir Ismail",
+         "price": 7500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Kaleb Johnson",
+         "price": 2000,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Kaleb Johnson",
+         "price": 10000,
          "point": 1.5
         },
         {
@@ -1372,7 +1372,7 @@
         {
          "name": "Over",
          "description": "Skyy Moore",
-         "price": 15000,
+         "price": 7500,
          "point": 1.5
         },
         {
@@ -1389,37 +1389,31 @@
         },
         {
          "name": "Over",
-         "description": "Salvon Ahmed",
-         "price": 2500,
-         "point": 0.5
-        },
-        {
-         "name": "Over",
-         "description": "Salvon Ahmed",
-         "price": 10000,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
          "description": "Roschon Johnson",
          "price": 2500,
          "point": 0.5
         },
         {
          "name": "Over",
-         "description": "Roschon Johnson",
+         "description": "J. Michael Sturdivant",
+         "price": 2500,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "J. Michael Sturdivant",
          "price": 7500,
          "point": 1.5
         },
         {
          "name": "Over",
-         "description": "J. Michael Sturdivant",
-         "price": 3500,
+         "description": "Salvon Ahmed",
+         "price": 3000,
          "point": 0.5
         },
         {
          "name": "Over",
-         "description": "J. Michael Sturdivant",
+         "description": "Salvon Ahmed",
          "price": 10000,
          "point": 1.5
         }
@@ -1433,27 +1427,27 @@
      "markets": [
       {
        "key": "player_anytime_td",
-       "last_update": "2026-12-25T03:14:49Z",
+       "last_update": "2026-12-25T14:21:23Z",
        "outcomes": [
         {
          "name": "Yes",
          "description": "D'Andre Swift",
-         "price": 115
+         "price": 105
         },
         {
          "name": "Yes",
          "description": "Josh Jacobs",
-         "price": -135
+         "price": -125
         },
         {
          "name": "Yes",
          "description": "Chicago Bears D/ST",
-         "price": 450
+         "price": 525
         },
         {
          "name": "Yes",
          "description": "Luther Burden III",
-         "price": 188
+         "price": 185
         },
         {
          "name": "Yes",
@@ -1463,17 +1457,17 @@
         {
          "name": "Yes",
          "description": "Bo Melton",
-         "price": 1150
+         "price": 1500
         },
         {
          "name": "Yes",
          "description": "Kalif Raymond",
-         "price": 425
+         "price": 475
         },
         {
          "name": "Yes",
          "description": "Jordan Love",
-         "price": 850
+         "price": 825
         },
         {
          "name": "Yes",
@@ -1483,12 +1477,12 @@
         {
          "name": "Yes",
          "description": "Savion Williams",
-         "price": 280
+         "price": 350
         },
         {
          "name": "Yes",
          "description": "Kyle Monangai",
-         "price": 150
+         "price": 135
         },
         {
          "name": "Yes",
@@ -1498,12 +1492,12 @@
         {
          "name": "Yes",
          "description": "Qadir Ismail",
-         "price": 1300
+         "price": 2200
         },
         {
          "name": "Yes",
          "description": "Jonnu Smith",
-         "price": 575
+         "price": 600
         },
         {
          "name": "Yes",
@@ -1513,7 +1507,7 @@
         {
          "name": "Yes",
          "description": "Rome Odunze",
-         "price": 155
+         "price": 170
         },
         {
          "name": "Yes",
@@ -1528,22 +1522,22 @@
         {
          "name": "Yes",
          "description": "J. Michael Sturdivant",
-         "price": 3300
+         "price": 3500
         },
         {
          "name": "Yes",
          "description": "Green Bay Packers D/ST",
-         "price": 625
+         "price": 575
         },
         {
          "name": "Yes",
          "description": "Christian Watson",
-         "price": 130
+         "price": 120
         },
         {
          "name": "Yes",
          "description": "Roschon Johnson",
-         "price": 2800
+         "price": 4000
         },
         {
          "name": "Yes",
@@ -1553,28 +1547,28 @@
         {
          "name": "Yes",
          "description": "Skyy Moore",
-         "price": 1800
+         "price": 2800
         },
         {
          "name": "Yes",
          "description": "Colston Loveland",
-         "price": 220
+         "price": 225
         },
         {
          "name": "Yes",
          "description": "Kaleb Johnson",
-         "price": 1800
+         "price": 2200
         }
        ]
       },
       {
        "key": "player_tds_over",
-       "last_update": "2026-12-25T03:14:49Z",
+       "last_update": "2026-12-25T14:21:23Z",
        "outcomes": [
         {
          "name": "Over",
          "description": "Christian Watson",
-         "price": 750,
+         "price": 700,
          "point": 1.5
         },
         {
@@ -1604,7 +1598,7 @@
         {
          "name": "Over",
          "description": "Savion Williams",
-         "price": 2000,
+         "price": 2800,
          "point": 1.5
         },
         {
@@ -1628,37 +1622,37 @@
         {
          "name": "Over",
          "description": "D'Andre Swift",
-         "price": 625,
+         "price": 550,
          "point": 1.5
         },
         {
          "name": "Over",
          "description": "Kyle Monangai",
-         "price": 4500,
+         "price": 4000,
          "point": 2.5
         },
         {
          "name": "Over",
          "description": "Luther Burden III",
-         "price": 5000,
+         "price": 6600,
          "point": 2.5
         },
         {
          "name": "Over",
          "description": "Josh Jacobs",
-         "price": 380,
+         "price": 400,
          "point": 1.5
         },
         {
          "name": "Over",
          "description": "Bo Melton",
-         "price": 22500,
+         "price": 5000,
          "point": 2.5
         },
         {
          "name": "Over",
          "description": "Jordan Love",
-         "price": 8000,
+         "price": 6600,
          "point": 1.5
         },
         {
@@ -1670,13 +1664,13 @@
         {
          "name": "Over",
          "description": "Josh Jacobs",
-         "price": 1750,
+         "price": 2000,
          "point": 2.5
         },
         {
          "name": "Over",
          "description": "Kalif Raymond",
-         "price": 15000,
+         "price": 5000,
          "point": 2.5
         },
         {
@@ -1688,13 +1682,13 @@
         {
          "name": "Over",
          "description": "Chicago Bears D/ST",
-         "price": 9000,
+         "price": 10000,
          "point": 2.5
         },
         {
          "name": "Over",
          "description": "D'Andre Swift",
-         "price": 3300,
+         "price": 2800,
          "point": 2.5
         },
         {
@@ -1706,13 +1700,13 @@
         {
          "name": "Over",
          "description": "Rome Odunze",
-         "price": 1000,
+         "price": 1100,
          "point": 1.5
         },
         {
          "name": "Over",
          "description": "Rome Odunze",
-         "price": 5000,
+         "price": 6600,
          "point": 2.5
         },
         {
@@ -1730,7 +1724,7 @@
         {
          "name": "Over",
          "description": "Matthew Golden",
-         "price": 4500,
+         "price": 4000,
          "point": 2.5
         },
         {
@@ -1742,13 +1736,13 @@
         {
          "name": "Over",
          "description": "Kyle Monangai",
-         "price": 875,
+         "price": 750,
          "point": 1.5
         },
         {
          "name": "Over",
          "description": "Bo Melton",
-         "price": 10000,
+         "price": 5000,
          "point": 1.5
         },
         {
@@ -1759,14 +1753,8 @@
         },
         {
          "name": "Over",
-         "description": "Mark Redman",
-         "price": 22500,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
          "description": "Chicago Bears D/ST",
-         "price": 2000,
+         "price": 2500,
          "point": 1.5
         },
         {
@@ -1838,7 +1826,7 @@
         {
          "name": "Over",
          "description": "Colston Loveland",
-         "price": 1650,
+         "price": 1750,
          "point": 1.5
         },
         {
@@ -1846,6 +1834,3486 @@
          "description": "Kaleb Johnson",
          "price": 5000,
          "point": 1.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "126f27c71e8130ef87de0d137e833d9b",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-25T21:30:00Z",
+   "home_team": "Denver Broncos",
+   "away_team": "Buffalo Bills",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-25T14:21:08Z",
+     "markets": [
+      {
+       "key": "h2h",
+       "last_update": "2026-12-25T14:21:08Z",
+       "outcomes": [
+        {
+         "name": "Buffalo Bills",
+         "price": -180
+        },
+        {
+         "name": "Denver Broncos",
+         "price": 151
+        }
+       ]
+      },
+      {
+       "key": "spreads",
+       "last_update": "2026-12-25T14:21:08Z",
+       "outcomes": [
+        {
+         "name": "Buffalo Bills",
+         "price": -120,
+         "point": -3.0
+        },
+        {
+         "name": "Denver Broncos",
+         "price": 100,
+         "point": 3.0
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-25T14:21:08Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": -114,
+         "point": 52.5
+        },
+        {
+         "name": "Under",
+         "price": -105,
+         "point": 52.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "fanduel",
+     "title": "FanDuel",
+     "last_update": "2026-12-25T14:21:21Z",
+     "markets": [
+      {
+       "key": "h2h",
+       "last_update": "2026-12-25T14:21:21Z",
+       "outcomes": [
+        {
+         "name": "Buffalo Bills",
+         "price": -178
+        },
+        {
+         "name": "Denver Broncos",
+         "price": 150
+        }
+       ]
+      },
+      {
+       "key": "spreads",
+       "last_update": "2026-12-25T14:21:21Z",
+       "outcomes": [
+        {
+         "name": "Buffalo Bills",
+         "price": -120,
+         "point": -3.0
+        },
+        {
+         "name": "Denver Broncos",
+         "price": 100,
+         "point": 3.0
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-25T14:21:21Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": -115,
+         "point": 52.5
+        },
+        {
+         "name": "Under",
+         "price": -105,
+         "point": 52.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "betmgm",
+     "title": "BetMGM",
+     "last_update": "2026-12-25T14:21:34Z",
+     "markets": [
+      {
+       "key": "h2h",
+       "last_update": "2026-12-25T14:21:34Z",
+       "outcomes": [
+        {
+         "name": "Buffalo Bills",
+         "price": -185
+        },
+        {
+         "name": "Denver Broncos",
+         "price": 150
+        }
+       ]
+      },
+      {
+       "key": "spreads",
+       "last_update": "2026-12-25T14:21:34Z",
+       "outcomes": [
+        {
+         "name": "Buffalo Bills",
+         "price": -118,
+         "point": -3.0
+        },
+        {
+         "name": "Denver Broncos",
+         "price": -102,
+         "point": 3.0
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-25T14:21:34Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": -108,
+         "point": 53.0
+        },
+        {
+         "name": "Under",
+         "price": -110,
+         "point": 53.0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "espnbet",
+     "title": "theScore Bet",
+     "last_update": "2026-12-25T14:20:53Z",
+     "markets": [
+      {
+       "key": "h2h",
+       "last_update": "2026-12-25T14:20:53Z",
+       "outcomes": [
+        {
+         "name": "Buffalo Bills",
+         "price": -175
+        },
+        {
+         "name": "Denver Broncos",
+         "price": 150
+        }
+       ]
+      },
+      {
+       "key": "spreads",
+       "last_update": "2026-12-25T14:20:53Z",
+       "outcomes": [
+        {
+         "name": "Buffalo Bills",
+         "price": -115,
+         "point": -3.0
+        },
+        {
+         "name": "Denver Broncos",
+         "price": -105,
+         "point": 3.0
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-25T14:20:53Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": -105,
+         "point": 53.5
+        },
+        {
+         "name": "Under",
+         "price": -115,
+         "point": 53.5
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "markets": [
+      {
+       "key": "player_anytime_td",
+       "last_update": "2026-12-25T14:20:33Z",
+       "outcomes": [
+        {
+         "name": "Yes",
+         "description": "James Cook",
+         "price": -165
+        },
+        {
+         "name": "Yes",
+         "description": "Josh Allen",
+         "price": -140
+        },
+        {
+         "name": "Yes",
+         "description": "Jonah Coleman",
+         "price": -125
+        },
+        {
+         "name": "Yes",
+         "description": "DJ Moore",
+         "price": 155
+        },
+        {
+         "name": "Yes",
+         "description": "Pat Bryant",
+         "price": 175
+        },
+        {
+         "name": "Yes",
+         "description": "RJ Harvey",
+         "price": 225
+        },
+        {
+         "name": "Yes",
+         "description": "Dalton Kincaid",
+         "price": 235
+        },
+        {
+         "name": "Yes",
+         "description": "Khalil Shakir",
+         "price": 260
+        },
+        {
+         "name": "Yes",
+         "description": "Jaylen Waddle",
+         "price": 280
+        },
+        {
+         "name": "Yes",
+         "description": "Courtland Sutton",
+         "price": 320
+        },
+        {
+         "name": "Yes",
+         "description": "Keon Coleman",
+         "price": 370
+        },
+        {
+         "name": "Yes",
+         "description": "Bo Nix",
+         "price": 400
+        },
+        {
+         "name": "Yes",
+         "description": "Evan Engram",
+         "price": 450
+        },
+        {
+         "name": "Yes",
+         "description": "Dawson Knox",
+         "price": 550
+        },
+        {
+         "name": "Yes",
+         "description": "Buffalo Bills D/ST",
+         "price": 650
+        },
+        {
+         "name": "Yes",
+         "description": "Adam Trautman",
+         "price": 750
+        },
+        {
+         "name": "Yes",
+         "description": "Ty Johnson",
+         "price": 750
+        },
+        {
+         "name": "Yes",
+         "description": "Denver Broncos D/ST",
+         "price": 750
+        },
+        {
+         "name": "Yes",
+         "description": "Troy Franklin",
+         "price": 800
+        },
+        {
+         "name": "Yes",
+         "description": "Nate Adkins",
+         "price": 850
+        },
+        {
+         "name": "Yes",
+         "description": "Marvin Mims Jr.",
+         "price": 900
+        },
+        {
+         "name": "Yes",
+         "description": "Skyler Bell",
+         "price": 1100
+        },
+        {
+         "name": "Yes",
+         "description": "Tyrell Shavers",
+         "price": 1100
+        },
+        {
+         "name": "Yes",
+         "description": "Tyler Badie",
+         "price": 1300
+        },
+        {
+         "name": "Yes",
+         "description": "Jackson Hawes",
+         "price": 1300
+        },
+        {
+         "name": "Yes",
+         "description": "Ray Davis",
+         "price": 1500
+        },
+        {
+         "name": "Yes",
+         "description": "Adam Prentice",
+         "price": 1900
+        },
+        {
+         "name": "Yes",
+         "description": "Greg Dortch",
+         "price": 2500
+        }
+       ]
+      },
+      {
+       "key": "player_tds_over",
+       "last_update": "2026-12-25T14:20:33Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "James Cook",
+         "price": 350,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Allen",
+         "price": 400,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Jonah Coleman",
+         "price": 475,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "DJ Moore",
+         "price": 1200,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Pat Bryant",
+         "price": 1400,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "RJ Harvey",
+         "price": 1900,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Dalton Kincaid",
+         "price": 2200,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Khalil Shakir",
+         "price": 2200,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Jaylen Waddle",
+         "price": 2500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Courtland Sutton",
+         "price": 3000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Keon Coleman",
+         "price": 4000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Bo Nix",
+         "price": 4000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Evan Engram",
+         "price": 5000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Dawson Knox",
+         "price": 6500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Buffalo Bills D/ST",
+         "price": 6500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Adam Trautman",
+         "price": 8000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Denver Broncos D/ST",
+         "price": 8000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Ty Johnson",
+         "price": 9000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Nate Adkins",
+         "price": 10000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Troy Franklin",
+         "price": 10000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Marvin Mims Jr.",
+         "price": 11000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Skyler Bell",
+         "price": 12000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Ray Davis",
+         "price": 16000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Tyrell Shavers",
+         "price": 16000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Tyler Badie",
+         "price": 17000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Jackson Hawes",
+         "price": 17000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Greg Dortch",
+         "price": 20000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Adam Prentice",
+         "price": 20000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "James Cook",
+         "price": 1500,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Allen",
+         "price": 1700,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Jonah Coleman",
+         "price": 2000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "DJ Moore",
+         "price": 6500,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Pat Bryant",
+         "price": 8000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "RJ Harvey",
+         "price": 10000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Khalil Shakir",
+         "price": 11000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Dalton Kincaid",
+         "price": 11000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Jaylen Waddle",
+         "price": 13000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Bo Nix",
+         "price": 17000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Courtland Sutton",
+         "price": 17000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Keon Coleman",
+         "price": 18000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Evan Engram",
+         "price": 19000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Denver Broncos D/ST",
+         "price": 20000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Dawson Knox",
+         "price": 20000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Buffalo Bills D/ST",
+         "price": 25000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Nate Adkins",
+         "price": 25000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Ray Davis",
+         "price": 25000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Ty Johnson",
+         "price": 25000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Skyler Bell",
+         "price": 25000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Jackson Hawes",
+         "price": 25000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Adam Trautman",
+         "price": 25000,
+         "point": 2.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "fanduel",
+     "title": "FanDuel",
+     "markets": [
+      {
+       "key": "player_anytime_td",
+       "last_update": "2026-12-25T14:20:59Z",
+       "outcomes": [
+        {
+         "name": "Yes",
+         "description": "James Cook",
+         "price": -170
+        },
+        {
+         "name": "Yes",
+         "description": "Josh Allen",
+         "price": -140
+        },
+        {
+         "name": "Yes",
+         "description": "Jonah Coleman",
+         "price": -125
+        },
+        {
+         "name": "Yes",
+         "description": "DJ Moore",
+         "price": 155
+        },
+        {
+         "name": "Yes",
+         "description": "Pat Bryant",
+         "price": 180
+        },
+        {
+         "name": "Yes",
+         "description": "RJ Harvey",
+         "price": 220
+        },
+        {
+         "name": "Yes",
+         "description": "Khalil Shakir",
+         "price": 240
+        },
+        {
+         "name": "Yes",
+         "description": "Dalton Kincaid",
+         "price": 260
+        },
+        {
+         "name": "Yes",
+         "description": "Jaylen Waddle",
+         "price": 270
+        },
+        {
+         "name": "Yes",
+         "description": "Courtland Sutton",
+         "price": 320
+        },
+        {
+         "name": "Yes",
+         "description": "Keon Coleman",
+         "price": 370
+        },
+        {
+         "name": "Yes",
+         "description": "Bo Nix",
+         "price": 390
+        },
+        {
+         "name": "Yes",
+         "description": "Evan Engram",
+         "price": 430
+        },
+        {
+         "name": "Yes",
+         "description": "Dawson Knox",
+         "price": 500
+        },
+        {
+         "name": "Yes",
+         "description": "Buffalo Bills Defense",
+         "price": 600
+        },
+        {
+         "name": "Yes",
+         "description": "Denver Broncos Defense",
+         "price": 700
+        },
+        {
+         "name": "Yes",
+         "description": "Adam Trautman",
+         "price": 700
+        },
+        {
+         "name": "Yes",
+         "description": "Ty Johnson",
+         "price": 800
+        },
+        {
+         "name": "Yes",
+         "description": "Nate Adkins",
+         "price": 850
+        },
+        {
+         "name": "Yes",
+         "description": "Marvin Mims Jr.",
+         "price": 900
+        },
+        {
+         "name": "Yes",
+         "description": "Troy Franklin",
+         "price": 900
+        },
+        {
+         "name": "Yes",
+         "description": "Skyler Bell",
+         "price": 1000
+        },
+        {
+         "name": "Yes",
+         "description": "Tyrell Shavers",
+         "price": 1000
+        },
+        {
+         "name": "Yes",
+         "description": "Tyler Badie",
+         "price": 1300
+        },
+        {
+         "name": "Yes",
+         "description": "Keleki Latu",
+         "price": 1400
+        },
+        {
+         "name": "Yes",
+         "description": "Jackson Hawes",
+         "price": 1400
+        },
+        {
+         "name": "Yes",
+         "description": "Ray Davis",
+         "price": 1700
+        },
+        {
+         "name": "Yes",
+         "description": "Adam Prentice",
+         "price": 2000
+        },
+        {
+         "name": "Yes",
+         "description": "Greg Dortch",
+         "price": 2500
+        }
+       ]
+      },
+      {
+       "key": "player_tds_over",
+       "last_update": "2026-12-25T14:20:59Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "James Cook",
+         "price": 340,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Allen",
+         "price": 450,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Jonah Coleman",
+         "price": 480,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "DJ Moore",
+         "price": 1200,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Pat Bryant",
+         "price": 1300,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "RJ Harvey",
+         "price": 1800,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Khalil Shakir",
+         "price": 2000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Jaylen Waddle",
+         "price": 2200,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Dalton Kincaid",
+         "price": 2500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Courtland Sutton",
+         "price": 3000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Keon Coleman",
+         "price": 3500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Bo Nix",
+         "price": 4000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Evan Engram",
+         "price": 4500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Buffalo Bills Defense",
+         "price": 6000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Dawson Knox",
+         "price": 6500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Adam Trautman",
+         "price": 8000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Denver Broncos Defense",
+         "price": 8000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Ty Johnson",
+         "price": 10000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Nate Adkins",
+         "price": 12500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Marvin Mims Jr.",
+         "price": 15000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Troy Franklin",
+         "price": 15000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Skyler Bell",
+         "price": 17500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Tyrell Shavers",
+         "price": 17500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "James Cook",
+         "price": 1800,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Allen",
+         "price": 2200,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Jonah Coleman",
+         "price": 2500,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "DJ Moore",
+         "price": 8000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Pat Bryant",
+         "price": 10000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "RJ Harvey",
+         "price": 12500,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Khalil Shakir",
+         "price": 15000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Dalton Kincaid",
+         "price": 17500,
+         "point": 2.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "betmgm",
+     "title": "BetMGM",
+     "markets": [
+      {
+       "key": "player_anytime_td",
+       "last_update": "2026-12-25T14:20:25Z",
+       "outcomes": [
+        {
+         "name": "Yes",
+         "description": "Jaylen Waddle",
+         "price": 280
+        },
+        {
+         "name": "Yes",
+         "description": "Evan Engram",
+         "price": 450
+        },
+        {
+         "name": "Yes",
+         "description": "Buffalo Bills D/ST",
+         "price": 650
+        },
+        {
+         "name": "Yes",
+         "description": "James Cook",
+         "price": -160
+        },
+        {
+         "name": "Yes",
+         "description": "Marvin Mims Jr.",
+         "price": 1000
+        },
+        {
+         "name": "Yes",
+         "description": "RJ Harvey",
+         "price": 220
+        },
+        {
+         "name": "Yes",
+         "description": "Jackson Hawes",
+         "price": 1500
+        },
+        {
+         "name": "Yes",
+         "description": "Tyrell Shavers",
+         "price": 1250
+        },
+        {
+         "name": "Yes",
+         "description": "Nate Adkins",
+         "price": 1000
+        },
+        {
+         "name": "Yes",
+         "description": "Khalil Shakir",
+         "price": 200
+        },
+        {
+         "name": "Yes",
+         "description": "Pat Bryant",
+         "price": 185
+        },
+        {
+         "name": "Yes",
+         "description": "Troy Franklin",
+         "price": 950
+        },
+        {
+         "name": "Yes",
+         "description": "Adam Trautman",
+         "price": 750
+        },
+        {
+         "name": "Yes",
+         "description": "Dalton Kincaid",
+         "price": 250
+        },
+        {
+         "name": "Yes",
+         "description": "Keon Coleman",
+         "price": 400
+        },
+        {
+         "name": "Yes",
+         "description": "Jonah Coleman",
+         "price": -120
+        },
+        {
+         "name": "Yes",
+         "description": "Josh Allen",
+         "price": -135
+        },
+        {
+         "name": "Yes",
+         "description": "Ty Johnson",
+         "price": 650
+        },
+        {
+         "name": "Yes",
+         "description": "Courtland Sutton",
+         "price": 333
+        },
+        {
+         "name": "Yes",
+         "description": "Greg Dortch",
+         "price": 3300
+        },
+        {
+         "name": "Yes",
+         "description": "Bo Nix",
+         "price": 425
+        },
+        {
+         "name": "Yes",
+         "description": "Denver Broncos D/ST",
+         "price": 550
+        },
+        {
+         "name": "Yes",
+         "description": "Adam Prentice",
+         "price": 2000
+        },
+        {
+         "name": "Yes",
+         "description": "Ray Davis",
+         "price": 1650
+        },
+        {
+         "name": "Yes",
+         "description": "DJ Moore",
+         "price": 175
+        },
+        {
+         "name": "Yes",
+         "description": "Dawson Knox",
+         "price": 550
+        }
+       ]
+      },
+      {
+       "key": "player_tds_over",
+       "last_update": "2026-12-25T14:20:25Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Evan Engram",
+         "price": 5000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Marvin Mims Jr.",
+         "price": 5000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Nate Adkins",
+         "price": 22500,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Buffalo Bills D/ST",
+         "price": 4500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Ray Davis",
+         "price": 5000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Keon Coleman",
+         "price": 5000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "James Cook",
+         "price": 1400,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Adam Trautman",
+         "price": 5000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Keon Coleman",
+         "price": 3300,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "James Cook",
+         "price": 290,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Denver Broncos D/ST",
+         "price": 10000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Buffalo Bills D/ST",
+         "price": 15000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Khalil Shakir",
+         "price": 5000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Jaylen Waddle",
+         "price": 2200,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "DJ Moore",
+         "price": 1150,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "RJ Harvey",
+         "price": 5000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Evan Engram",
+         "price": 3500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "DJ Moore",
+         "price": 6600,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Jonah Coleman",
+         "price": 425,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Denver Broncos D/ST",
+         "price": 2500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Khalil Shakir",
+         "price": 1400,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Dawson Knox",
+         "price": 5000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Dalton Kincaid",
+         "price": 1750,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Dalton Kincaid",
+         "price": 5000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Adam Trautman",
+         "price": 5000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Ray Davis",
+         "price": 5000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Jaylen Waddle",
+         "price": 5000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Troy Franklin",
+         "price": 5000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Tyrell Shavers",
+         "price": 5000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Greg Dortch",
+         "price": 5000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Courtland Sutton",
+         "price": 5000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Troy Franklin",
+         "price": 5000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Jonah Coleman",
+         "price": 2200,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Adam Prentice",
+         "price": 5000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Allen",
+         "price": 2200,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Ty Johnson",
+         "price": 5000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Ty Johnson",
+         "price": 5000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Pat Bryant",
+         "price": 1150,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Dawson Knox",
+         "price": 4500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Marvin Mims Jr.",
+         "price": 5000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Courtland Sutton",
+         "price": 2800,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "RJ Harvey",
+         "price": 1450,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Jackson Hawes",
+         "price": 5000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Allen",
+         "price": 375,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Pat Bryant",
+         "price": 6600,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Bo Nix",
+         "price": 5000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Nate Adkins",
+         "price": 9000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Bo Nix",
+         "price": 4000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Adam Prentice",
+         "price": 5000,
+         "point": 2.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "espnbet",
+     "title": "theScore Bet",
+     "markets": [
+      {
+       "key": "player_tds_over",
+       "last_update": "2026-12-25T14:21:13Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "James Cook",
+         "price": -175,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "James Cook",
+         "price": 325,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "James Cook",
+         "price": 1500,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Allen",
+         "price": -140,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Allen",
+         "price": 400,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Allen",
+         "price": 1800,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Jonah Coleman",
+         "price": -120,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Jonah Coleman",
+         "price": 450,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Jonah Coleman",
+         "price": 2000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "DJ Moore",
+         "price": 155,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "DJ Moore",
+         "price": 1200,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "DJ Moore",
+         "price": 5000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Pat Bryant",
+         "price": 175,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Pat Bryant",
+         "price": 1300,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Pat Bryant",
+         "price": 5000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "RJ Harvey",
+         "price": 210,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "RJ Harvey",
+         "price": 1800,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "RJ Harvey",
+         "price": 5000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Dalton Kincaid",
+         "price": 250,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Dalton Kincaid",
+         "price": 2000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Dalton Kincaid",
+         "price": 6000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Khalil Shakir",
+         "price": 250,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Khalil Shakir",
+         "price": 1800,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Khalil Shakir",
+         "price": 6000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Jaylen Waddle",
+         "price": 260,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Jaylen Waddle",
+         "price": 2000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Jaylen Waddle",
+         "price": 5000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Courtland Sutton",
+         "price": 325,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Courtland Sutton",
+         "price": 2500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Courtland Sutton",
+         "price": 6000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Keon Coleman",
+         "price": 360,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Keon Coleman",
+         "price": 3000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Keon Coleman",
+         "price": 6000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Bo Nix",
+         "price": 400,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Bo Nix",
+         "price": 3500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Bo Nix",
+         "price": 6000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Evan Engram",
+         "price": 425,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Evan Engram",
+         "price": 3500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Evan Engram",
+         "price": 7500,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Dawson Knox",
+         "price": 500,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Dawson Knox",
+         "price": 5000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Dawson Knox",
+         "price": 7500,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Ty Johnson",
+         "price": 600,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Ty Johnson",
+         "price": 5000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Ty Johnson",
+         "price": 7500,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Adam Trautman",
+         "price": 700,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Adam Trautman",
+         "price": 5000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Troy Franklin",
+         "price": 850,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Troy Franklin",
+         "price": 5000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Nate Adkins",
+         "price": 850,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Marvin Mims Jr.",
+         "price": 900,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Marvin Mims Jr.",
+         "price": 6000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Skyler Bell",
+         "price": 1000,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Skyler Bell",
+         "price": 6000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Tyrell Shavers",
+         "price": 1000,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Tyrell Shavers",
+         "price": 6000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Tyler Badie",
+         "price": 1300,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Tyler Badie",
+         "price": 7500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Jackson Hawes",
+         "price": 1300,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Jackson Hawes",
+         "price": 10000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Keleki Latu",
+         "price": 1300,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Ray Davis",
+         "price": 1500,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Ray Davis",
+         "price": 10000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Adam Prentice",
+         "price": 1800,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Adam Prentice",
+         "price": 7500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Greg Dortch",
+         "price": 2200,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Greg Dortch",
+         "price": 7500,
+         "point": 1.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-26T01:15:00Z",
+   "home_team": "Seattle Seahawks",
+   "away_team": "Los Angeles Rams",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-25T14:21:08Z",
+     "markets": [
+      {
+       "key": "h2h",
+       "last_update": "2026-12-25T14:21:08Z",
+       "outcomes": [
+        {
+         "name": "Los Angeles Rams",
+         "price": 168
+        },
+        {
+         "name": "Seattle Seahawks",
+         "price": -200
+        }
+       ]
+      },
+      {
+       "key": "spreads",
+       "last_update": "2026-12-25T14:21:08Z",
+       "outcomes": [
+        {
+         "name": "Los Angeles Rams",
+         "price": -109,
+         "point": 3.5
+        },
+        {
+         "name": "Seattle Seahawks",
+         "price": -110,
+         "point": -3.5
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-25T14:21:08Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": -114,
+         "point": 38.5
+        },
+        {
+         "name": "Under",
+         "price": -105,
+         "point": 38.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "fanduel",
+     "title": "FanDuel",
+     "last_update": "2026-12-25T14:21:21Z",
+     "markets": [
+      {
+       "key": "h2h",
+       "last_update": "2026-12-25T14:21:21Z",
+       "outcomes": [
+        {
+         "name": "Los Angeles Rams",
+         "price": 176
+        },
+        {
+         "name": "Seattle Seahawks",
+         "price": -210
+        }
+       ]
+      },
+      {
+       "key": "spreads",
+       "last_update": "2026-12-25T14:21:21Z",
+       "outcomes": [
+        {
+         "name": "Los Angeles Rams",
+         "price": -105,
+         "point": 3.5
+        },
+        {
+         "name": "Seattle Seahawks",
+         "price": -115,
+         "point": -3.5
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-25T14:21:21Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": -120,
+         "point": 38.5
+        },
+        {
+         "name": "Under",
+         "price": 100,
+         "point": 38.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "espnbet",
+     "title": "theScore Bet",
+     "last_update": "2026-12-25T14:20:53Z",
+     "markets": [
+      {
+       "key": "h2h",
+       "last_update": "2026-12-25T14:20:53Z",
+       "outcomes": [
+        {
+         "name": "Los Angeles Rams",
+         "price": 160
+        },
+        {
+         "name": "Seattle Seahawks",
+         "price": -190
+        }
+       ]
+      },
+      {
+       "key": "spreads",
+       "last_update": "2026-12-25T14:20:53Z",
+       "outcomes": [
+        {
+         "name": "Los Angeles Rams",
+         "price": -115,
+         "point": 3.5
+        },
+        {
+         "name": "Seattle Seahawks",
+         "price": -105,
+         "point": -3.5
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-25T14:20:53Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": -105,
+         "point": 39.5
+        },
+        {
+         "name": "Under",
+         "price": -115,
+         "point": 39.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "betmgm",
+     "title": "BetMGM",
+     "last_update": "2026-12-25T14:21:34Z",
+     "markets": [
+      {
+       "key": "h2h",
+       "last_update": "2026-12-25T14:21:34Z",
+       "outcomes": [
+        {
+         "name": "Los Angeles Rams",
+         "price": 165
+        },
+        {
+         "name": "Seattle Seahawks",
+         "price": -200
+        }
+       ]
+      },
+      {
+       "key": "spreads",
+       "last_update": "2026-12-25T14:21:34Z",
+       "outcomes": [
+        {
+         "name": "Los Angeles Rams",
+         "price": -108,
+         "point": 3.5
+        },
+        {
+         "name": "Seattle Seahawks",
+         "price": -110,
+         "point": -3.5
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-25T14:21:34Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": -110,
+         "point": 38.5
+        },
+        {
+         "name": "Under",
+         "price": -108,
+         "point": 38.5
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "markets": [
+      {
+       "key": "player_anytime_td",
+       "last_update": "2026-12-25T14:20:46Z",
+       "outcomes": [
+        {
+         "name": "Yes",
+         "description": "Jaxon Smith-Njigba",
+         "price": -105
+        },
+        {
+         "name": "Yes",
+         "description": "Emanuel Wilson",
+         "price": 110
+        },
+        {
+         "name": "Yes",
+         "description": "Blake Corum",
+         "price": 125
+        },
+        {
+         "name": "Yes",
+         "description": "AJ Barner",
+         "price": 200
+        },
+        {
+         "name": "Yes",
+         "description": "Kyren Williams",
+         "price": 270
+        },
+        {
+         "name": "Yes",
+         "description": "Cooper Kupp",
+         "price": 350
+        },
+        {
+         "name": "Yes",
+         "description": "Tyler Higbee",
+         "price": 380
+        },
+        {
+         "name": "Yes",
+         "description": "Colby Parkinson",
+         "price": 380
+        },
+        {
+         "name": "Yes",
+         "description": "Konata Mumpfield",
+         "price": 390
+        },
+        {
+         "name": "Yes",
+         "description": "Seattle Seahawks D/ST",
+         "price": 425
+        },
+        {
+         "name": "Yes",
+         "description": "Rashid Shaheed",
+         "price": 500
+        },
+        {
+         "name": "Yes",
+         "description": "Los Angeles Rams D/ST",
+         "price": 500
+        },
+        {
+         "name": "Yes",
+         "description": "Max Klare",
+         "price": 850
+        },
+        {
+         "name": "Yes",
+         "description": "Tutu Atwell",
+         "price": 1000
+        },
+        {
+         "name": "Yes",
+         "description": "CJ Daniels",
+         "price": 1000
+        },
+        {
+         "name": "Yes",
+         "description": "Velus Jones Jr.",
+         "price": 1100
+        },
+        {
+         "name": "Yes",
+         "description": "Tory Horton",
+         "price": 1100
+        },
+        {
+         "name": "Yes",
+         "description": "Xavier Smith",
+         "price": 1400
+        },
+        {
+         "name": "Yes",
+         "description": "Sam Darnold",
+         "price": 1600
+        },
+        {
+         "name": "Yes",
+         "description": "Eric Saubert",
+         "price": 1600
+        },
+        {
+         "name": "Yes",
+         "description": "Matthew Stafford",
+         "price": 2200
+        },
+        {
+         "name": "Yes",
+         "description": "Jack Stoll",
+         "price": 2500
+        },
+        {
+         "name": "Yes",
+         "description": "Brady Russell",
+         "price": 3000
+        },
+        {
+         "name": "Yes",
+         "description": "Nick Kallerup",
+         "price": 3000
+        },
+        {
+         "name": "Yes",
+         "description": "Ronnie Rivers",
+         "price": 3000
+        },
+        {
+         "name": "Yes",
+         "description": "Brennan Presley",
+         "price": 3500
+        }
+       ]
+      },
+      {
+       "key": "player_tds_over",
+       "last_update": "2026-12-25T14:20:46Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Jaxon Smith-Njigba",
+         "price": 650,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Emanuel Wilson",
+         "price": 700,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Blake Corum",
+         "price": 850,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "AJ Barner",
+         "price": 1700,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Kyren Williams",
+         "price": 2800,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Cooper Kupp",
+         "price": 4000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Tyler Higbee",
+         "price": 4000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Seattle Seahawks D/ST",
+         "price": 4000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Colby Parkinson",
+         "price": 4000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Konata Mumpfield",
+         "price": 4500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Los Angeles Rams D/ST",
+         "price": 5000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Rashid Shaheed",
+         "price": 6500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Max Klare",
+         "price": 12000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Tutu Atwell",
+         "price": 12000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "CJ Daniels",
+         "price": 13000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Velus Jones Jr.",
+         "price": 14000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Tory Horton",
+         "price": 17000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Eric Saubert",
+         "price": 17000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Xavier Smith",
+         "price": 17000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Sam Darnold",
+         "price": 19000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Matthew Stafford",
+         "price": 20000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Brennan Presley",
+         "price": 25000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Jack Stoll",
+         "price": 25000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Ronnie Rivers",
+         "price": 25000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Nick Kallerup",
+         "price": 25000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Jaxon Smith-Njigba",
+         "price": 3500,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Emanuel Wilson",
+         "price": 3500,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Blake Corum",
+         "price": 4500,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "AJ Barner",
+         "price": 8000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Kyren Williams",
+         "price": 11000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Seattle Seahawks D/ST",
+         "price": 16000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Tyler Higbee",
+         "price": 16000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Los Angeles Rams D/ST",
+         "price": 17000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Konata Mumpfield",
+         "price": 17000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Cooper Kupp",
+         "price": 19000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Colby Parkinson",
+         "price": 20000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Rashid Shaheed",
+         "price": 20000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "CJ Daniels",
+         "price": 25000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Max Klare",
+         "price": 25000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Velus Jones Jr.",
+         "price": 25000,
+         "point": 2.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "fanduel",
+     "title": "FanDuel",
+     "markets": [
+      {
+       "key": "player_anytime_td",
+       "last_update": "2026-12-25T14:21:14Z",
+       "outcomes": [
+        {
+         "name": "Yes",
+         "description": "Jaxon Smith-Njigba",
+         "price": -110
+        },
+        {
+         "name": "Yes",
+         "description": "Emanuel Wilson",
+         "price": 105
+        },
+        {
+         "name": "Yes",
+         "description": "Blake Corum",
+         "price": 125
+        },
+        {
+         "name": "Yes",
+         "description": "AJ Barner",
+         "price": 190
+        },
+        {
+         "name": "Yes",
+         "description": "Kyren Williams",
+         "price": 260
+        },
+        {
+         "name": "Yes",
+         "description": "Cooper Kupp",
+         "price": 340
+        },
+        {
+         "name": "Yes",
+         "description": "Colby Parkinson",
+         "price": 340
+        },
+        {
+         "name": "Yes",
+         "description": "Konata Mumpfield",
+         "price": 370
+        },
+        {
+         "name": "Yes",
+         "description": "Tyler Higbee",
+         "price": 430
+        },
+        {
+         "name": "Yes",
+         "description": "Rashid Shaheed",
+         "price": 500
+        },
+        {
+         "name": "Yes",
+         "description": "Seattle Seahawks Defense",
+         "price": 700
+        },
+        {
+         "name": "Yes",
+         "description": "Max Klare",
+         "price": 850
+        },
+        {
+         "name": "Yes",
+         "description": "Tutu Atwell",
+         "price": 1000
+        },
+        {
+         "name": "Yes",
+         "description": "Los Angeles Rams Defense",
+         "price": 1000
+        },
+        {
+         "name": "Yes",
+         "description": "Xavier Smith",
+         "price": 1100
+        },
+        {
+         "name": "Yes",
+         "description": "Tory Horton",
+         "price": 1200
+        },
+        {
+         "name": "Yes",
+         "description": "CJ Daniels",
+         "price": 1200
+        },
+        {
+         "name": "Yes",
+         "description": "Velus Jones Jr.",
+         "price": 1300
+        },
+        {
+         "name": "Yes",
+         "description": "Sam Darnold",
+         "price": 1300
+        },
+        {
+         "name": "Yes",
+         "description": "Eric Saubert",
+         "price": 1700
+        },
+        {
+         "name": "Yes",
+         "description": "Matthew Stafford",
+         "price": 1900
+        },
+        {
+         "name": "Yes",
+         "description": "Jack Stoll",
+         "price": 2700
+        },
+        {
+         "name": "Yes",
+         "description": "Ronnie Rivers",
+         "price": 3300
+        },
+        {
+         "name": "Yes",
+         "description": "Brennan Presley",
+         "price": 3300
+        },
+        {
+         "name": "Yes",
+         "description": "Nick Kallerup",
+         "price": 3300
+        },
+        {
+         "name": "Yes",
+         "description": "Brady Russell",
+         "price": 4000
+        }
+       ]
+      },
+      {
+       "key": "player_tds_over",
+       "last_update": "2026-12-25T14:21:14Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Jaxon Smith-Njigba",
+         "price": 3500,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Emanuel Wilson",
+         "price": 4500,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Blake Corum",
+         "price": 5500,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "AJ Barner",
+         "price": 12500,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Jaxon Smith-Njigba",
+         "price": 650,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Emanuel Wilson",
+         "price": 750,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Blake Corum",
+         "price": 850,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "AJ Barner",
+         "price": 1600,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Kyren Williams",
+         "price": 2700,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Cooper Kupp",
+         "price": 3500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Colby Parkinson",
+         "price": 3500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Konata Mumpfield",
+         "price": 4000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Tyler Higbee",
+         "price": 5000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Rashid Shaheed",
+         "price": 6000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Seattle Seahawks Defense",
+         "price": 8000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Max Klare",
+         "price": 10000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Los Angeles Rams Defense",
+         "price": 12500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Xavier Smith",
+         "price": 17500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Tutu Atwell",
+         "price": 17500,
+         "point": 1.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "espnbet",
+     "title": "theScore Bet",
+     "markets": [
+      {
+       "key": "player_tds_over",
+       "last_update": "2026-12-25T14:20:28Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Jaxon Smith-Njigba",
+         "price": -105,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Jaxon Smith-Njigba",
+         "price": 650,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Jaxon Smith-Njigba",
+         "price": 3000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Emanuel Wilson",
+         "price": 105,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Emanuel Wilson",
+         "price": 700,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Emanuel Wilson",
+         "price": 3000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Blake Corum",
+         "price": 130,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Blake Corum",
+         "price": 850,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Blake Corum",
+         "price": 3500,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "AJ Barner",
+         "price": 185,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "AJ Barner",
+         "price": 1600,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "AJ Barner",
+         "price": 6000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Kyren Williams",
+         "price": 260,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Kyren Williams",
+         "price": 2500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Kyren Williams",
+         "price": 5000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Cooper Kupp",
+         "price": 350,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Cooper Kupp",
+         "price": 3000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Cooper Kupp",
+         "price": 7500,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Colby Parkinson",
+         "price": 360,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Colby Parkinson",
+         "price": 3000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Colby Parkinson",
+         "price": 7500,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Konata Mumpfield",
+         "price": 375,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Konata Mumpfield",
+         "price": 3500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Konata Mumpfield",
+         "price": 6000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Tyler Higbee",
+         "price": 400,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Tyler Higbee",
+         "price": 3500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Tyler Higbee",
+         "price": 7500,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Rashid Shaheed",
+         "price": 500,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Rashid Shaheed",
+         "price": 5000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Rashid Shaheed",
+         "price": 7500,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Max Klare",
+         "price": 850,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Max Klare",
+         "price": 5000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Tutu Atwell",
+         "price": 1000,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Tutu Atwell",
+         "price": 6000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "CJ Daniels",
+         "price": 1100,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "CJ Daniels",
+         "price": 6000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Tory Horton",
+         "price": 1100,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Tory Horton",
+         "price": 7500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Velus Jones Jr.",
+         "price": 1100,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Velus Jones Jr.",
+         "price": 10000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Xavier Smith",
+         "price": 1200,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Xavier Smith",
+         "price": 6000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Sam Darnold",
+         "price": 1400,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Sam Darnold",
+         "price": 6000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Eric Saubert",
+         "price": 1600,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Matthew Stafford",
+         "price": 1800,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Matthew Stafford",
+         "price": 7500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Nick Kallerup",
+         "price": 2500,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Ronnie Rivers",
+         "price": 2500,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Ronnie Rivers",
+         "price": 10000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Brennan Presley",
+         "price": 3000,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Brady Russell",
+         "price": 3000,
+         "point": 0.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "betmgm",
+     "title": "BetMGM",
+     "markets": [
+      {
+       "key": "player_anytime_td",
+       "last_update": "2026-12-25T14:18:52Z",
+       "outcomes": [
+        {
+         "name": "Yes",
+         "description": "Colby Parkinson",
+         "price": 380
+        },
+        {
+         "name": "Yes",
+         "description": "Blake Corum",
+         "price": 125
+        },
+        {
+         "name": "Yes",
+         "description": "Los Angeles Rams D/ST",
+         "price": 575
+        },
+        {
+         "name": "Yes",
+         "description": "Eric Saubert",
+         "price": 1800
+        },
+        {
+         "name": "Yes",
+         "description": "Ronnie Rivers",
+         "price": 4000
+        },
+        {
+         "name": "Yes",
+         "description": "Jaxon Smith-Njigba",
+         "price": -105
+        },
+        {
+         "name": "Yes",
+         "description": "Seattle Seahawks D/ST",
+         "price": 550
+        },
+        {
+         "name": "Yes",
+         "description": "Tyler Higbee",
+         "price": 425
+        },
+        {
+         "name": "Yes",
+         "description": "Nick Kallerup",
+         "price": 3300
+        },
+        {
+         "name": "Yes",
+         "description": "Konata Mumpfield",
+         "price": 380
+        },
+        {
+         "name": "Yes",
+         "description": "Cooper Kupp",
+         "price": 375
+        },
+        {
+         "name": "Yes",
+         "description": "Tutu Atwell",
+         "price": 1250
+        },
+        {
+         "name": "Yes",
+         "description": "CJ Daniels",
+         "price": 1300
+        },
+        {
+         "name": "Yes",
+         "description": "Irv Charles",
+         "price": 4500
+        },
+        {
+         "name": "Yes",
+         "description": "Sam Darnold",
+         "price": 1650
+        },
+        {
+         "name": "Yes",
+         "description": "Kyren Williams",
+         "price": 270
+        },
+        {
+         "name": "Yes",
+         "description": "Brady Russell",
+         "price": 5000
+        },
+        {
+         "name": "Yes",
+         "description": "Xavier Smith",
+         "price": 1250
+        },
+        {
+         "name": "Yes",
+         "description": "Emanuel Wilson",
+         "price": 110
+        },
+        {
+         "name": "Yes",
+         "description": "Max Klare",
+         "price": 900
+        },
+        {
+         "name": "Yes",
+         "description": "Matthew Stafford",
+         "price": 2200
+        },
+        {
+         "name": "Yes",
+         "description": "Rashid Shaheed",
+         "price": 525
+        },
+        {
+         "name": "Yes",
+         "description": "Tory Horton",
+         "price": 1250
+        },
+        {
+         "name": "Yes",
+         "description": "AJ Barner",
+         "price": 200
+        },
+        {
+         "name": "Yes",
+         "description": "Velus Jones Jr.",
+         "price": 900
+        }
+       ]
+      },
+      {
+       "key": "player_tds_over",
+       "last_update": "2026-12-25T14:18:52Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Rashid Shaheed",
+         "price": 5000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Tutu Atwell",
+         "price": 5000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Ronnie Rivers",
+         "price": 12500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Max Klare",
+         "price": 5000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Xavier Smith",
+         "price": 5000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Los Angeles Rams D/ST",
+         "price": 15000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Jaxon Smith-Njigba",
+         "price": 3000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Colby Parkinson",
+         "price": 2800,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Blake Corum",
+         "price": 3500,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Sam Darnold",
+         "price": 5000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Rashid Shaheed",
+         "price": 4500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Tutu Atwell",
+         "price": 5000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Seattle Seahawks D/ST",
+         "price": 4000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Cooper Kupp",
+         "price": 15000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Kyren Williams",
+         "price": 2000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Eric Saubert",
+         "price": 5000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Konata Mumpfield",
+         "price": 5000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Max Klare",
+         "price": 5000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Brady Russell",
+         "price": 5000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Kyren Williams",
+         "price": 5000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Los Angeles Rams D/ST",
+         "price": 4000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Matthew Stafford",
+         "price": 5000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Emanuel Wilson",
+         "price": 3500,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Cooper Kupp",
+         "price": 3300,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "CJ Daniels",
+         "price": 5000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "AJ Barner",
+         "price": 8000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Nick Kallerup",
+         "price": 5000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Tory Horton",
+         "price": 10000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "CJ Daniels",
+         "price": 5000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Tyler Higbee",
+         "price": 4000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Colby Parkinson",
+         "price": 5000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Jaxon Smith-Njigba",
+         "price": 500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Emanuel Wilson",
+         "price": 575,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Seattle Seahawks D/ST",
+         "price": 15000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "AJ Barner",
+         "price": 1450,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Konata Mumpfield",
+         "price": 2800,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Sam Darnold",
+         "price": 5000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Tyler Higbee",
+         "price": 15000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Blake Corum",
+         "price": 650,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Xavier Smith",
+         "price": 5000,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Velus Jones Jr.",
+         "price": 5000,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Eric Saubert",
+         "price": 22500,
+         "point": 2.5
         }
        ]
       }
