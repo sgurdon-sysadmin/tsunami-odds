@@ -1,33 +1,33 @@
 name: Fetch odds
 on:
   schedule:
-    - cron: "15 21 * * *"     # NBA daily, 4:15 p.m. ET (EST; 5:15 p.m. during daylight time)
-    - cron: "30 14 * * 0"     # NFL Sunday, 9:30 a.m. ET
-    - cron: "30 23 * * 1,4"   # NFL Mon/Thu night, 6:30 p.m. ET
+    # Times are UTC. GitHub often starts these hours late, so there are three tries per slate.
+    # Only the first one that lands uses credits; the others see the slate is saved and stop.
+    - cron: "7 10,12,14 * * 0"       # NFL Sunday: 5:07, 7:07, 9:07 a.m. ET
+    - cron: "7 19,21,23 * * 1,4"     # NFL Mon/Thu: 2:07, 4:07, 6:07 p.m. ET
   workflow_dispatch:
     inputs:
-      sport: {description: "nba or nfl", required: true, default: "nba"}
+      sport: {description: "nfl or nba", required: true, default: "nfl"}
 permissions:
   contents: write
+concurrency: fetch-odds
 jobs:
   fetch:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Pick sport
-        id: s
-        run: |
-          if [ -n "${{ github.event.inputs.sport }}" ]; then echo "sport=${{ github.event.inputs.sport }}" >> $GITHUB_OUTPUT
-          elif [ "${{ github.event.schedule }}" = "15 21 * * *" ]; then echo "sport=nba" >> $GITHUB_OUTPUT
-          else echo "sport=nfl" >> $GITHUB_OUTPUT; fi
+        with:
+          ref: main
       - name: Fetch
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
-          NBA_PROP_MARKETS: ${{ vars.NBA_PROP_MARKETS }}
-          NFL_PROP_MARKETS: ${{ vars.NFL_PROP_MARKETS }}
-        run: python fetch_odds.py ${{ steps.s.outputs.sport }}
+          SPORT: ${{ github.event.inputs.sport || 'nfl' }}
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && '--force' || '' }}
+        run: python fetch_odds.py "$SPORT" $FORCE
       - name: Commit snapshot
         run: |
           git config user.name "tsunami-bot"; git config user.email "tsunami-bot@users.noreply.github.com"
-          git add odds/ && git commit -m "odds ${{ steps.s.outputs.sport }} $(date -u +%FT%TZ)" || echo "no change"
+          git add odds/
+          git diff --cached --quiet && { echo "nothing new"; exit 0; }
+          git commit -m "odds $(date -u +%FT%TZ)"
           git push
