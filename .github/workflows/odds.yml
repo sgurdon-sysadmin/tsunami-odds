@@ -8,7 +8,8 @@ on:
     - cron: "7 19,21,23 * * 1,4"     # NFL Mon/Thu: 2:07, 4:07, 6:07 p.m. ET
   workflow_dispatch:
     inputs:
-      sport: {description: "nfl or nba", required: true, default: "nfl"}
+      # NBA is paused until the NFL season ends. To bring it back, add nba to options.
+      sport: {description: "Sport", required: true, default: "nfl", type: choice, options: ["nfl"]}
 permissions:
   contents: write
 concurrency: tsunami
