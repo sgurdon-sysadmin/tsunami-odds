@@ -48,7 +48,7 @@ jobs:
           python $M score $D prices.json
           mkdir -p $GITHUB_WORKSPACE/results/latest
           rm -f $GITHUB_WORKSPACE/results/latest/*
-          cp projections.csv ladders.csv scored.csv prices.json $GITHUB_WORKSPACE/results/latest/
+          cp projections.csv ladders.csv scored.csv prices.json fd_lines.csv $GITHUB_WORKSPACE/results/latest/
           [ -f injuries.csv ] && cp injuries.csv $GITHUB_WORKSPACE/results/latest/
           echo "$D" > $GITHUB_WORKSPACE/results/latest/slate_date.txt
           cd $GITHUB_WORKSPACE && cp /tmp/w/scored.csv . && python $M log $D && rm scored.csv

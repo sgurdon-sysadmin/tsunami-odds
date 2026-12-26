@@ -1,8 +1,8 @@
-"""Tsunami Bets - NFL slip model v0.2.3 (Dec 26 2026). Uses only games before the slate.
+"""Tsunami Bets - NFL slip model v0.3 (Dec 26 2026). Uses only games before the slate.
 project DATE | feed FILE | score DATE prices.json | log DATE | grade | slip '[["label", odds, p], ...]'
 Projection = weighted mean of last 10 games x opponent factor x game-script factor.
 P(stat >= X) = spread of actual/predicted ratios by stat, position and projection level.
-v0.2.3: same math as v0.2.2. Adds feed (odds snapshot -> prices.json), suffix-proof names, leg log and grading.
+v0.3: adds pass attempts, completions, pass TDs, pass+rush yards, carries and rush+rec yards. Older markets: same math as v0.2.2.
 Injuries never change probabilities; OUT/Doubtful players are dropped."""
 import glob, json, math, os, re, sys, unicodedata
 import numpy as np
@@ -10,19 +10,35 @@ import pandas as pd
 import nflreadpy as nfl
 
 STATS = {"passing_yards": ["QB"], "rushing_yards": ["QB", "RB"],
-         "receiving_yards": ["RB", "WR", "TE"], "receptions": ["RB", "WR", "TE"]}
+         "receiving_yards": ["RB", "WR", "TE"], "receptions": ["RB", "WR", "TE"],
+         "attempts": ["QB"], "completions": ["QB"], "passing_tds": ["QB"], "pass_rush_yards": ["QB"],
+         "carries": ["RB"], "rush_rec_yards": ["RB"]}
 ALL = list(STATS) + ["tds"]
 DECAY, WINDOW, MIN_GAMES = 0.85, 10, 4
 RZ = ["rz_carries", "i5_carries", "rz_targets"]
 TD_COEFS = {"ew_tds": 0.2107, "ew_rz_carries": 0.1108, "ew_i5_carries": 0.0591, "ew_rz_targets": 0.2504}
 TD_SHRINK = 0.9
 MAIN = {"QB": "passing_yards", "RB": "rushing_yards", "WR": "receiving_yards", "TE": "receiving_yards"}
-STARTER_MIN = {"passing_yards": 150, "rushing_yards": 40, "receiving_yards": 35, "receptions": 3}
+STARTER_MIN = {"passing_yards": 150, "rushing_yards": 40, "receiving_yards": 35, "receptions": 3,
+               "attempts": 22, "completions": 14, "passing_tds": 0.8, "pass_rush_yards": 160, "carries": 9, "rush_rec_yards": 50}
 LADDER = {"passing_yards": range(150, 376, 25), "rushing_yards": range(20, 151, 10),
-          "receiving_yards": range(20, 151, 10), "receptions": range(2, 13)}
-C = {"passing_yards": 20, "rushing_yards": 8, "receiving_yards": 8, "receptions": 1}
+          "receiving_yards": range(20, 151, 10), "receptions": range(2, 13),
+          "attempts": range(20, 51, 5), "completions": range(12, 34, 2), "passing_tds": range(1, 5),
+          "pass_rush_yards": range(175, 401, 25), "carries": range(8, 27, 2), "rush_rec_yards": range(30, 181, 10)}
+C = {"passing_yards": 20, "rushing_yards": 8, "receiving_yards": 8, "receptions": 1,
+     "attempts": 3, "completions": 2, "passing_tds": 1, "pass_rush_yards": 20, "carries": 2, "rush_rec_yards": 8}
+SQRT_SCRIPT = {"receptions", "attempts", "completions", "carries"}  # volume moves less than points
 FEED = {"player_reception_yds": "receiving_yards", "player_receptions": "receptions",
-        "player_rush_yds": "rushing_yards", "player_pass_yds": "passing_yards"}
+        "player_rush_yds": "rushing_yards", "player_pass_yds": "passing_yards",
+        "player_pass_attempts": "attempts", "player_pass_completions": "completions", "player_pass_tds": "passing_tds",
+        "player_pass_rush_yds": "pass_rush_yards", "player_rush_attempts": "carries", "player_rush_reception_yds": "rush_rec_yards"}
+OVERLAP = {"rush_rec_yards": ["rushing_yards", "receiving_yards"], "pass_rush_yards": ["passing_yards"]}  # nearly the same bet
+
+
+def combos(ps):
+    ps["rush_rec_yards"] = ps.rushing_yards.fillna(0) + ps.receiving_yards.fillna(0)
+    ps["pass_rush_yards"] = ps.passing_yards.fillna(0) + ps.rushing_yards.fillna(0)
+    return ps
 
 
 def data(year):
@@ -31,6 +47,7 @@ def data(year):
     ps = ps[(ps.season_type == "REG") & ps.player_id.notna()].copy()
     ps["tds"] = ps.rushing_tds.fillna(0) + ps.receiving_tds.fillna(0)
     ps["gkey"] = ps.season * 100 + ps.week
+    ps = combos(ps)
     sch = nfl.load_schedules(seasons).to_pandas()
     rows = []
     for _, g in sch[sch.game_type == "REG"].iterrows():
@@ -99,7 +116,7 @@ def build(ps, games, keys):
             if len(dp) >= 3 and lp[s].mean() > 0:
                 n = len(dp)
                 f = np.clip((n * ew(dp[s].values) / lp[s].mean() + 6) / (n + 6), 0.75, 1.3)
-            sf = {"receptions": np.sqrt(script), "tds": script ** 2}.get(s, script)
+            sf = script ** 2 if s == "tds" else np.sqrt(script) if s in SQRT_SCRIPT else script
             rec[f"pred_{s}"] = ew(h[s].fillna(0).values) * f * sf
             rec[f"act_{s}"] = r[s] if pd.notna(r[s]) else 0.0
             rec[f"dfac_{s}"] = f
@@ -204,8 +221,8 @@ def project(date):
 
 
 def feed(path):
-    """Odds snapshot -> prices.json (FanDuel overs only)."""
-    prices = {}
+    """Odds snapshot -> prices.json (FanDuel overs) + fd_lines.csv (main over/under lines with no-vig over %)."""
+    prices, main = {}, {}
     for g in json.load(open(path))["games"]:
         for b in g.get("props", []):
             if b["key"] != "fanduel":
@@ -217,6 +234,11 @@ def feed(path):
                         prices.setdefault(o["description"], {}).setdefault("td", {})["1"] = o["price"]
                     elif mkt and o["name"] == "Over":
                         prices.setdefault(o["description"], {}).setdefault(mkt, {})[str(math.ceil(o["point"]))] = o["price"]
+                    if m["key"] in FEED and o["name"] in ("Over", "Under"):
+                        main.setdefault((o["description"], mkt, o["point"]), {})[o["name"]] = o["price"]
+    rows = [(p, k, pt, v["Over"], v["Under"], round(imp(v["Over"]) / (imp(v["Over"]) + imp(v["Under"])), 3))
+            for (p, k, pt), v in main.items() if len(v) == 2]
+    pd.DataFrame(rows, columns=["player", "market", "fd_line", "over", "under", "novig_over"]).to_csv("fd_lines.csv", index=False)
     json.dump(prices, open("prices.json", "w"), indent=1)
     print(f"prices.json: {len(prices)} players, {sum(len(l) for p in prices.values() for l in p.values())} prices")
 
@@ -248,6 +270,8 @@ def score(date, path):
                                  player_id=r.player_id, gkey=int(r.gkey)))
     d = pd.DataFrame(rows)
     d["eligible"] = (d.odds >= 100) & d.model.between(0.10, 0.90) & (d.ev > 0) & ~d.low_volume & ~d.role_change & ~d.qb_rush
+    base = set(zip(d.player_id[d.eligible], d.market[d.eligible]))
+    d["eligible"] = [e and not any((i, b) in base for b in OVERLAP.get(m, [])) for e, i, m in zip(d.eligible, d.player_id, d.market)]
     d.to_csv("scored.csv", index=False)
     show = d.drop(columns=["player_id", "gkey"])
     ok = show[(d.odds >= 100) & d.model.between(0.10, 0.90) & ~d.low_volume & ~d.role_change & ~d.qb_rush]
@@ -279,6 +303,7 @@ def grade():
     d = pd.concat([pd.read_csv(f) for f in files])
     ps = nfl.load_player_stats(sorted({int(k) // 100 for k in d.gkey})).to_pandas()
     ps["gkey"] = ps.season * 100 + ps.week
+    ps = combos(ps)
     ps["td"] = ps.rushing_tds.fillna(0) + ps.receiving_tds.fillna(0)
     done = set(zip(ps.team, ps.gkey))
     d = d[[(t, k) in done for t, k in zip(d.team, d.gkey)]]
