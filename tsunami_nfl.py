@@ -259,13 +259,14 @@ def score(date, path):
 
 
 def log(date):
-    """Save every scored leg for grading. A later pull the same day replaces prices only for games still to start."""
+    """Save every scored leg for grading. A later pull the same day updates prices and keeps legs FanDuel has since taken down."""
     os.makedirs("results", exist_ok=True)
     f, new = f"results/legs_{date}.csv", pd.read_csv("scored.csv")
     new.insert(0, "date", date)
     if os.path.exists(f):
         old = pd.read_csv(f)
-        new = pd.concat([old[~old.team.isin(new.team)], new])
+        k = ["player_id", "market", "line"]
+        new = pd.concat([old, new]).drop_duplicates(k, keep="last")
     new.to_csv(f, index=False)
     print(f, len(new), "legs,", int(new.eligible.sum()), "eligible")
 
