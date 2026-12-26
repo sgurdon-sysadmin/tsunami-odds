@@ -3,17 +3,19 @@ on:
   schedule:
     # Times are UTC. GitHub often starts these hours late, so there are three tries per slate.
     # Only the first one that lands uses credits; the others see the slate is saved and stop.
-    - cron: "7 10,12,14 * * 0"       # NFL Sunday: 5:07, 7:07, 9:07 a.m. ET
+    # Days with no NFL games use no credits.
+    - cron: "7 10,12,14 * * 0,6"     # NFL Sat/Sun: 5:07, 7:07, 9:07 a.m. ET
     - cron: "7 19,21,23 * * 1,4"     # NFL Mon/Thu: 2:07, 4:07, 6:07 p.m. ET
   workflow_dispatch:
     inputs:
       sport: {description: "nfl or nba", required: true, default: "nfl"}
 permissions:
   contents: write
-concurrency: fetch-odds
+concurrency: tsunami
 jobs:
   fetch:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:
@@ -25,9 +27,30 @@ jobs:
           FORCE: ${{ github.event_name == 'workflow_dispatch' && '--force' || '' }}
         run: python fetch_odds.py "$SPORT" $FORCE
       - name: Commit snapshot
+        id: snap
         run: |
           git config user.name "tsunami-bot"; git config user.email "tsunami-bot@users.noreply.github.com"
           git add odds/
+          git diff --cached --quiet -- odds/nfl_latest.json || echo "score=yes" >> $GITHUB_OUTPUT
           git diff --cached --quiet && { echo "nothing new"; exit 0; }
           git commit -m "odds $(date -u +%FT%TZ)"
+          git push
+      - name: Score with the model
+        if: steps.snap.outputs.score == 'yes'
+        run: |
+          pip install -q nflreadpy pyarrow pandas
+          D=$(python -c "import json; print(json.load(open('odds/nfl_latest.json'))['slate_date'])")
+          mkdir -p /tmp/w && cd /tmp/w
+          M=$GITHUB_WORKSPACE/tsunami_nfl.py
+          python $M project $D
+          python $M feed $GITHUB_WORKSPACE/odds/nfl_latest.json
+          python $M score $D prices.json
+          mkdir -p $GITHUB_WORKSPACE/results/latest
+          rm -f $GITHUB_WORKSPACE/results/latest/*
+          cp projections.csv ladders.csv scored.csv prices.json $GITHUB_WORKSPACE/results/latest/
+          [ -f injuries.csv ] && cp injuries.csv $GITHUB_WORKSPACE/results/latest/
+          echo "$D" > $GITHUB_WORKSPACE/results/latest/slate_date.txt
+          cd $GITHUB_WORKSPACE && cp /tmp/w/scored.csv . && python $M log $D && rm scored.csv
+          git add results/
+          git commit -m "scored $D"
           git push

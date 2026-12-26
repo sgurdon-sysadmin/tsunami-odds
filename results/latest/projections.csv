@@ -1,0 +1,50 @@
+team,opp,player,pos,status,implied_team_pts,stat,model_avg,model_5050,last5,rec_avg,last5_rec,matchup_pct,rz_targets,rz_carries,anytime_td,low_volume,role_change,backup_qb
+CIN,IND,Joe Burrow,QB,,31.5,passing_yards,289.5,264,"300, 141, 306, 217, 257",,,-5,0.0,1.0,,False,False,False
+CIN,IND,Samaje Perine,RB,,31.5,rushing_yards,29.2,22,"26, 64, 17, 14, 5",1.2,"4, 0, 0, 1, 2",9,0.1,1.7,0.237,True,False,False
+CIN,IND,Chase Brown,RB,Questionable,31.5,rushing_yards,62.2,53,"6, 27, 26, 80, 88",3.4,"5, 1, 4, 4, 2",9,0.5,0.8,0.234,False,False,False
+CIN,IND,Tahj Brooks,RB,,31.5,rushing_yards,5.2,4,"0, 0, 18, 0, 3",0.0,"0, 0, 0, 0, 0",9,0.0,0.0,0.0,True,False,False
+CIN,IND,Mike Gesicki,TE,,31.5,receiving_yards,23.5,18,"77, 11, 12, 39, 0",1.6,"5, 1, 1, 2, 0",-9,0.9,0.0,0.302,True,False,False
+CIN,IND,Drew Sample,TE,,31.5,receiving_yards,11.2,10,"15, 9, 2, 22, 4",1.6,"3, 1, 1, 2, 1",-9,0.2,0.0,0.123,True,False,False
+CIN,IND,Jack Endries,TE,,31.5,receiving_yards,13.3,10,"33, 45, 4, 14, 0",1.5,"4, 3, 1, 2, 0",-9,0.5,0.0,0.185,True,False,False
+CIN,IND,Tee Higgins,WR,,31.5,receiving_yards,87.0,70,"32, 66, 43, 46, 96",5.3,"5, 5, 2, 3, 6",0,1.3,0.0,0.447,False,False,False
+CIN,IND,Ja'Marr Chase,WR,,31.5,receiving_yards,120.5,97,"31, 15, 172, 80, 121",8.0,"5, 1, 12, 7, 9",0,1.5,0.0,0.428,False,False,False
+CIN,IND,Andrei Iosivas,WR,,31.5,receiving_yards,32.2,23,"12, 7, 51, 45, 12",2.3,"2, 1, 2, 3, 1",0,0.6,0.0,0.169,True,False,False
+CIN,IND,Mitchell Tinsley,WR,,31.5,receiving_yards,15.1,12,"0, 49, 7, 4, 0",1.1,"0, 3, 1, 1, 0",0,0.6,0.0,0.184,True,False,False
+CIN,IND,Dohnte Meyers,WR,,31.5,receiving_yards,14.6,12,"2, 13, 14, 0, 11",1.1,"1, 1, 1, 0, 1",0,0.2,0.0,0.076,True,False,False
+CIN,IND,Colbie Young,WR,Questionable,31.5,receiving_yards,8.5,7,"4, 1, 23, 1, 11",1.0,"1, 1, 1, 1, 1",0,0.3,0.0,0.13,True,False,False
+IND,CIN,Anthony Richardson,QB,,22.0,passing_yards,196.8,203,"8, 0, 198, 210, 145",,,6,0.0,1.8,,False,True,False
+IND,CIN,Jonathan Taylor,RB,,22.0,rushing_yards,73.0,63,"83, 21, 133, 107, 16",3.8,"2, 4, 3, 4, 5",1,0.3,3.2,0.485,False,False,False
+IND,CIN,DJ Giddens,RB,,22.0,rushing_yards,22.9,17,"30, 43, 5, 2, 3",0.5,"0, 0, 1, 0, 1",1,0.0,0.7,0.077,True,False,False
+IND,CIN,Seth McGowan,RB,,22.0,rushing_yards,42.5,33,"29, 45, 77, 7, 55",0.5,"0, 1, 0, 1, 0",1,0.0,1.1,0.213,False,False,False
+IND,CIN,Pharaoh Brown,TE,,22.0,receiving_yards,2.5,2,"1, 0, 7, 0, 0",0.5,"2, 0, 1, 0, 0",15,0.1,0.0,0.028,True,False,False
+IND,CIN,Andrew Ogletree,TE,,22.0,receiving_yards,4.8,4,"0, 5, 0, 0, 0",0.7,"0, 1, 0, 0, 0",15,0.2,0.0,0.068,True,False,False
+IND,CIN,Tyler Warren,TE,,22.0,receiving_yards,53.9,42,"1, 22, 63, 34, 65",5.3,"2, 1, 6, 3, 8",15,0.4,0.1,0.137,False,False,False
+IND,CIN,Laquon Treadwell,WR,,22.0,receiving_yards,31.5,23,"24, 0, 12, 56, 12",2.3,"3, 0, 1, 5, 1",7,0.6,0.0,0.22,True,True,False
+IND,CIN,Ashton Dulin,WR,,22.0,receiving_yards,17.9,15,"30, 30, 0, 9, 7",0.9,"1, 2, 0, 1, 1",7,0.6,0.1,0.23,True,False,False
+IND,CIN,Nick Westbrook-Ikhine,WR,,22.0,receiving_yards,5.5,4,"0, 0, 0, 0, 0",0.6,"0, 0, 0, 0, 0",7,0.1,0.0,0.048,True,False,False
+IND,CIN,Anthony Gould,WR,,22.0,receiving_yards,34.0,25,"28, 48, 61, 24, 26",1.7,"2, 2, 1, 3, 2",7,0.5,0.0,0.206,True,True,False
+IND,CIN,Deion Burks,WR,,22.0,receiving_yards,9.5,8,"0, 0, 17, 13, 5",0.8,"0, 0, 1, 1, 1",7,0.0,0.0,0.0,True,False,False
+MIN,WAS,Kirk Cousins,QB,,24.25,passing_yards,317.6,290,"235, 186, 382, 266, 262",,,10,0.0,0.2,,False,False,False
+MIN,WAS,Aaron Jones,RB,,24.25,rushing_yards,41.8,32,"30, 40, 56, 34, 32",2.8,"1, 3, 2, 3, 4",-3,0.9,1.0,0.312,False,False,False
+MIN,WAS,DeeJay Dallas,RB,,24.25,rushing_yards,1.0,1,"0, 0, 0, 0, 0",1.0,"1, 0, 1, 1, 0",-3,0.1,0.0,0.027,True,False,False
+MIN,WAS,Jordan Mason,RB,,24.25,rushing_yards,46.3,40,"38, 58, 55, 38, 26",0.8,"1, 1, 0, 1, 1",-3,0.1,1.6,0.227,False,False,False
+MIN,WAS,T.J. Hockenson,TE,,24.25,receiving_yards,66.8,52,"55, 73, 68, 48, 32",6.5,"6, 5, 4, 5, 6",16,1.1,0.0,0.364,False,False,False
+MIN,WAS,Gavin Bartholomew,TE,,24.25,receiving_yards,18.5,14,"33, 17, 36, 5, 0",2.3,"5, 1, 3, 1, 1",16,0.7,0.0,0.229,True,False,False
+MIN,WAS,Ben Yurosek,TE,,24.25,receiving_yards,20.9,16,"0, 7, 12, 28, 20",1.7,"0, 1, 1, 3, 1",16,0.0,0.0,0.0,True,True,False
+MIN,WAS,Cody White,WR,,24.25,receiving_yards,16.4,13,"22, 0, 0, 0, 16",1.2,"1, 0, 0, 0, 2",6,0.4,0.0,0.165,True,False,False
+MIN,WAS,Justin Jefferson,WR,,24.25,receiving_yards,101.9,82,"86, 74, 219, 83, 54",8.7,"7, 8, 13, 7, 8",6,1.2,0.0,0.396,False,False,False
+MIN,WAS,Jordan Addison,WR,,24.25,receiving_yards,59.1,47,"66, 28, 21, 60, 91",4.4,"3, 2, 4, 4, 7",6,0.3,0.0,0.158,False,False,False
+MIN,WAS,Tai Felton,WR,,24.25,receiving_yards,20.3,17,"42, 0, 33, 0, 6",2.1,"6, 0, 3, 0, 1",6,0.3,0.0,0.103,True,False,False
+MIN,WAS,Myles Price,WR,,24.25,receiving_yards,20.0,16,"6, 49, 26, 0, 20",2.7,"1, 4, 2, 0, 5",6,0.4,0.0,0.137,True,False,False
+WAS,MIN,Jayden Daniels,QB,,17.25,passing_yards,157.3,163,"289, 160, 0, 79, 192",,,-10,0.0,0.9,,False,False,True
+WAS,MIN,Austin Ekeler,RB,,17.25,rushing_yards,20.8,16,"41, 30, 5, 26, 25",1.2,"2, 2, 2, 1, 0",5,0.2,0.6,0.093,True,False,True
+WAS,MIN,Rachaad White,RB,,17.25,rushing_yards,27.4,21,"0, 12, 0, 21, 0",1.5,"0, 1, 0, 1, 2",5,0.4,0.7,0.153,True,False,True
+WAS,MIN,Jacory Croskey-Merritt,RB,,17.25,rushing_yards,50.9,44,"54, 14, 45, 130, 34",0.8,"2, 2, 1, 1, 0",5,0.1,2.8,0.286,False,False,True
+WAS,MIN,John Bates,TE,,17.25,receiving_yards,5.6,5,"0, 0, 0, 5, 0",1.1,"0, 0, 0, 1, 0",-9,0.4,0.0,0.094,True,False,True
+WAS,MIN,Chig Okonkwo,TE,,17.25,receiving_yards,26.0,20,"66, 28, 12, 12, 9",3.4,"4, 4, 2, 3, 1",-9,0.2,0.0,0.034,True,False,True
+WAS,MIN,Colson Yankoff,TE,,17.25,receiving_yards,0.5,1,"6, 0, 0, 0, 0",0.1,"1, 0, 0, 0, 0",-9,0.0,0.0,0.0,True,False,True
+WAS,MIN,Ben Sinnott,TE,,17.25,receiving_yards,12.6,11,"0, 0, 42, 29, 0",1.4,"0, 0, 4, 2, 0",-9,0.1,0.0,0.04,True,False,True
+WAS,MIN,Stefon Diggs,WR,,17.25,receiving_yards,43.3,34,"45, 66, 30, 48, 74",3.9,"4, 7, 3, 4, 5",-10,0.7,0.0,0.107,False,False,True
+WAS,MIN,Van Jefferson,WR,,17.25,receiving_yards,14.1,11,"58, 0, 27, 4, 0",1.1,"5, 0, 1, 1, 0",-10,0.1,0.0,0.024,True,False,True
+WAS,MIN,Dyami Brown,WR,,17.25,receiving_yards,14.0,11,"65, 2, 6, 0, 35",1.0,"3, 1, 1, 0, 1",-10,0.1,0.0,0.019,True,False,True
+WAS,MIN,Antonio Williams,WR,,17.25,receiving_yards,39.3,29,"25, 42, 122, 32, 46",3.6,"3, 2, 9, 4, 4",-10,0.3,0.0,0.067,False,False,True
