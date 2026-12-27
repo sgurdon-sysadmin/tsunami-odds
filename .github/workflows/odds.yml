@@ -1,20 +1,49 @@
 name: Fetch odds
 on:
   schedule:
-    # Times are UTC. GitHub often starts these hours late, so there are three tries per slate.
-    # Only the first one that lands uses credits; the others see the slate is saved and stop.
-    # Days with no NFL games use no credits.
-    - cron: "7 10,12,14 * * 0,6"     # NFL Sat/Sun: 5:07, 7:07, 9:07 a.m. ET
-    - cron: "7 19,21,23 * * 1,4"     # NFL Mon/Thu: 2:07, 4:07, 6:07 p.m. ET
+    # GitHub starts these anywhere from minutes to 19 hours late, so there is a try every hour, starting
+    # long before the slate. An early run holds in the "wait" job until pull time (Eastern):
+    #   Sat/Sun 9:30 a.m., Mon/Thu 5:30 p.m.   (the Claude reports run at 10:40 a.m. and 6:40 p.m.)
+    # The first run through uses credits; the others see the slate is saved and stop.
+    # Days with no NFL games use no credits. Times below are UTC.
+    - cron: "37 18-23 * * 5,6"       # Sat/Sun slates, from the afternoon before
+    - cron: "37 0-14 * * 0,6"        # Sat/Sun slates, overnight and morning
+    - cron: "37 2-22 * * 1,4"        # Mon/Thu slates
   workflow_dispatch:
     inputs:
       # NBA is paused until the NFL season ends. To bring it back, add nba to options.
       sport: {description: "Sport", required: true, default: "nfl", type: choice, options: ["nfl"]}
 permissions:
   contents: write
-concurrency: tsunami
 jobs:
+  wait:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    outputs:
+      go: ${{ steps.t.outputs.go }}
+    steps:
+      - id: t
+        env:
+          TZ: America/New_York
+          EVENT: ${{ github.event_name }}
+          N: ${{ github.run_number }}
+        run: |
+          go() { echo "go=$1" >> "$GITHUB_OUTPUT"; echo "go=$1: $2"; exit 0; }
+          [ "$EVENT" = workflow_dispatch ] && go yes "manual run, no waiting"
+          case $(date +%u) in
+            6|7) at=09:30 ;;
+            1|4) at=17:30 ;;
+            *) go no "not a Sat/Sun/Mon/Thu in Eastern time" ;;
+          esac
+          # Runs that hold together leave 5 minutes apart, so two never pull at once
+          left=$(( $(date -d "$at" +%s) + N % 6 * 300 - $(date +%s) ))
+          [ "$left" -gt 18000 ] && go no "over 5 hours early, a later try will take it"
+          [ "$left" -gt 0 ] && { echo "holding $((left / 60)) minutes"; sleep "$left"; }
+          go yes "pull time"
   fetch:
+    needs: wait
+    if: needs.wait.outputs.go == 'yes'
+    concurrency: tsunami
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
