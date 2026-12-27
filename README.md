@@ -30,6 +30,7 @@ No games means no report and no credits used. Game days come from the live sched
 ## Reading the dashboard
 
 - **All games (opens first):** one leg from each game that hasn't started, by highest chance or best value, plus a slip you build from any game. Legs from different games multiply; two from one game get FanDuel's lower same-game price.
+- **Shaded bar:** the gap between FanDuel's implied chance and the model's. Wider is a bigger edge.
 - **Slip:** 4 legs from one game. Shows the chance all hit and the lowest price worth taking. Tick legs to price your own.
 - **Legs that beat FanDuel's price:** plus-money legs where the model's chance is higher than the price implies. **Matchup** shows what that position has done against the defense.
 - **Last 3 / 5 / 10:** how often he cleared that exact line. For context only; it doesn't change the model.
