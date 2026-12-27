@@ -16,16 +16,14 @@ Automated NFL betting **research**. It pulls FanDuel prices, scores them with a 
 
 | What | When |
 |---|---|
-| Odds + scoring, Sat & Sun | 9:30 to 9:55 a.m. |
-| Odds + scoring, Mon & Thu | 5:30 to 5:55 p.m. |
-| NFL report, Sat & Sun | 10:40 a.m. |
-| NFL report, Mon & Thu | 6:40 p.m. |
+| Odds + scoring, any day with an NFL game | 9:30 a.m., or 5:30 p.m. if the first game is at 5 p.m. or later |
+| NFL report, same days | 10:40 a.m., or 6:40 p.m. |
 | Grading | Tue & Fri, 10:23 a.m. |
 | Credit check | Wed, 8:47 p.m. |
 
 GitHub often starts scheduled jobs hours late, so a try is queued every hour from well before each slate. Early ones hold until pull time, and only the first one through uses credits.
 
-No games means no report and no credits used. Playoff games are included automatically. NBA is paused until the NFL season is done.
+No games means no report and no credits used. Game days come from the live schedule, so holidays and playoffs are included automatically. NBA is paused until the NFL season is done.
 
 ## Reading the dashboard
 
@@ -79,4 +77,5 @@ The free plan gives 500 credits a month, and the feed is built to use them all. 
 
 - **Each season:** update `PLAYOFFS` and `BET_UNTIL` in `fetch_odds.py`.
 - **March 14, 2027 (clocks go forward):** move the time in `grade.yml` one hour earlier. Reverse it on November 7, 2027. `odds.yml` follows Eastern time by itself.
-- **Games before the pull time** (Thanksgiving afternoon, 9:30 a.m. international games): run Fetch odds by hand that day.
+- **9:30 a.m. international games** start before the pull is scored: run Fetch odds by hand earlier that day.
+- **Each September:** GitHub turns schedules off after 60 days with no repo activity. If so, turn Fetch odds back on under Actions.

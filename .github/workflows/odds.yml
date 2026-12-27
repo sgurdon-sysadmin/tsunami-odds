@@ -1,14 +1,11 @@
 name: Fetch odds
 on:
   schedule:
-    # GitHub starts these anywhere from minutes to 19 hours late, so there is a try every hour, starting
-    # long before the slate. An early run holds in the "wait" job until pull time (Eastern):
-    #   Sat/Sun 9:30 a.m., Mon/Thu 5:30 p.m.   (the Claude reports run at 10:40 a.m. and 6:40 p.m.)
-    # The first run through uses credits; the others see the slate is saved and stop.
-    # Days with no NFL games use no credits. Times below are UTC.
-    - cron: "37 18-23 * * 5,6"       # Sat/Sun slates, from the afternoon before
-    - cron: "37 0-14 * * 0,6"        # Sat/Sun slates, overnight and morning
-    - cron: "37 2-22 * * 1,4"        # Mon/Thu slates
+    # Any day with an NFL game gets one pull: 9:30 a.m. Eastern, or 5:30 p.m. if the first game is at night.
+    # The schedule comes from the odds feed (free), so holidays and playoffs need no changes here.
+    # GitHub starts these anywhere from minutes to 19 hours late, so there is a try every hour. An early
+    # run holds in the "wait" job until pull time. The first one through uses credits; the rest stop.
+    - cron: "37 * * 1,2,9-12 *"
   workflow_dispatch:
     inputs:
       # NBA is paused until the NFL season ends. To bring it back, add nba to options.
@@ -22,21 +19,21 @@ jobs:
     outputs:
       go: ${{ steps.t.outputs.go }}
     steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
       - id: t
         env:
-          TZ: America/New_York
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           EVENT: ${{ github.event_name }}
           N: ${{ github.run_number }}
         run: |
           go() { echo "go=$1" >> "$GITHUB_OUTPUT"; echo "go=$1: $2"; exit 0; }
           [ "$EVENT" = workflow_dispatch ] && go yes "manual run, no waiting"
-          case $(date +%u) in
-            6|7) at=09:30 ;;
-            1|4) at=17:30 ;;
-            *) go no "not a Sat/Sun/Mon/Thu in Eastern time" ;;
-          esac
+          at=$(python fetch_odds.py nfl --plan)
+          [ "$at" = none ] && go no "no games left today, or already pulled"
           # Runs that hold together leave 5 minutes apart, so two never pull at once
-          left=$(( $(date -d "$at" +%s) + N % 6 * 300 - $(date +%s) ))
+          left=$(( at + N % 6 * 300 - $(date +%s) ))
           [ "$left" -gt 18000 ] && go no "over 5 hours early, a later try will take it"
           [ "$left" -gt 0 ] && { echo "holding $((left / 60)) minutes"; sleep "$left"; }
           go yes "pull time"

@@ -1,5 +1,6 @@
 """Pull FanDuel odds from The Odds API and save a snapshot for Tsunami Bets.
 Usage: python fetch_odds.py nfl|nba [--force]     (needs ODDS_API_KEY env var)
+       python fetch_odds.py nfl --plan            prints today's pull time as a unix time, or "none" (free)
 
 Credits: 1 per game per prop market FanDuel has posted, plus 1 per game-line market.
 Checking the schedule is free, so days with no games cost nothing.
@@ -8,7 +9,7 @@ takes as many prop markets as it can afford, in the order listed in PROPS, and t
 Without --force, a run is skipped if today's slate is already saved.
 """
 import json, os, sys, urllib.parse, urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, time, timezone
 from zoneinfo import ZoneInfo
 
 BOOKS = "fanduel"            # up to 10 books cost the same as 1
@@ -30,6 +31,8 @@ CORE = 5
 PLAYOFFS = [("2027-01-16", 6), ("2027-01-23", 4)]
 BET_UNTIL = "2027-01-25"
 ET = ZoneInfo("America/New_York")
+# One pull per game day: in the morning, or in the evening if the first game kicks off at NIGHT or later.
+NIGHT, MORNING_PULL, EVENING_PULL = time(17, 0), time(9, 30), time(17, 30)
 
 
 def get(path, **params):
@@ -56,6 +59,14 @@ def already_saved(path, now):
     except (OSError, ValueError):
         return False
     return old.get("slate_date") == str(now.astimezone(ET).date()) and any(g.get("props") for g in old["games"])
+
+
+def plan(slate, now):
+    """When to pull today's slate, in Eastern time. None if there are no games left today."""
+    if not slate:
+        return None
+    first = min(datetime.fromisoformat(g["commence_time"].replace("Z", "+00:00")) for g in slate).astimezone(ET)
+    return datetime.combine(first.date(), EVENING_PULL if first.time() >= NIGHT else MORNING_PULL, ET)
 
 
 def et_day(event):
@@ -132,4 +143,10 @@ def main(sport, force=False, now=None):
 
 
 if __name__ == "__main__":
+    if "--plan" in sys.argv:
+        now = datetime.now(timezone.utc)
+        saved = already_saved(f"odds/{sys.argv[1]}_latest.json", now)
+        at = None if saved else plan(today_only(get(f"/sports/{SPORTS[sys.argv[1]]}/events")[0], now), now)
+        print(int(at.timestamp()) if at else "none")
+        sys.exit()
     main(sys.argv[1], "--force" in sys.argv)
