@@ -1,19 +1,14 @@
 date,gkey,game,player,player_id,team,market,line,odds,model,source
 2026-12-27,202616,ARI @ NO,Audric Estime,00-0039373,NO,rushing_yards,40+,178,0.591,auto
 2026-12-27,202616,LAC @ MIA,Caleb Douglas,00-0041523,MIA,receiving_yards,60+,172,0.376,auto
-2026-12-27,202616,TEN @ LV,Cam Ward,00-0040676,TEN,passing_yards,250+,142,0.496,auto
 2026-12-27,202616,CAR @ PIT,DK Metcalf,00-0035640,PIT,receptions,5+,205,0.419,auto
 2026-12-27,202616,NE @ NYJ,DeMario Douglas,00-0038621,NE,receiving_yards,30+,124,0.501,auto
 2026-12-27,202616,ARI @ NO,Devaughn Vele,00-0039424,NO,receptions,4+,198,0.41,auto
 2026-12-27,202616,NE @ NYJ,Eli Raridon,00-0041395,NE,receiving_yards,25+,102,0.747,auto
 2026-12-27,202616,CAR @ PIT,Germie Bernard,00-0041489,PIT,receptions,4+,128,0.608,auto
 2026-12-27,202616,LAC @ MIA,Greg Dulcich,00-0037252,MIA,receptions,4+,168,0.404,auto
-2026-12-27,202616,JAX @ DAL,J.K. Dobbins,00-0036158,JAX,rushing_yards,40+,140,0.549,auto
-2026-12-27,202616,TEN @ LV,Jack Bech,00-0040729,LV,receiving_yards,25+,102,0.555,auto
 2026-12-27,202616,CLE @ BAL,Jerry Jeudy,00-0036407,CLE,receiving_yards,25+,136,0.54,auto
 2026-12-27,202616,CLE @ BAL,Jerry Jeudy,00-0036407,CLE,receptions,3+,174,0.593,auto
-2026-12-27,202616,JAX @ DAL,Josh Cameron,00-0041100,JAX,receiving_yards,20+,110,0.638,auto
-2026-12-27,202616,JAX @ DAL,Josh Cameron,00-0041100,JAX,receptions,3+,260,0.513,auto
 2026-12-27,202616,CLE @ BAL,Justice Hill,00-0034975,BAL,rushing_yards,30+,102,0.662,auto
 2026-12-27,202616,LAC @ MIA,Ollie Gordon II,00-0040198,MIA,receptions,3+,140,0.488,auto
 2026-12-27,202616,LAC @ MIA,Ollie Gordon II,00-0040198,MIA,rushing_yards,70+,158,0.458,auto
@@ -22,8 +17,13 @@ date,gkey,game,player,player_id,team,market,line,odds,model,source
 2026-12-27,202616,CLE @ BAL,Quinshon Judkins,00-0040784,CLE,receiving_yards,10+,118,0.592,auto
 2026-12-27,202616,CAR @ PIT,Roman Wilson,00-0039739,PIT,receiving_yards,10+,114,0.77,auto
 2026-12-27,202616,CAR @ PIT,Roman Wilson,00-0039739,PIT,receptions,2+,220,0.67,auto
-2026-12-27,202616,JAX @ DAL,Ryan Flournoy,00-0039410,DAL,receptions,4+,130,0.573,auto
-2026-12-27,202616,TEN @ LV,Tre Tucker,00-0038563,LV,receiving_yards,40+,102,0.716,auto
-2026-12-27,202616,TEN @ LV,Tre Tucker,00-0038563,LV,receptions,4+,172,0.557,auto
 2026-12-27,202616,ARI @ NO,Tyler Allgeier,00-0037263,ARI,receiving_yards,10+,164,0.417,auto
 2026-12-27,202616,ARI @ NO,Tyler Allgeier,00-0037263,ARI,rushing_yards,50+,108,0.625,auto
+2026-12-27,202616,JAX @ DAL,Bhayshul Tuten,00-0040719,JAX,rushing_yards,70+,104,0.544,checked
+2026-12-27,202616,TEN @ LV,Cam Ward,00-0040676,TEN,passing_yards,250+,142,0.496,checked
+2026-12-27,202616,JAX @ DAL,J.K. Dobbins,00-0036158,JAX,rushing_yards,40+,140,0.549,checked
+2026-12-27,202616,TEN @ LV,Jack Bech,00-0040729,LV,receiving_yards,25+,102,0.555,checked
+2026-12-27,202616,JAX @ DAL,Ryan Flournoy,00-0039410,DAL,receiving_yards,40+,168,0.468,checked
+2026-12-27,202616,JAX @ DAL,Ryan Flournoy,00-0039410,DAL,receptions,4+,130,0.573,checked
+2026-12-27,202616,TEN @ LV,Tre Tucker,00-0038563,LV,receiving_yards,40+,102,0.716,checked
+2026-12-27,202616,TEN @ LV,Tre Tucker,00-0038563,LV,receptions,4+,172,0.557,checked
