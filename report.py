@@ -97,6 +97,7 @@ def main(notes_path=None, out="dashboard.json"):
             books[g.home_team] = (g.home_team, 0, float("nan"))
         fav, spread, total = books.get(g.home_team, (g.home_team if g.spread_line > 0 else g.away_team, -abs(g.spread_line), g.total_line))
         rows.append(dict(kind="game", game=name, order=i, kickoff=f"{(h - 1) % 12 + 1}:{m:02d} {'p.m.' if h >= 12 else 'a.m.'}",
+                         start=datetime.fromisoformat(f"{g.gameday} {g.gametime}").replace(tzinfo=ZoneInfo("America/New_York")).astimezone(ZoneInfo("UTC")).strftime("%Y-%m-%dT%H:%M:%SZ"),
                          favorite="Pick'em" if spread == 0 else f"{fav} {spread:g}", total=float(total) if pd.notna(total) else "TBD"))
     # one leg per player and stat
     picks = {(k, T.norm(p), m, l) for k, v in notes.get("picks", {}).items() for p, m, l in v}
