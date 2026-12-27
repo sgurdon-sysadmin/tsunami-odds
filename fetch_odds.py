@@ -26,7 +26,9 @@ PROPS = {   # most useful first; the first CORE markets are always pulled
 }
 CORE = 5
 # Playoff games aren't on the schedule until each round is set: (first day, games). Update each season.
-PLAYOFFS = [("2027-01-16", 6), ("2027-01-23", 4), ("2027-01-31", 2), ("2027-02-14", 1)]
+# The budget is spent on games through BET_UNTIL (the second playoff round). Later pulls get whatever is left.
+PLAYOFFS = [("2027-01-16", 6), ("2027-01-23", 4)]
+BET_UNTIL = "2027-01-25"
 ET = ZoneInfo("America/New_York")
 
 
@@ -79,7 +81,7 @@ def pick_markets(sport, events, slate, left, now, up):
     left, today = int(float(left)), str(now.astimezone(ET).date())
     days = [et_day(e) for e in events if datetime.fromisoformat(e["commence_time"].replace("Z", "+00:00")) > now]
     last = max(days)
-    days = [d for d in days if d[:7] == today[:7]]
+    days = [d for d in days if d[:7] == today[:7] and (d <= BET_UNTIL or today > BET_UNTIL)]
     for start, n in PLAYOFFS:                             # rounds later this month that aren't posted yet
         if start[:7] == today[:7] and start > max(today, last):
             days += [start] * n

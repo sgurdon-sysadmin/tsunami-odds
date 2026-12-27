@@ -1,84 +1,79 @@
-🌊 Tsunami Bets
+# 🌊 Tsunami Bets
 
-Automated sports betting research for NFL and NBA. It finds plus-money bets backed by real information, scores them, builds parlays, and sends the report to Notion and email.
+Automated NFL betting **research**. It pulls FanDuel prices, scores them with a model, and puts suggested same-game parlays on a dashboard, with a short summary in Notion and email.
 
-Research only. The system never places bets, logs in to sportsbooks, or submits forms. Nothing is guaranteed; all risk is mine.
+> Research only. It never places bets or logs in to a sportsbook. The model has not been shown to beat FanDuel yet. Nothing is guaranteed; all risk is mine.
 
-How it works
-GitHub Action (this repo)          Claude scheduled task               You
-─────────────────────────          ─────────────────────               ───
-Pulls odds from The Odds API  ──►  Reads the odds file, researches  ──►  Email summary
-~25 min before each report         stats, injuries and models,          + full Notion page
-Saves odds/{nba|nfl}_latest.json   scores bets, builds parlays
-Odds pull (GitHub). fetch_odds.py runs on a schedule, gets game lines and player props from DraftKings, FanDuel, BetMGM, ESPN BET and others, and commits the snapshot to odds/.
-Report (Claude). A scheduled task clones this repo, reads the snapshot, does the research, and scores every bet.
-Delivery. A full report is added as a sub-page of Tsunami Bets Reports in Notion, and a short phone-friendly summary is emailed.
-Schedule (Eastern Time)
-What	When	Odds pull	Report
-NBA	Every day	5:15 p.m.	5:40 p.m.
-NFL Sunday	Sundays	10:15 a.m.	10:40 a.m.
-NFL Monday / Thursday night	Mon & Thu	7:15 p.m.	7:40 p.m.
-Credit check	Wednesdays	—	8:47 p.m.
+**Dashboard:** https://claude.ai/artifact/1vgsibiTNN12waqtr9Hkzm (private: sign in to Claude to open it)
 
-No games = no report and no credits used.
+## How it works
 
-Reading the report
-The three boards
-Board	What qualifies	Use it for
-Plus board (main)	Odds +100 or longer, Edge ≥ +4, Hit % ≥ 30%, backed by a model or 2+ stats	Main bets
-Long shot board	Odds +300 or longer, Edge ≥ +5, Hit % ≥ 15%	Small, high-payout bets
-Anchors	Minus odds, Hit % ≥ 70%, Edge ≥ 0	Parlay pieces only, never alone
-Key numbers
-Hit %: estimated chance the bet wins. Starts from a model (Dimers, ESPN/Mike Clay, FTN, numberFire) or the no-vig line, then research adjustments (max ±5), injury boost (shown separately) and external factors (max ±3).
-Implied %: chance the odds imply. −X → X/(X+100); +X → 100/(X+100).
-Edge: Hit % − Implied %. Positive = the price looks better than the risk.
-Hit freq (last 20): how often the player cleared this exact line, e.g. 13/20. Shown for context only; it does not change Hit %.
-🔺 Injury boost: a teammate is out and this player gains volume.
-"Line has caught up": 5+ straight hits and the book has already raised the line.
-Parlays
-Grouped by start time (NFL: Sunday early / Sunday late / weekday; NBA: early / middle / late).
-Every parlay is priced at one book only (DraftKings first). Never mix books.
-Combined Hit % = legs' Hit % multiplied together.
-Other sections
-Near misses: bets that almost qualified and what news would change them.
-Lines needed: good matchups with no verified price. Paste the line to Claude and it will score it ("user-provided").
-Fun bet (NFL): Patriots and fantasy roster parlay, labeled "fun only".
-Run notes: when odds were pulled and which sources failed. Check this first.
-Before you bet: checklist
-Read Run notes. If the odds file was stale or missing, re-check prices in the app.
-Re-check injury status for every leg. News can drop after the report runs.
-Confirm the price in DraftKings still matches (or beats) the report.
-Treat Anchors as parlay pieces only.
-Common tasks
-I want to…	Do this
-Run a report now	In Claude, ask to run the Tsunami Bets NFL or NBA scheduled task.
-Pull fresh odds by hand	GitHub → Actions → Fetch odds → Run workflow → type nba or nfl.
-Change which props are pulled	GitHub → Settings → Secrets and variables → Actions → Variables. Set NBA_PROP_MARKETS or NFL_PROP_MARKETS (comma-separated, e.g. player_points,player_rebounds). Delete to go back to defaults.
-Score lines I found myself	Paste them into Claude with the player, line, odds and book.
-Pause everything	Turn off the scheduled tasks in Claude and disable the workflow in GitHub Actions.
-Change the rules or prompt	Ask Claude to update the Tsunami Bets prompts; copies live in the Fun Side Projects project (tsunami-bets/).
-Odds API credits
-Free plan: 500 credits/month. Game lines = 3 credits per pull; props = 1 credit per game per prop type.
-Defaults: NBA points props, NFL anytime-TD props. Estimated ~420 credits/month with both sports.
-The weekly credit check logs usage to Odds API credit log in Notion and emails if credits run low, run out, or a pull is missed.
-If credits run out, reports still run and fall back to web-searched lines (flagged in Run notes). GitHub also emails when a pull fails.
-Season	Suggested prop types
-Nov–Mar (both sports)	Defaults
-NBA playoffs (mid Apr–Jun)	player_points,player_rebounds,player_assists
-NFL only (Sep–Oct)	player_anytime_td,player_reception_yds,player_receptions,player_rush_yds
-Rules the system always follows
-Plus-money bets backed by real information come first. Risk is fine when the research supports it.
-No prediction markets or exchanges (Kalshi, Polymarket, Novig, etc.) for odds or probabilities.
-DraftKings preferred; every price is labeled with its book. No-vig math always uses both sides from the same book.
-Real stats and real lines only. Estimates are labeled ESTIMATE. Small samples (under 2 games) are flagged.
-All math is done in code.
-Maintenance calendar
-Mid-December: NFL adds Saturday games → add a Saturday odds pull and report.
-March 8 (daylight saving): GitHub runs on UTC, so odds pulls shift an hour later → move the times in .github/workflows/odds.yml back an hour.
-Start of each month: read the credit summary email and adjust prop types if needed.
-Repo files
-File	Purpose
-fetch_odds.py	Pulls odds from The Odds API and saves a snapshot.
-.github/workflows/odds.yml	The pull schedule and manual Run workflow button.
-odds/nba_latest.json, odds/nfl_latest.json	Latest snapshots (history kept in git).
-Secret ODDS_API_KEY	API key, stored in GitHub Secrets. Never commit it.
+1. **Odds and scoring (GitHub).** "Fetch odds" pulls FanDuel props, runs the model, and saves the results and every priced leg.
+2. **Report (Claude).** A scheduled task checks the suggested legs for injuries and role changes, refreshes the dashboard, and sends the summary.
+3. **Grading (GitHub).** "Grade results" scores every leg and every suggested slip against the real stats.
+
+## Schedule (Eastern)
+
+| What | When |
+|---|---|
+| Odds + scoring, Sat & Sun | 5:07, 7:07 and 9:07 a.m. (retries; only the first that works uses credits) |
+| Odds + scoring, Mon & Thu | 2:07, 4:07 and 6:07 p.m. (same) |
+| NFL report, Sat & Sun | 10:40 a.m. |
+| NFL report, Mon & Thu | 6:40 p.m. |
+| Grading | Tue & Fri, 10:23 a.m. |
+| Credit check | Wed, 8:47 p.m. |
+
+No games means no report and no credits used. Playoff games are included automatically. NBA is paused until the NFL season is done.
+
+## Reading the dashboard
+
+- **Slip:** 4 legs from one game. Shows the chance all hit and the lowest price worth taking. Tick legs to price your own.
+- **Legs that beat FanDuel's price:** plus-money legs where the model's chance is higher than the price implies. **Matchup** shows what that position has done against the defense.
+- **Last 3 / 5 / 10:** how often he cleared that exact line. For context only; it doesn't change the model.
+- **Weaker stat:** the model barely beat a plain average there in testing (mostly quarterback stats).
+- **Defense ranks:** 1st allows the most, so a low rank is a good matchup for the player.
+- Touchdown legs aren't shown. The model's touchdown picks lost money in testing.
+
+## Before you bet
+
+1. Check the date and pull time at the top of the dashboard.
+2. Check inactives, about 90 minutes before kickoff.
+3. Check that FanDuel's price is still at or above the minimum.
+
+## Common tasks
+
+| I want to… | Do this |
+|---|---|
+| Pull odds or run a report now | Ask Claude in the Tsunami Bets project |
+| Pull odds without Claude | GitHub → **Actions** → **Fetch odds** → **Run workflow** |
+| See how picks are doing | `results/summary.md` in this repo, or Track record on the dashboard |
+| Change a rule, or pause everything | Ask Claude in the Tsunami Bets project |
+
+## Odds API credits
+
+The free plan gives 500 credits a month, and the feed is built to use them all. Each pull splits what's left across the month's remaining games and adds prop types as it can afford them. Extra pulls mean fewer prop types later that month. The January budget runs through the second playoff round.
+
+## Rules
+
+- FanDuel prices only, and only real ones. No prediction markets or exchanges.
+- Plus-money legs with positive expected value. No stacking minus-odds legs.
+- Injuries are reported but never change the model's numbers.
+- All math is done in code.
+
+## Files
+
+| File | Purpose |
+|---|---|
+| `fetch_odds.py` | Pulls FanDuel odds and manages the credit budget |
+| `tsunami_nfl.py` | The model: projections, scoring, logging, grading |
+| `report.py` | Builds the dashboard data and logs the suggested slips |
+| `dashboard.html` | The dashboard page |
+| `odds/` | Latest price snapshots |
+| `results/` | Scores, logged legs and slips, grades |
+| `.github/workflows/` | `odds.yml` (pull and score), `grade.yml` (grading) |
+| Secret `ODDS_API_KEY` | API key, kept in GitHub Secrets. Never commit it. |
+
+## Maintenance
+
+- **Each season:** update `PLAYOFFS` and `BET_UNTIL` in `fetch_odds.py`.
+- **March 14, 2027 (clocks go forward):** move each time in `.github/workflows/` one hour earlier. Reverse it on November 7, 2027.

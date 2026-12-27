@@ -1,7 +1,8 @@
-"""Tsunami Bets - NFL slip model v0.3 (Dec 26 2026). Uses only games before the slate.
+"""Tsunami Bets - NFL slip model v0.4 (Dec 26 2026). Uses only games before the slate.
 project DATE | feed FILE | score DATE prices.json | log DATE | grade | slip '[["label", odds, p], ...]'
 Projection = weighted mean of last 10 games x opponent factor x game-script factor.
 P(stat >= X) = spread of actual/predicted ratios by stat, position and projection level.
+v0.4: covers playoff games (this season's only, so regular-season numbers are unchanged) and grades whole slips.
 v0.3: adds pass attempts, completions, pass TDs, pass+rush yards, carries and rush+rec yards. Older markets: same math as v0.2.2.
 Injuries never change probabilities; OUT/Doubtful players are dropped."""
 import glob, json, math, os, re, sys, unicodedata
@@ -44,13 +45,13 @@ def combos(ps):
 def data(year):
     seasons = [year - 2, year - 1, year]
     ps = nfl.load_player_stats(seasons).to_pandas()
-    ps = ps[(ps.season_type == "REG") & ps.player_id.notna()].copy()
+    ps = ps[((ps.season_type == "REG") | (ps.season == year)) & ps.player_id.notna()].copy()
     ps["tds"] = ps.rushing_tds.fillna(0) + ps.receiving_tds.fillna(0)
     ps["gkey"] = ps.season * 100 + ps.week
     ps = combos(ps)
     sch = nfl.load_schedules(seasons).to_pandas()
     rows = []
-    for _, g in sch[sch.game_type == "REG"].iterrows():
+    for _, g in sch[(sch.game_type == "REG") | (sch.season == year)].iterrows():
         for team, opp, sign, pts in ((g.home_team, g.away_team, 1, g.home_score), (g.away_team, g.home_team, -1, g.away_score)):
             imp = np.nan
             if pd.notna(g.total_line) and pd.notna(g.spread_line):
@@ -59,7 +60,7 @@ def data(year):
     games = pd.DataFrame(rows)
     games["gkey"] = games.season * 100 + games.week
     pbp = nfl.load_pbp(seasons).to_pandas()
-    pbp = pbp[(pbp.season_type == "REG") & (pbp.two_point_attempt != 1)]
+    pbp = pbp[((pbp.season_type == "REG") | (pbp.season == year)) & (pbp.two_point_attempt != 1)]
     ru = pbp[pbp.play_type == "run"].dropna(subset=["rusher_player_id"])
     rc = pbp[pbp.play_type == "pass"].dropna(subset=["receiver_player_id"])
     r = ru.assign(rz=ru.yardline_100 <= 20, i5=ru.yardline_100 <= 5).groupby(["season", "week", "rusher_player_id"]).agg(
@@ -326,8 +327,40 @@ def grade():
     if len(e):
         out.append(line("**Eligible +EV legs**", e))
         out += [line(f"Eligible: {m}", x) for m, x in e.groupby("market")]
+    out += grade_slips(ps)
     open("results/summary.md", "w").write("\n".join(out) + "\n")
     print("\n".join(out))
+
+
+def grade_slips(ps):
+    """Grade results/slips_*.csv (written by report.py). A slip with a player who didn't play is void."""
+    files = sorted(glob.glob("results/slips_*.csv"))
+    d = pd.concat([pd.read_csv(f) for f in files]) if files else pd.DataFrame()
+    if d.empty:
+        return []
+    done = set(zip(ps.team, ps.gkey))
+    d = d[[(t, k) in done for t, k in zip(d.team, d.gkey)]]
+    if d.empty:
+        return []
+    d = d.merge(ps[["player_id", "gkey"] + list(STATS)], on=["player_id", "gkey"], how="left")
+    d["actual"] = [r[r.market] for _, r in d.iterrows()]
+    d["hit"] = np.where(d.actual.isna(), np.nan, d.actual >= d.line.str.rstrip("+").astype(int))
+    out = []
+    for (date, game), x in d.groupby(["date", "game"]):
+        void, hits = bool(x.actual.isna().any()), int((x.hit == 1).sum())
+        out.append(dict(date=date, game=game, legs=len(x), hits=hits, model=round(float(x.model.prod()), 4),
+                        result="void" if void else "won" if hits == len(x) else "lost",
+                        detail="; ".join(f"{a.player} {a.line} {a.market} ({'did not play' if pd.isna(a.actual) else int(a.actual)})" for a in x.itertuples())))
+    out = pd.DataFrame(out)
+    out.to_csv("results/slips_graded.csv", index=False)
+    v = out[out.result != "void"]
+    if v.empty:
+        return []
+    won = v.result == "won"
+    lines = ["", "## Suggested slips", "", "| Slips | Won | Model expected | One leg short | Legs hit | Return at the minimum price |", "|---|---|---|---|---|---|",
+             f"| {len(v)} | {won.sum()} | {v.model.sum():.1f} | {(v.hits == v.legs - 1).sum()} | {v.hits.sum()} of {v.legs.sum()} | {(won / v.model - 1).mean():+.0%} |",
+             "", "| Date | Game | Result | Legs (actual) |", "|---|---|---|---|"]
+    return lines + [f"| {a.date} | {a.game} | {a.result}, {a.hits} of {a.legs} | {a.detail} |" for a in out.sort_values("date", ascending=False).head(20).itertuples()]
 
 
 def slip(legs):

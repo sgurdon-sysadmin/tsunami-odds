@@ -52,6 +52,7 @@ jobs:
           [ -f injuries.csv ] && cp injuries.csv $GITHUB_WORKSPACE/results/latest/
           echo "$D" > $GITHUB_WORKSPACE/results/latest/slate_date.txt
           cd $GITHUB_WORKSPACE && cp /tmp/w/scored.csv . && python $M log $D && rm scored.csv
+          python report.py "" /tmp/w/dashboard.json || echo "slip log failed"
           git add results/
           git commit -m "scored $D"
           git push

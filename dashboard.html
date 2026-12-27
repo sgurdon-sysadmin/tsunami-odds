@@ -313,7 +313,8 @@ dash.draw('record', (box) => {
   if (!v) { box.textContent = '—'; return; }
   const r = v.record;
   box.textContent = r.legs
-    ? `${r.legs} suggested-quality legs graded across ${r.players} player-games. The model said ${pc(r.said)}, and ${pc(r.hit)} hit. Return: ${r.roi >= 0 ? '+' : '\u2212'}${Math.abs(Math.round(r.roi * 100))}% per $1.`
+    ? `${r.legs} eligible legs graded across ${r.players} player-games. The model said ${pc(r.said)}, and ${pc(r.hit)} hit. Return: ${r.roi >= 0 ? '+' : '\u2212'}${Math.abs(Math.round(r.roi * 100))}% per $1.`
     : 'Nothing graded yet. The model has not been shown to beat FanDuel.';
+  if (r.slips) box.textContent += ` Suggested slips: ${r.slips_won} of ${r.slips} won, ${r.slips_expected} expected, ${r.slips_close} missed by one leg.`;
 });
 </script>

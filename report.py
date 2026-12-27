@@ -2,6 +2,7 @@
 Usage: python report.py [notes.json] [out.json]
 notes.json (optional): {"exclude": [names], "inactive": [names], "picks": {"WAS @ MIN": [["Player", "market", "8+"], ...]},
                         "notes": {"WAS @ MIN": ["short line", ...]}}
+Also writes results/slips_DATE.csv so grade can score the suggested slips.
 Board = the safest plus-money rung with positive EV for each player and stat. A game gets a slip only with 4 such legs."""
 import json, math, os, sys
 from datetime import datetime
@@ -18,6 +19,23 @@ STAT = {"receiving_yards": "receiving yards", "receptions": "receptions", "rushi
 STRONGER = {("receiving_yards", "WR"), ("receiving_yards", "TE"), ("receptions", "WR"), ("receptions", "TE"),
             ("rushing_yards", "RB"), ("rush_rec_yards", "RB"), ("carries", "RB")}
 MIN_PICK, LEGS = 0.35, 4
+ROUND = {"WC": "Wild card", "DIV": "Divisional round", "CON": "Conference championships", "SB": "Super Bowl"}
+
+
+def save_slips(date, gkey, sch, legs, final):
+    """Keep the slip shown before kickoff: started games stay as they were, and a checked slip beats an automatic one."""
+    f, now = f"results/slips_{date}.csv", datetime.now(ZoneInfo("America/New_York")).strftime("%Y-%m-%d %H:%M")
+    open_games = {f"{g.away_team} @ {g.home_team}" for g in sch.itertuples() if f"{g.gameday} {g.gametime}" > now}
+    old = pd.read_csv(f) if os.path.exists(f) else pd.DataFrame(columns=["game", "source"])
+    if not final:
+        open_games -= set(old.game[old.source == "checked"])
+    new = pd.DataFrame([dict(date=date, gkey=gkey, game=l["game"], player=l["player"], player_id=l["player_id"], team=l["team"], market=l["market"],
+                             line=l["line"], odds=l["odds"], model=l["model"], source="checked" if final else "auto") for l in legs if l["game"] in open_games])
+    both = [d for d in (old[~old.game.isin(open_games)], new) if len(d)]
+    if both:
+        pd.concat(both).to_csv(f, index=False)
+    elif os.path.exists(f):
+        os.remove(f)
 
 
 def main(notes_path=None, out="dashboard.json"):
@@ -42,7 +60,7 @@ def main(notes_path=None, out="dashboard.json"):
         return d[d.player_id == ids.iloc[-1]].tail(10) if len(ids) else d.head(0)
 
     # what each defense has allowed this season, by position
-    reg = ps[(ps.season == year) & (ps.season_type == "REG") & ps.position.isin(["QB", "RB", "WR", "TE"])].copy()
+    reg = ps[(ps.season == year) & ps.position.isin(["QB", "RB", "WR", "TE"])].copy()
     reg["yards"] = reg[["passing_yards", "rushing_yards", "receiving_yards"]].fillna(0).sum(axis=1).where(
         reg.position != "QB", reg.passing_yards.fillna(0))
     reg["td"] = (reg.rushing_tds.fillna(0) + reg.receiving_tds.fillna(0)).where(reg.position != "QB", reg.passing_tds.fillna(0))
@@ -75,9 +93,11 @@ def main(notes_path=None, out="dashboard.json"):
                 rows.append(dict(kind="defense", game=name, team=d, pos=q, yards=round(float(allowed.yards[d, q]), 1), yards_rank=int(ranks.yards[d, q]),
                                  tds=round(float(allowed.td[d, q]), 2), tds_rank=int(ranks.td[d, q]), td_games=int((td > 0).sum()), games=len(td)))
         h, m = map(int, g.gametime.split(":"))
+        if pd.isna(g.spread_line) and g.home_team not in books:
+            books[g.home_team] = (g.home_team, 0, float("nan"))
         fav, spread, total = books.get(g.home_team, (g.home_team if g.spread_line > 0 else g.away_team, -abs(g.spread_line), g.total_line))
         rows.append(dict(kind="game", game=name, order=i, kickoff=f"{(h - 1) % 12 + 1}:{m:02d} {'p.m.' if h >= 12 else 'a.m.'}",
-                         favorite="Pick'em" if spread == 0 else f"{fav} {spread:g}", total=float(total)))
+                         favorite="Pick'em" if spread == 0 else f"{fav} {spread:g}", total=float(total) if pd.notna(total) else "TBD"))
     # one leg per player and stat
     picks = {(k, T.norm(p), m, l) for k, v in notes.get("picks", {}).items() for p, m, l in v}
     legs = []
@@ -90,7 +110,7 @@ def main(notes_path=None, out="dashboard.json"):
         need, h = int(r.line[:-1]), last10(p, team, mkt)
         hit, d, q = (h[mkt] >= need), opp[team], pos.get(p)
         vs, vs_hits, vs_games = faced(d, q, mkt, need)
-        legs.append(dict(kind="leg", hits3=int(hit.tail(3).sum()), hits5=int(hit.tail(5).sum()), pos=q, defense=d,
+        legs.append(dict(kind="leg", team=team, market=mkt, player_id=r.player_id, hits3=int(hit.tail(3).sum()), hits5=int(hit.tail(5).sum()), pos=q, defense=d,
                          allowed=round(float(allowed[mkt][d, q]), 1), allowed_rank=int(ranks[mkt][d, q]), vs=vs, vs_hits=vs_hits, vs_games=vs_games, game=game, player=p, stat=STAT[mkt], line=r.line, odds=int(r.odds), model=float(r.model),
                          implied=float(r.fd_implied), ev=float(r.ev), hits=int(hit.sum()), games=len(h),
                          trust="Stronger" if (mkt, pos.get(p)) in STRONGER else "Weaker", picked=len(chosen) > 0))
@@ -104,6 +124,9 @@ def main(notes_path=None, out="dashboard.json"):
             for l in slip if len(slip) == LEGS else []:
                 l["picked"] = True
     rows += sorted(legs, key=lambda l: -l["ev"])
+    save_slips(date, this, sch, [l for l in legs if l["picked"]], bool(notes_path))
+    for l in legs:
+        del l["market"], l["player_id"]
     # last 10 games against FanDuel's line
     main_line = {(T.norm(r.player), r.market): r.fd_line for r in pd.read_csv(R + "fd_lines.csv").itertuples()}
     for r in proj[~proj.low_volume & ~proj.player.map(T.norm).isin(gone)].itertuples():
@@ -128,12 +151,18 @@ def main(notes_path=None, out="dashboard.json"):
         if len(d):
             rec = dict(kind="record", legs=len(d), players=int(d[["date", "player"]].drop_duplicates().shape[0]),
                        said=float(d.model.mean()), hit=float(d.hit.mean()), roi=float(d.units.mean()))
+    if os.path.exists("results/slips_graded.csv"):
+        d = pd.read_csv("results/slips_graded.csv")
+        d = d[d.result != "void"]
+        if len(d):
+            rec.update(slips=len(d), slips_won=int((d.result == "won").sum()), slips_expected=round(float(d.model.sum()), 1),
+                       slips_close=int((d.hits == d.legs - 1).sum()))
     pulled = datetime.fromisoformat(odds["fetched_at"]).astimezone(ZoneInfo("America/New_York"))
-    rec.update(slate=f"Week {int(sch.week.iloc[0])} {datetime.fromisoformat(date):%A}, {datetime.fromisoformat(date):%b} {int(date[8:])}",
+    rec.update(slate=f"{ROUND.get(sch.game_type.iloc[0], f'Week {int(sch.week.iloc[0])}')} {datetime.fromisoformat(date):%A}, {datetime.fromisoformat(date):%b} {int(date[8:])}",
                pulled=f"{pulled.hour % 12 or 12}:{pulled:%M} {'p.m.' if pulled.hour >= 12 else 'a.m.'} ET")
     rows.append(rec)
     json.dump({"rows": rows, "meta": [{"label": "Prices", "value": f"FanDuel, pulled {rec['pulled']} on {date}"},
-                                      {"label": "Model", "value": "tsunami_nfl.py v0.3"},
+                                      {"label": "Model", "value": "tsunami_nfl.py v0.4"},
                                       {"label": "report.py", "value": open(__file__).read(), "type": "code", "lang": "python"}]},
               open(out, "w"), allow_nan=False)
     print(out, pd.Series([r["kind"] for r in rows]).value_counts().to_dict())

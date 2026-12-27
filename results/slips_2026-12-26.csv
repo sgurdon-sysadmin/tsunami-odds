@@ -1,0 +1,5 @@
+date,gkey,game,player,player_id,team,market,line,odds,model,source
+2026-12-26,202616,WAS @ MIN,Justin Jefferson,00-0036322,MIN,receiving_yards,100+,194,0.379,checked
+2026-12-26,202616,WAS @ MIN,Justin Jefferson,00-0036322,MIN,receptions,8+,120,0.505,checked
+2026-12-26,202616,WAS @ MIN,Kirk Cousins,00-0029604,MIN,passing_yards,275+,178,0.558,checked
+2026-12-26,202616,WAS @ MIN,T.J. Hockenson,00-0035229,MIN,receptions,6+,162,0.475,checked
