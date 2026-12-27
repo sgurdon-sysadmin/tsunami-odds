@@ -1,7 +1,7 @@
 name: Fetch odds
 on:
   schedule:
-    # Any day with an NFL game gets one pull: 9:30 a.m. Eastern, or 5:30 p.m. if the first game is at night.
+    # Any day with an NFL game gets one pull, 2 hours before the first kickoff.
     # The schedule comes from the odds feed (free), so holidays and playoffs need no changes here.
     # GitHub starts these anywhere from minutes to 19 hours late, so there is a try every hour. An early
     # run holds in the "wait" job until pull time. The first one through uses credits; the rest stop.
@@ -32,8 +32,8 @@ jobs:
           [ "$EVENT" = workflow_dispatch ] && go yes "manual run, no waiting"
           at=$(python fetch_odds.py nfl --plan)
           [ "$at" = none ] && go no "no games left today, or already pulled"
-          # Runs that hold together leave 5 minutes apart, so two never pull at once
-          left=$(( at + N % 6 * 300 - $(date +%s) ))
+          # Runs that hold together leave 2 minutes apart; the fetch job lets one in at a time
+          left=$(( at + N % 5 * 120 - $(date +%s) ))
           [ "$left" -gt 18000 ] && go no "over 5 hours early, a later try will take it"
           [ "$left" -gt 0 ] && { echo "holding $((left / 60)) minutes"; sleep "$left"; }
           go yes "pull time"

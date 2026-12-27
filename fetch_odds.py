@@ -9,7 +9,7 @@ takes as many prop markets as it can afford, in the order listed in PROPS, and t
 Without --force, a run is skipped if today's slate is already saved.
 """
 import json, os, sys, urllib.parse, urllib.request
-from datetime import datetime, time, timezone
+from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 BOOKS = "fanduel"            # up to 10 books cost the same as 1
@@ -31,8 +31,7 @@ CORE = 5
 PLAYOFFS = [("2027-01-16", 6), ("2027-01-23", 4)]
 BET_UNTIL = "2027-01-25"
 ET = ZoneInfo("America/New_York")
-# One pull per game day: in the morning, or in the evening if the first game kicks off at NIGHT or later.
-NIGHT, MORNING_PULL, EVENING_PULL = time(17, 0), time(9, 30), time(17, 30)
+LEAD = timedelta(hours=2)    # one pull per game day, this long before the first kickoff
 
 
 def get(path, **params):
@@ -61,12 +60,9 @@ def already_saved(path, now):
     return old.get("slate_date") == str(now.astimezone(ET).date()) and any(g.get("props") for g in old["games"])
 
 
-def plan(slate, now):
-    """When to pull today's slate, in Eastern time. None if there are no games left today."""
-    if not slate:
-        return None
-    first = min(datetime.fromisoformat(g["commence_time"].replace("Z", "+00:00")) for g in slate).astimezone(ET)
-    return datetime.combine(first.date(), EVENING_PULL if first.time() >= NIGHT else MORNING_PULL, ET)
+def plan(slate):
+    """When to pull today's slate. None if there are no games left today."""
+    return min(datetime.fromisoformat(g["commence_time"].replace("Z", "+00:00")) for g in slate) - LEAD if slate else None
 
 
 def et_day(event):
@@ -146,7 +142,7 @@ if __name__ == "__main__":
     if "--plan" in sys.argv:
         now = datetime.now(timezone.utc)
         saved = already_saved(f"odds/{sys.argv[1]}_latest.json", now)
-        at = None if saved else plan(today_only(get(f"/sports/{SPORTS[sys.argv[1]]}/events")[0], now), now)
+        at = None if saved else plan(today_only(get(f"/sports/{SPORTS[sys.argv[1]]}/events")[0], now))
         print(int(at.timestamp()) if at else "none")
         sys.exit()
     main(sys.argv[1], "--force" in sys.argv)
