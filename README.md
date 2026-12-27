@@ -1,5 +1,7 @@
 # 🌊 Tsunami Bets
 
+**Version 1.0** · December 27, 2026
+
 Automated NFL betting **research**. It pulls FanDuel prices, scores them with a model, and puts suggested same-game parlays on a dashboard, with a short summary in Notion and a phone notification when it is ready.
 
 > Research only. It never places bets or logs in to a sportsbook. The model has not been shown to beat FanDuel yet. Nothing is guaranteed; all risk is mine.
@@ -9,7 +11,7 @@ Automated NFL betting **research**. It pulls FanDuel prices, scores them with a 
 ## How it works
 
 1. **Odds and scoring (GitHub).** "Fetch odds" pulls FanDuel props, runs the model, and saves the results and every priced leg.
-2. **Report (Claude).** A scheduled task checks the suggested legs for injuries and role changes, refreshes the dashboard, and sends the summary.
+2. **Report (Claude).** The scheduled task "Tsunami Bets NFL" (claude.ai/code/routines) wakes several times a day, and `game_day.py` tells it which wake to use. It checks the suggested legs for injuries and role changes, refreshes the dashboard, adds the Notion page, and sends a phone notification.
 3. **Grading (GitHub).** "Grade results" scores every leg and every suggested slip against the real stats.
 
 ## Schedule (Eastern)
@@ -45,8 +47,9 @@ No games means no report and no credits used. Game days come from the live sched
 
 | I want to… | Do this |
 |---|---|
-| Pull odds or run a report now | Ask Claude in the Tsunami Bets project |
-| Pull odds without Claude | GitHub → **Actions** → **Fetch odds** → **Run workflow** |
+| Pull odds now | GitHub → **Actions** → **Fetch odds** → **Run workflow** (uses credits) |
+| Run a report now | Open the task, click **Run now**. If today already has a report, open that run and ask for another |
+| Rebuild the report task | Copy `report_task.txt` into a new task |
 | See how picks are doing | `results/summary.md` in this repo, or Track record on the dashboard |
 | Change a rule, or pause everything | Ask Claude in the Tsunami Bets project |
 
@@ -68,6 +71,7 @@ The free plan gives 500 credits a month, and the feed is built to use them all. 
 | `fetch_odds.py` | Pulls FanDuel odds and manages the credit budget |
 | `tsunami_nfl.py` | The model: projections, scoring, logging, grading |
 | `game_day.py` | Tells the report task whether it's time to run |
+| `report_task.txt` | Instructions and schedule for the Claude report task |
 | `report.py` | Builds the dashboard data and logs the suggested slips |
 | `dashboard.html` | The dashboard page |
 | `odds/` | Latest price snapshots |
