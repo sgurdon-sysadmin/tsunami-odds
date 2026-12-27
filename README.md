@@ -78,5 +78,4 @@ The free plan gives 500 credits a month, and the feed is built to use them all. 
 
 - **Each season:** update `PLAYOFFS` and `BET_UNTIL` in `fetch_odds.py`.
 - **March 14, 2027 (clocks go forward):** move the time in `grade.yml` one hour earlier. Reverse it on November 7, 2027. `odds.yml` follows Eastern time by itself.
-- **9:30 a.m. international games:** the odds pull handles them, but the report task needs a 7:40 a.m. wake added.
 - **Each September:** GitHub turns schedules off after 60 days with no repo activity. If so, turn Fetch odds back on under Actions.
