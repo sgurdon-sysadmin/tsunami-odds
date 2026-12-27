@@ -1,6 +1,6 @@
 # 🌊 Tsunami Bets
 
-Automated NFL betting **research**. It pulls FanDuel prices, scores them with a model, and puts suggested same-game parlays on a dashboard, with a short summary in Notion and email.
+Automated NFL betting **research**. It pulls FanDuel prices, scores them with a model, and puts suggested same-game parlays on a dashboard, with a short summary in Notion and a phone notification when it is ready.
 
 > Research only. It never places bets or logs in to a sportsbook. The model has not been shown to beat FanDuel yet. Nothing is guaranteed; all risk is mine.
 
