@@ -1,17 +1,17 @@
-# Results (2026-12-26 to 2026-12-28)
+# Results (2026-12-26 to 2026-12-31)
 
 Legs on the same player overlap, so the number of players is the fairer sample size.
 
 | Group | Legs | Player-games | Model said | FanDuel implied | Actually hit | Return per $1 |
 |---|---|---|---|---|---|---|
-| All priced legs | 3706 | 228 | 36% | 41% | 35% | -23% |
-| **Eligible +EV legs** | 383 | 63 | 31% | 23% | 16% | -38% |
+| All priced legs | 4072 | 249 | 36% | 41% | 37% | -18% |
+| **Eligible +EV legs** | 414 | 69 | 30% | 23% | 18% | -23% |
 | Eligible: pass_rush_yards | 10 | 2 | 30% | 26% | 0% | -100% |
-| Eligible: passing_tds | 7 | 6 | 20% | 18% | 0% | -100% |
+| Eligible: passing_tds | 8 | 7 | 20% | 18% | 0% | -100% |
 | Eligible: passing_yards | 22 | 7 | 32% | 25% | 5% | -90% |
-| Eligible: receiving_yards | 161 | 32 | 31% | 23% | 11% | -64% |
-| Eligible: receptions | 91 | 29 | 30% | 22% | 12% | -62% |
-| Eligible: rushing_yards | 73 | 15 | 30% | 22% | 34% | +67% |
+| Eligible: receiving_yards | 167 | 34 | 31% | 23% | 13% | -54% |
+| Eligible: receptions | 106 | 34 | 29% | 22% | 18% | -33% |
+| Eligible: rushing_yards | 82 | 17 | 29% | 22% | 34% | +82% |
 | Eligible: td | 19 | 19 | 32% | 26% | 32% | +5% |
 
 ## Suggested slips
