@@ -118,7 +118,7 @@ def main(sport, force=False, now=None):
         g["bookmakers"] = lines.get(g["id"], [])
         try:
             ev, left = get(f"/sports/{key}/events/{g['id']}/odds", bookmakers=BOOKS,
-                           markets=",".join(markets), oddsFormat="american")
+                           markets=",".join(markets), oddsFormat="american", includeLinks="true")
             g["props"] = ev.get("bookmakers", [])
         except Exception as e:                           # keep going if one game fails
             g["props"], g["props_error"] = [], type(e).__name__

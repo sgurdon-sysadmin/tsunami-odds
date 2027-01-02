@@ -4,7 +4,7 @@ notes.json (optional): {"exclude": [names], "inactive": [names], "picks": {"WAS 
                         "notes": {"WAS @ MIN": ["short line", ...]}}
 Also writes results/slips_DATE.csv so grade can score the suggested slips.
 Board = the safest plus-money rung with positive EV for each player and stat. A game gets a slip only with 4 such legs."""
-import json, math, os, sys
+import json, math, os, re, sys
 from datetime import datetime
 from zoneinfo import ZoneInfo
 import pandas as pd
@@ -36,6 +36,27 @@ def save_slips(date, gkey, sch, legs, final):
         pd.concat(both).to_csv(f, index=False)
     elif os.path.exists(f):
         os.remove(f)
+
+
+def fanduel_ids(odds, markets):
+    """(player, market, "X+") -> "marketId:selectionId" from FanDuel's bet-slip links. Empty for pulls made without links."""
+    out = {}
+    for g in odds["games"]:
+        for b in g.get("props", []):
+            for m in b["markets"]:
+                for o in m["outcomes"]:
+                    k = re.search(r"marketId(?:\[0\]|%5B0%5D)?=([\d.]+)&selectionId(?:\[0\]|%5B0%5D)?=(\d+)", o.get("link") or "")
+                    if k and b["key"] == "fanduel" and o["name"] == "Over" and o.get("point") is not None:
+                        out[T.norm(o["description"]), markets.get(m["key"].replace("_alternate", "")), f"{math.ceil(o['point'])}+"] = f"{k[1]}:{k[2]}"
+    return out
+
+
+def print_links(legs):
+    """One line per suggested slip, for the report."""
+    for game in dict.fromkeys(l["game"] for l in legs if l["picked"]):
+        ids = [l.get("fd") for l in legs if l["picked"] and l["game"] == game]
+        if all(ids):
+            print(f"FANDUEL LINK {game}: https://sportsbook.fanduel.com/addToBetslip?" + "&".join(f"marketId[{i}]={x.split(':')[0]}&selectionId[{i}]={x.split(':')[1]}" for i, x in enumerate(ids)))
 
 
 def main(notes_path=None, out="dashboard.json"):
@@ -101,7 +122,7 @@ def main(notes_path=None, out="dashboard.json"):
                          favorite="Pick'em" if spread == 0 else f"{fav} {spread:g}", total=float(total) if pd.notna(total) else "TBD"))
     # one leg per player and stat
     picks = {(k, T.norm(p), m, l) for k, v in notes.get("picks", {}).items() for p, m, l in v}
-    legs = []
+    legs, ids = [], fanduel_ids(odds, T.FEED)
     for (p, team, mkt), x in s[s.eligible & (s.model >= 0.2)].groupby(["player", "team", "market"]):
         game = game_of.get(team)
         if not game or mkt == "td":
@@ -112,7 +133,7 @@ def main(notes_path=None, out="dashboard.json"):
         hit, d, q = (h[mkt] >= need), opp[team], pos.get(p)
         vs, vs_hits, vs_games = faced(d, q, mkt, need)
         legs.append(dict(kind="leg", team=team, market=mkt, player_id=r.player_id, hits3=int(hit.tail(3).sum()), hits5=int(hit.tail(5).sum()), pos=q, defense=d,
-                         allowed=round(float(allowed[mkt][d, q]), 1), allowed_rank=int(ranks[mkt][d, q]), vs=vs, vs_hits=vs_hits, vs_games=vs_games, game=game, player=p, stat=STAT[mkt], line=r.line, odds=int(r.odds), model=float(r.model),
+                         allowed=round(float(allowed[mkt][d, q]), 1), allowed_rank=int(ranks[mkt][d, q]), vs=vs, vs_hits=vs_hits, vs_games=vs_games, game=game, player=p, stat=STAT[mkt], line=r.line, fd=ids.get((T.norm(p), mkt, r.line)), odds=int(r.odds), model=float(r.model),
                          implied=float(r.fd_implied), ev=float(r.ev), hits=int(hit.sum()), games=len(h),
                          trust="Stronger" if (mkt, pos.get(p)) in STRONGER else "Weaker", picked=len(chosen) > 0))
     for game in {l["game"] for l in legs}:
@@ -125,6 +146,7 @@ def main(notes_path=None, out="dashboard.json"):
             for l in slip if len(slip) == LEGS else []:
                 l["picked"] = True
     rows += sorted(legs, key=lambda l: -l["ev"])
+    print_links(legs)
     save_slips(date, this, sch, [l for l in legs if l["picked"]], bool(notes_path))
     for l in legs:
         del l["market"], l["player_id"]

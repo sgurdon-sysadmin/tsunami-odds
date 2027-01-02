@@ -119,6 +119,11 @@ def stats(sport, today):
     return d.sort_values("date")
 
 
+def paid(b):
+    """Decimal price with any FanDuel profit boost, which raises only the winnings."""
+    return 1 + (dec(b["price"]) - 1) * (1 + float(b.get("boost") or 0) / 100)
+
+
 def grade(b, d):
     """Adds result, per-leg actuals and plain reasons."""
     done = set(zip(d.team, d.date)) if len(d) else set(); sport = b["sport"]; notes, hits, void = [], 0, False
@@ -141,10 +146,10 @@ def grade(b, d):
 
 def quality(b):
     """Was it a good bet before the game, by our model and the stats shown? Independent of the result."""
-    p, fair = float(b["model"]), toUs(1 / float(b["model"])); out = []
+    p, k = float(b["model"]), 1 + float(b.get("boost") or 0) / 100; fair, out = toUs(1 + (1 / p - 1) / k), []; with_b = f", with the {k - 1:.0%} boost" if k > 1 else ""
     chance = f"{p:.1%}" if p < .1 else f"{p:.0%}"
-    if b["price"]: good = dec(b["price"]) * p >= 1; out.append(f"{'Good' if good else 'Bad'} price: {us(b['price'])} against the {us(fair)} our model needed ({chance} chance)")
-    else: out.append(f"Price unknown, so no verdict. Our model needed {us(fair)} ({chance} chance)")
+    if b["price"]: good = paid(b) * p >= 1; out.append(f"{'Good' if good else 'Bad'} price: {us(b['price'])} against the {us(fair)} our model needed{with_b} ({chance} chance)")
+    else: out.append(f"Price unknown, so no verdict. Our model needed {us(fair)}{with_b} ({chance} chance)")
     cold = [l["player"] for l in b["legs"] if l["games"] and l["hits"] / l["games"] <= .3]; tough = [l["player"] for l in b["legs"] if l["allowed_rank"] >= 22]; weak = [l["player"] for l in b["legs"] if l["trust"] == "Weaker"]
     for who, text in ((cold, "had cleared the line in 3 or fewer of the last 10"), (tough, "faced one of the stingiest defenses against his position"), (weak, "is in a stat our model is weak at")):
         if who: out.append(f"{', '.join(dict.fromkeys(who))} {text}")
@@ -155,8 +160,8 @@ def record(bets, today):
     rows = ["| Period | Bets | Won | Lost | Void | Waiting | Legs hit | Wins our model expected | Return per $1 |", "|---|---|---|---|---|---|---|---|---|"]
     for n in (3, 7, 30):
         x = [b for b in bets if b["date"] >= str(today - timedelta(days=n))]; c = lambda r: [b for b in x if b["result"] == r]
-        fin = c("won") + c("lost"); paid = [b for b in fin if b["price"]]
-        roi = f"{sum(dec(b['price']) - 1 if b['result'] == 'won' else -1 for b in paid) / len(paid):+.0%}" + (f" ({len(paid)} of {len(fin)} had a price)" if len(paid) < len(fin) else "") if paid else "n/a"
+        fin = c("won") + c("lost"); priced = [b for b in fin if b["price"]]
+        roi = f"{sum(paid(b) - 1 if b['result'] == 'won' else -1 for b in priced) / len(priced):+.0%}" + (f" ({len(priced)} of {len(fin)} had a price)" if len(priced) < len(fin) else "") if priced else "n/a"
         rows.append(f"| Last {n} days | {len(x)} | {len(c('won'))} | {len(c('lost'))} | {len(c('void'))} | {len(c('waiting'))} | {sum(b['hits'] for b in fin)} of {sum(len(b['legs']) for b in fin)} | {sum(float(b['model']) for b in fin):.1f} | {roi} |")
     return rows
 
