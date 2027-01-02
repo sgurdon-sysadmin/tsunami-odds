@@ -137,6 +137,18 @@
  .tb-step .tb-fill{grid-column:1/3;grid-row:2}.tb-step .pay{grid-column:3;grid-row:2}.tb-step .min{display:none}.tb-step .tb-more{grid-column:4;grid-row:2}
  .tb-step .pay::before{content:"pays ";font-weight:400;color:var(--color-fg-muted)}
  .tb-totals{gap:10px}.tb-totals b{font-size:20px}}
+@media(min-width:1000px){
+.tb-duo{grid-template-columns:minmax(0,1fr) 340px;align-items:start}
+.tb-slot{align-self:stretch;min-height:0}
+.tb-slot #slip{position:sticky;top:12px;height:33.333%;min-height:300px;overflow-y:auto}
+.tb-slot .tb-totals{grid-template-columns:repeat(3,auto);gap:10px;margin:10px 0}.tb-slot .tb-totals b{font-size:18px}
+.tb-slot .tb-step.h,.tb-slot .tb-step .min{display:none}
+.tb-slot .tb-step{grid-template-columns:16px minmax(0,1fr) minmax(0,1fr) 68px;gap:2px 8px;padding:7px 0}
+.tb-slot .who{grid-column:2/4}.tb-slot .leg{grid-column:4;grid-row:1}
+.tb-slot .tb-fill{grid-column:2;grid-row:2}.tb-slot .pay{grid-column:3;grid-row:2}.tb-slot .pay::before{content:"pays ";font-weight:400;color:var(--color-fg-muted)}
+.tb-slot .tb-step .tb-more{grid-column:4;grid-row:2;min-height:30px;padding:3px 0}
+#legs .tb-leg{grid-template-columns:22px minmax(0,190px) minmax(130px,1fr) 54px 118px 54px 76px;column-gap:10px}
+}
 </style>
 
 <div class="tb">
@@ -176,10 +188,12 @@
         <details class="tb-why"><summary>Why these picks?</summary><p>Each pick is a plus-money leg where our model gives the player a better chance than FanDuel's price does. The open dot is the chance built into FanDuel's odds, and the filled dot is our model's chance, based on his last 10 games, the defense he faces and how the game is expected to go. The shaded bar between the dots is your edge: a +150 leg only has to hit 40% of the time to break even, so if it really hits 50%, you come out ahead over time. Look for a wide bar, then check the matchup and his recent games. The model is still being graded against real results, so treat it as a reason to look closer, not a promise.</p></details>
       </section>
 
+      <div class="tb-slot">
       <section class="tb-card" id="slip" data-embeddable>
         <h2>Bet slip</h2>
         <div data-draw="slip" data-source="slate" aria-live="polite"></div>
       </section>
+      </div>
       </div>
 
       <div class="tb-view" id="one-game" hidden>
