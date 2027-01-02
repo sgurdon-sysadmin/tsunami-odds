@@ -94,93 +94,118 @@
  .tb-more{grid-column:4;grid-row:2}.tb-vs{grid-template-columns:minmax(0,150px) minmax(0,1fr) 32px}.tb-detail{grid-column:1/-1}
  .tb-line{grid-template-columns:minmax(0,1fr) auto;gap:0 12px}.tb-line .tb-strip{grid-column:1/-1;grid-row:2}
  .tb-big{font-size:44px}}
+.tb-bar0{display:flex;align-items:flex-start;gap:14px}
+.tb-burger{font:inherit;color:inherit;background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);min-height:44px;padding:0 14px;cursor:pointer;display:flex;align-items:center;gap:10px;flex:none}
+.tb-burger i,.tb-burger i::before,.tb-burger i::after{display:block;width:18px;height:2px;background:currentColor;position:relative;content:""}
+.tb-burger i::before,.tb-burger i::after{position:absolute;left:0}.tb-burger i::before{top:-6px}.tb-burger i::after{top:6px}
+.tb-burger[aria-expanded=true]{border-color:var(--color-fg);box-shadow:inset 0 0 0 1px var(--color-fg)}
+.tb-shell{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--cds-gap-lg);align-items:start}
+.tb-shell.open{grid-template-columns:270px minmax(0,1fr)}
+.tb-menu{display:grid;gap:18px}.tb-menu[hidden]{display:none}
+.tb-menu fieldset{border:0;margin:0;padding:0;display:grid;gap:6px}
+.tb-menu legend{font-weight:var(--cds-font-weight-medium);padding:0;margin-bottom:6px}
+.tb-menu select,.tb-menu input[type=search]{font:inherit;color:inherit;background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);min-height:40px;padding:0 10px;width:100%}
+.tb-menu select:focus-visible{outline:2px solid var(--color-fg);outline-offset:2px}
+.tb-menu input[type=range]{width:100%;accent-color:var(--color-fg)}
+.tb-chips{display:flex;flex-wrap:wrap;gap:6px}
+.tb-chips:empty{display:none}
+.tb-chip{font:inherit;font-size:var(--cds-font-size-caption);color:inherit;background:none;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);min-height:36px;padding:0 11px;cursor:pointer}
+.tb-chip[aria-pressed=true]{border-color:var(--color-fg);box-shadow:inset 0 0 0 1px var(--color-fg)}
+.tb-main,.tb-duo{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--cds-gap-lg)}
+.tb-why{margin-top:14px}.tb-why summary{cursor:pointer;font-weight:var(--cds-font-weight-medium)}.tb-why p{margin-top:8px;max-width:90ch}
+.tb-title{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px}
+#legs .tb-leg{grid-template-columns:22px minmax(0,240px) minmax(150px,1fr) 62px 130px 62px 84px;column-gap:16px}
+#legs .tb-head{padding-bottom:6px}
+.tb-rank{text-align:end;font-size:var(--cds-font-size-caption)}
+.tb-all{width:100%;margin-top:12px}
+.tb-totals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:14px 0 18px}
+.tb-totals b{display:block;font-size:var(--cds-font-size-title);font-weight:var(--cds-font-weight-medium);line-height:1.2}
+.tb-step{display:grid;grid-template-columns:22px minmax(0,1fr) 62px minmax(90px,.8fr) 84px 84px 76px;gap:4px 16px;align-items:center;padding:9px 0;border-top:1px solid var(--color-border-line)}
+.tb-step.h{border:0;padding:0 0 6px;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.tb-step .n{text-align:end}.tb-step .now{font-weight:var(--cds-font-weight-medium)}
+.tb-fill{display:flex;align-items:center;gap:8px;font-size:var(--cds-font-size-caption)}
+.tb-fill span{flex:none;width:42px;text-align:end}.tb-fill .tb-bar{flex:1;height:10px}
+.tb-acts{display:flex;flex-wrap:wrap;gap:8px}
+.tb-sum a{color:inherit;margin-inline-start:auto}
+@media(max-width:820px){.tb-shell.open{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){
+ #legs .tb-leg{grid-template-columns:22px 118px minmax(0,1fr) 72px;column-gap:10px}#legs .tb-head,.tb-step.h,#legs .tb-rank{display:none}
+ #legs .tb-leg .tb-who{grid-column:2/4}#legs .tb-leg .tb-odds{grid-column:4;grid-row:1}#legs .tb-leg .tb-track{grid-column:1/3;grid-row:2;margin:0 34px}
+ #legs .tb-l3{grid-column:3;grid-row:2;line-height:1.25}#legs .tb-l3 span::before{content:attr(data-n);display:block;color:var(--color-fg-muted)}
+ #legs .tb-more{grid-column:4;grid-row:2}#legs .tb-detail{grid-column:1/-1}
+ .tb-step{grid-template-columns:22px minmax(0,1fr) minmax(0,1fr) 72px}.tb-step .who{grid-column:2/4}.tb-step .leg{grid-column:4;grid-row:1}
+ .tb-step .tb-fill{grid-column:1/3;grid-row:2}.tb-step .pay{grid-column:3;grid-row:2}.tb-step .min{display:none}.tb-step .tb-more{grid-column:4;grid-row:2}
+ .tb-step .pay::before{content:"pays ";font-weight:400;color:var(--color-fg-muted)}
+ .tb-totals{gap:10px}.tb-totals b{font-size:20px}}
 </style>
 
 <div class="tb">
-  <header>
-    <h1 id="top">Tsunami Bets NFL</h1>
-    <p class="tb-sub" data-draw="summary" data-source="slate">—</p>
+  <header class="tb-bar0">
+    <button type="button" class="tb-burger" id="burger" aria-expanded="false" aria-controls="menu"><i aria-hidden="true"></i><span>Filters <span data-draw="filtercount"></span></span></button>
+    <div><h1 id="top">Tsunami Bets NFL</h1>
+    <p class="tb-sub" data-draw="summary" data-source="slate">—</p></div>
   </header>
 
-  <div class="tb-games" data-draw="games" data-source="slate" role="group" aria-label="Choose a game"></div>
+  <div class="tb-shell" id="shell">
+    <aside class="tb-card tb-menu" id="menu" aria-label="Filters and sorting" hidden>
+      <fieldset><legend>Sort by</legend><select id="f-sort" aria-label="Sort by">
+        <option value="ev">Best value</option><option value="model">Most likely to hit</option><option value="edge">Biggest edge over FanDuel</option>
+        <option value="odds">Longest odds</option><option value="hits">Hit most in last 10</option><option value="rank">Easiest matchup</option><option value="tip">Kickoff time</option></select></fieldset>
+      <fieldset><legend>Game</legend><select id="f-game" aria-label="Game" data-draw="gamelist" data-source="slate"></select></fieldset>
+      <fieldset><legend>Stat</legend><div class="tb-chips" data-draw="stats" data-source="slate"></div></fieldset>
+      <fieldset><legend>Player</legend><input type="search" id="f-q" placeholder="Name or team" aria-label="Player or team"></fieldset>
+      <fieldset><legend>Odds</legend><select id="f-odds" aria-label="Odds"><option value="0-99999">Any plus money</option><option value="0-150">+100 to +150</option><option value="151-250">+151 to +250</option><option value="251-99999">+251 or longer</option></select></fieldset>
+      <fieldset><legend>Model’s chance: <span data-draw="chancetext"></span></legend><input type="range" id="f-chance" min="20" max="70" step="5" value="20" aria-label="Lowest model chance"></fieldset>
+      <fieldset><legend>Hit in last 10: <span data-draw="formtext"></span></legend><input type="range" id="f-form" min="0" max="10" value="0" aria-label="Fewest hits in last 10"></fieldset>
+      <fieldset><legend>Load a suggested slip</legend><div class="tb-chips" data-draw="suggest" data-source="slate"></div></fieldset>
+      <button type="button" class="tb-chip" id="f-clear">Clear filters</button>
+    </aside>
 
-  <div class="tb-view" id="all-games">
-    <div class="tb-top">
-    <div class="tb-view">
-      <section class="tb-card" id="parlay" data-embeddable>
-        <h2>Our Suggestion for Today’s Games</h2>
-          <p class="tb-small">One leg from each game</p>
-        <div class="tb-pick" role="group" aria-label="How to choose each leg">
-          <button type="button" class="tb-how" data-how="model">Most likely</button>
-          <button type="button" class="tb-how" data-how="ev">Best value</button>
+    <div class="tb-main">
+      <div class="tb-duo">
+      <section class="tb-card" id="legs" data-embeddable>
+        <div class="tb-title"><h2>Legs that beat FanDuel's price</h2><span class="tb-small" data-draw="count" data-source="slate" aria-live="polite"></span></div>
+        <div class="tb-key">
+          <span><i class="k-fd"></i>Chance FanDuel's price implies</span>
+          <span><i class="tb-c1"></i>Model's chance</span>
         </div>
-        <div data-draw="parlay" data-source="slate"></div>
+        <div class="tb-chips" data-draw="active" data-source="slate" style="margin-bottom:12px"></div>
+        <div class="tb-leg tb-head"><span></span><span>Leg</span><span></span><span class="tb-odds">Odds</span><span class="tb-l3"><span>Last 3</span><span>Last 5</span><span>Last 10</span></span><span class="tb-rank">Defense</span><span></span></div>
+        <div data-draw="board" data-source="slate"></div>
+        <div class="tb-sum" data-draw="sum" data-source="slate"></div>
+        <details class="tb-why"><summary>Why these picks?</summary><p>Each pick is a plus-money leg where our model gives the player a better chance than FanDuel's price does. The open dot is the chance built into FanDuel's odds, and the filled dot is our model's chance, based on his last 10 games, the defense he faces and how the game is expected to go. The shaded bar between the dots is your edge: a +150 leg only has to hit 40% of the time to break even, so if it really hits 50%, you come out ahead over time. Look for a wide bar, then check the matchup and his recent games. The model is still being graded against real results, so treat it as a reason to look closer, not a promise.</p></details>
       </section>
-      <section class="tb-card" id="custom">
-        <h2>Your slip</h2>
-        <div data-draw="custom" data-source="slate" aria-live="polite"></div>
+
+      <section class="tb-card" id="slip" data-embeddable>
+        <h2>Bet slip</h2>
+        <div data-draw="slip" data-source="slate" aria-live="polite"></div>
       </section>
-    </div>
-    <section class="tb-card" id="every-leg">
-      <h2>Build Your Own, Our Picks</h2>
-      <div class="tb-key">
-        <span><i class="k-fd"></i>Chance FanDuel's price implies</span>
-        <span><i class="tb-c1"></i>Model's chance</span>
       </div>
-      <div class="tb-leg tb-head"><span></span><span>Leg</span><span></span><span class="tb-odds">Odds</span><span class="tb-l3"><span>Last 3</span><span>Last 5</span><span>Last 10</span></span><span></span></div>
-      <div data-draw="every" data-source="slate"></div>
-      <div class="tb-sum" data-draw="sum" data-source="slate"></div>
-      <h3 class="tb-group">Why these picks?</h3>
-      <p>Each pick is a plus-money leg where our model gives the player a better chance than FanDuel's price does. The open dot is the chance built into FanDuel's odds, and the filled dot is our model's chance, based on his last 10 games, the defense he faces and how the game is expected to go. The shaded bar between the dots is your edge: a +150 leg only has to hit 40% of the time to break even, so if it really hits 50%, you come out ahead over time. Look for a wide bar, then check the matchup and his recent games. The model is still being graded against real results, so treat it as a reason to look closer, not a promise.</p>
-    </section>
-    </div>
-  </div>
 
-  <div class="tb-view" id="one-game" hidden>
-  <div class="tb-top">
-    <section class="tb-card" id="slip" data-embeddable>
-      <h2>Slip</h2>
-      <div data-draw="slip" data-source="slate" aria-live="polite"></div>
-    </section>
-    <section class="tb-card" id="legs" data-embeddable>
-      <h2>Legs that beat FanDuel's price</h2>
-      <div class="tb-key">
-        <span><i class="k-fd"></i>Chance FanDuel's price implies</span>
-        <span><i class="tb-c1"></i>Model's chance</span>
+      <div class="tb-view" id="one-game" hidden>
+        <section class="tb-card" id="defense" data-embeddable>
+          <h2>What each defense gives up</h2>
+          <p class="tb-small">This season, per game. Rank 1 allows the most, so darker is a better matchup for the player.</p>
+          <div class="tb-defs" data-draw="defense" data-source="slate"></div>
+        </section>
+        <section class="tb-card" id="lines" data-embeddable>
+          <h2>Last 10 games against FanDuel's line</h2>
+          <div class="tb-key"><span><i class="k-bar"></i>FanDuel's line</span><span><i class="k-md tb-c2"></i>Model's 50/50 line</span><span><i class="tb-c1"></i>Went over</span><span><i class="k-fd"></i>Stayed under</span></div>
+          <div class="tb-lines" data-draw="lines" data-source="slate"></div>
+        </section>
       </div>
-      <div class="tb-leg tb-head"><span></span><span>Leg</span><span></span><span class="tb-odds">Odds</span><span class="tb-l3"><span>Last 3</span><span>Last 5</span><span>Last 10</span></span><span></span></div>
-      <div data-draw="board" data-source="slate"></div>
-    </section>
-  </div>
-
-  <section class="tb-card" id="defense" data-embeddable>
-    <h2>What each defense gives up</h2>
-    <p class="tb-small">This season, per game. Rank 1 allows the most, so darker is a better matchup for the player.</p>
-    <div class="tb-defs" data-draw="defense" data-source="slate"></div>
-  </section>
-
-  <section class="tb-card" id="lines" data-embeddable>
-    <h2>Last 10 games against FanDuel's line</h2>
-    <div class="tb-key">
-      <span><i class="k-bar"></i>FanDuel's line</span>
-      <span><i class="k-md tb-c2"></i>Model's 50/50 line</span>
-      <span><i class="tb-c1"></i>Went over</span>
-      <span><i class="k-fd"></i>Stayed under</span>
-    </div>
-    <div class="tb-lines" data-draw="lines" data-source="slate"></div>
-  </section>
-
-  </div>
-
-  <div class="tb-foot">
+<div class="tb-foot">
     <section class="tb-card" id="notes"><h2>Before you bet</h2><ul class="tb-notes" data-draw="notes" data-source="slate"></ul></section>
     <section class="tb-card" id="record"><h2>Track record</h2><p data-draw="record" data-source="slate">—</p>
       <p class="tb-small">"Weaker stat" means the model barely beat a plain average there in testing. Slip chance treats legs as independent. Research only; nothing is guaranteed.</p></section>
   </div>
+  </div></div>
 </div>
 
 <script>
-const S = {all: true, game: null, on: {}, open: null, how: 'model', mine: new Set()};
+const NONE = {game: '', stats: [], q: '', odds: '0-99999', chance: 20, form: 0};
+const S = {open: null, more: false, sort: 'ev', f: {...NONE}, mine: new Set()};
+const SHOWN = 12;
 const C1 = dash.colors[0], C2 = dash.colors[1];
 document.querySelectorAll('.tb-c1').forEach((e) => { e.style.background = C1; });
 document.querySelectorAll('.tb-c2').forEach((e) => { e.style.background = C2; });
@@ -200,13 +225,7 @@ function get() {
   const by = (k) => d.data.filter((r) => r.kind === k);
   const v = {games: by('game'), legs: by('leg'), lines: by('line'), notes: by('note'), defense: by('defense'), record: by('record')[0] || {legs: 0}};
   v.slips = v.games.filter((g) => v.legs.some((l) => l.game === g.game && l.picked));
-  if (!v.games.some((g) => g.game === S.game)) {
-    const best = v.slips[0] || v.games.find((g) => v.legs.some((l) => l.game === g.game)) || v.games[0];
-    S.game = best ? best.game : null;
-  }
-  v.mine = v.legs.filter((l) => l.game === S.game);
-  if (!S.on[S.game]) S.on[S.game] = new Set(v.mine.filter((l) => l.picked).map(id));
-  v.on = S.on[S.game];
+  if (S.f.game && !v.games.some((g) => g.game === S.f.game)) S.f.game = '';
   return v;
 }
 const started = (g) => g.start && Date.parse(g.start) <= Date.now();
@@ -215,14 +234,46 @@ function open(v) {
   const games = v.games.filter((g) => !started(g)).map((g) => ({g, legs: v.legs.filter((l) => l.game === g.game)}));
   return {games, legs: games.flatMap((x) => x.legs), gone: v.games.length - games.length};
 }
-const onePer = (v) => open(v).games.filter((x) => x.legs.length).map((x) => x.legs.reduce((a, l) => (l[S.how] > a[S.how] ? l : a)));
-function show() {
-  document.querySelectorAll('#all-games').forEach((n) => { n.hidden = !S.all; });
-  document.querySelectorAll('#one-game').forEach((n) => { n.hidden = S.all; });
-  document.querySelectorAll('.tb-how').forEach((n) => { n.setAttribute('aria-pressed', String(n.dataset.how === S.how)); });
+const onePer = (v, how) => open(v).games.filter((x) => x.legs.length).map((x) => x.legs.reduce((a, l) => (l[how] > a[how] ? l : a)));
+const $ = (i) => document.getElementById(i) || document.createElement('select');
+const SORT = {ev: (a, b) => b.ev - a.ev, model: (a, b) => b.model - a.model, edge: (a, b) => (b.model - b.implied) - (a.model - a.implied), odds: (a, b) => b.odds - a.odds,
+  hits: (a, b) => b.hits / b.games - a.hits / a.games || b.model - a.model, rank: (a, b) => a.allowed_rank - b.allowed_rank || b.ev - a.ev};
+/* The legs the filters leave, in the chosen order. */
+function view(v) {
+  const f = S.f, [lo, hi] = f.odds.split('-').map(Number), q = f.q.trim().toLowerCase(), when = new Map(v.games.map((g) => [g.game, g.order]));
+  const tip = (a, b) => when.get(a.game) - when.get(b.game) || b.ev - a.ev;
+  return open(v).legs.filter((l) => (!f.game || l.game === f.game) && (!f.stats.length || f.stats.includes(l.stat)) && (!q || (l.player + ' ' + l.team).toLowerCase().includes(q))
+    && l.odds >= lo && l.odds <= hi && (f.chance <= 20 || l.model * 100 >= f.chance) && l.hits >= f.form).sort(SORT[S.sort] || tip);
 }
-document.querySelectorAll('.tb-how').forEach((n) => { n.onclick = () => { S.how = n.dataset.how; show(); redraw('parlay', 'custom'); }; });
-show();
+/* Active filters: [label, how to remove it]. */
+function active() {
+  const f = S.f, out = [];
+  if (f.game) out.push([f.game, () => { f.game = ''; }]);
+  f.stats.forEach((s) => out.push([s, () => { f.stats = f.stats.filter((x) => x !== s); }]));
+  if (f.q.trim()) out.push([`\u201c${f.q.trim()}\u201d`, () => { f.q = ''; }]);
+  if (f.odds !== NONE.odds) out.push([($('f-odds').querySelector(`[value="${f.odds}"]`) || {textContent: 'Odds ' + f.odds}).textContent, () => { f.odds = NONE.odds; }]);
+  if (f.chance > 20) out.push([`${f.chance}%+ chance`, () => { f.chance = 20; }]);
+  if (f.form) out.push([`${f.form}+ of last 10`, () => { f.form = 0; }]);
+  return out;
+}
+function sync() {
+  const f = S.f;
+  $('f-sort').value = S.sort; $('f-game').value = f.game; $('f-odds').value = f.odds; $('f-chance').value = f.chance; $('f-form').value = f.form;
+  if ($('f-q').value !== f.q) $('f-q').value = f.q;
+  document.querySelectorAll('[data-stat]').forEach((b) => b.setAttribute('aria-pressed', String(f.stats.includes(b.dataset.stat))));
+  $('one-game').hidden = !f.game;
+}
+function changed() { S.more = false; sync(); redraw('filtercount', 'chancetext', 'formtext', 'active', 'count', 'board', 'defense', 'lines', 'notes'); }
+$('burger').onclick = () => { const on = $('menu').hidden; $('menu').hidden = !on; $('shell').classList.toggle('open', on); $('burger').setAttribute('aria-expanded', String(on)); };
+$('f-sort').onchange = (e) => { S.sort = e.target.value; changed(); };
+$('f-game').onchange = (e) => { S.f.game = e.target.value; changed(); };
+$('f-odds').onchange = (e) => { S.f.odds = e.target.value; changed(); };
+$('f-q').oninput = (e) => { S.f.q = e.target.value; changed(); };
+$('f-chance').oninput = (e) => { S.f.chance = +e.target.value; changed(); };
+$('f-form').oninput = (e) => { S.f.form = +e.target.value; changed(); };
+$('f-clear').onclick = () => { S.f = {...NONE, stats: []}; S.sort = 'ev'; changed(); };
+const chip = (text, go) => { const b = el('button', 'tb-chip', text); b.type = 'button'; b.onclick = go; return b; };
+const slipChanged = () => redraw('board', 'sum', 'slip');
 const wait = (box) => { const s = dash.data('slate').status; box.replaceChildren(el('p', 'tb-small', s === 'error' ? 'This part could not load.' : 'Loading')); };
 const redraw = (...n) => n.forEach((x) => dash.draw(x));
 
@@ -230,60 +281,51 @@ dash.draw('summary', (box) => {
   const v = get();
   if (!v) { box.textContent = '—'; return; }
   const n = v.slips.length;
-  box.textContent = `${v.record.slate}. ${n ? n + (n === 1 ? ' slip' : ' slips') : 'No slip'} from ${v.games.length} games, FanDuel prices from ${v.record.pulled}.`;
+  box.textContent = `${v.record.slate}. ${n ? n + (n === 1 ? ' slip' : ' slips') : 'No slip'} from ${v.games.length} ${v.games.length === 1 ? 'game' : 'games'}${v.record.unpriced ? ` with props (${v.record.unpriced} more today not pulled)` : ''}, FanDuel prices from ${v.record.pulled}.`;
 });
 
-dash.draw('games', (box) => {
+dash.draw('filtercount', (box) => { const n = active().length; box.textContent = n ? `(${n})` : ''; });
+dash.draw('chancetext', (box) => { box.textContent = S.f.chance > 20 ? S.f.chance + '% or more' : 'any'; });
+dash.draw('formtext', (box) => { box.textContent = S.f.form ? S.f.form + ' or more' : 'any'; });
+
+dash.draw('gamelist', (box) => {
   const v = get();
-  if (!v) { box.replaceChildren(); return; }
-  const all = el('button', 'tb-game'), o = open(v);
-  all.type = 'button';
-  all.setAttribute('aria-pressed', String(S.all));
-  all.append(el('b', '', 'All games'), el('span', '', `${o.legs.length} legs · ${o.games.length} ${o.gone ? 'still to play' : 'games'}`));
-  all.onclick = () => { S.all = true; show(); redraw('games', 'parlay', 'custom', 'every', 'sum', 'notes'); };
-  box.replaceChildren(all, ...v.games.map((g) => {
-    const b = el('button', 'tb-game'), n = v.legs.filter((l) => l.game === g.game).length;
-    b.type = 'button';
-    b.setAttribute('aria-pressed', String(!S.all && g.game === S.game));
-    b.append(el('b', '', g.game), el('span', '', `${started(g) ? 'started' : g.kickoff} · ${g.favorite} · total ${g.total} · ${v.slips.includes(g) ? 'slip' : n + (n === 1 ? ' leg' : ' legs')}`));
-    b.onclick = () => { S.all = false; S.game = g.game; show(); redraw('games', 'slip', 'board', 'defense', 'lines', 'notes'); };
+  const opt = (value, text) => { const o = el('option', '', text); o.value = value; return o; };
+  box.replaceChildren(opt('', 'All games'), ...(v ? v.games : []).map((g) => opt(g.game, `${g.game} \u00b7 ${started(g) ? 'started' : g.kickoff} \u00b7 ${g.favorite} \u00b7 total ${g.total}`)));
+  box.value = S.f.game;
+});
+
+dash.draw('stats', (box) => {
+  const v = get();
+  box.replaceChildren(...[...new Set((v ? v.legs : []).map((l) => l.stat))].sort().map((s) => {
+    const b = chip(s, () => { S.f.stats = S.f.stats.includes(s) ? S.f.stats.filter((x) => x !== s) : [...S.f.stats, s]; changed(); });
+    b.dataset.stat = s; b.setAttribute('aria-pressed', String(S.f.stats.includes(s)));
     return b;
   }));
 });
 
-dash.draw('slip', (box) => {
+dash.draw('suggest', (box) => {
   const v = get();
-  if (!v) return wait(box);
-  const legs = v.mine.filter((l) => v.on.has(id(l)));
-  box.replaceChildren();
-  if (!legs.length) {
-    box.append(el('p', 'tb-sub', v.mine.length ? 'No suggested slip for this game. Tick legs to price your own.' : 'No leg beats FanDuel\u2019s price in this game.'));
-  } else {
-    const p = legs.reduce((a, l) => a * l.model, 1);
-    box.append(el('p', 'tb-big', p < 0.1 ? (p * 100).toFixed(1) + '%' : pc(p)),
-      el('p', 'tb-sub', legs.length === 1 ? 'chance this leg hits' : `chance all ${legs.length} legs hit`));
-    const price = el('div', 'tb-price');
-    price.append(el('span', 'tb-small', 'Take it only at'), el('b', '', us(toUs(1 / p)) + ' or better'));
-    box.append(price);
-    const ul = el('ul', 'tb-list');
-    legs.forEach((l) => { const li = el('li'); li.append(el('span', '', `${l.player} ${l.line} ${l.stat}`), el('span', '', us(l.odds))); ul.append(li); });
-    box.append(ul);
-  }
-  const start = v.mine.filter((l) => l.picked).map(id);
-  if (start.length !== v.on.size || start.some((k) => !v.on.has(k))) {
-    const b = el('button', 'tb-reset', start.length ? 'Back to the suggested slip' : 'Clear');
-    b.type = 'button';
-    b.onclick = () => { S.on[S.game] = new Set(start); redraw('slip', 'board'); };
-    box.append(b);
-  }
+  if (!v || !open(v).legs.length) { box.replaceChildren(el('span', 'tb-small', 'None right now.')); return; }
+  const load = (legs) => () => { S.mine = new Set(legs().map(id)); slipChanged(); };
+  box.replaceChildren(chip('One per game: most likely', load(() => onePer(get(), 'model'))), chip('One per game: best value', load(() => onePer(get(), 'ev'))),
+    ...v.slips.filter((g) => !started(g)).map((g) => chip(`${g.game}: 4 legs`, load(() => get().legs.filter((l) => l.game === g.game && l.picked)))));
+});
+
+dash.draw('active', (box) => { box.replaceChildren(...active().map(([t, off]) => { const b = chip(t + ' \u00d7', () => { off(); changed(); }); b.setAttribute('aria-label', 'Remove filter ' + t); return b; })); });
+
+dash.draw('count', (box) => {
+  const v = get();
+  box.textContent = v ? `${view(v).length} of ${open(v).legs.length} legs, sorted by ${($('f-sort').selectedOptions[0] || {textContent: 'best value'}).textContent.toLowerCase()}` : '';
 });
 
 dash.draw('board', (box) => {
   const v = get();
   if (!v) return wait(box);
-  if (!v.mine.length) { box.replaceChildren(el('p', 'tb-sub', 'None in this game.')); return; }
-  const x = scale(v.mine);
-  box.replaceChildren(...v.mine.map((l, i) => legRow(l, 'leg-' + i, x, v.on, () => redraw('slip'), 'board')));
+  const all = open(v).legs, legs = view(v), x = scale(all);
+  if (!legs.length) { box.replaceChildren(el('p', 'tb-sub', all.length ? 'No leg fits these filters.' : v.games.some((g) => !started(g)) ? 'No leg beats FanDuel\u2019s price today.' : 'Every game on this slate has started.')); return; }
+  box.replaceChildren(...(S.more ? legs : legs.slice(0, SHOWN)).map((l) => legRow(l, 'leg-' + v.legs.indexOf(l), x, S.mine, () => redraw('sum', 'slip'), 'board')));
+  if (legs.length > SHOWN) { const b = chip(S.more ? `Show the first ${SHOWN}` : `Show all ${legs.length} legs`, () => { S.more = !S.more; redraw('board'); }); b.classList.add('tb-all'); box.append(b); }
 });
 
 /* Lowest FanDuel chance to highest model chance, across the legs shown. */
@@ -296,7 +338,7 @@ function legRow(l, name, x, on, changed, list) {
   const row = el('div', 'tb-leg'), c = el('input'), who = el('label', 'tb-who'), t = el('span', 'tb-track'), k = id(l);
   c.type = 'checkbox'; c.checked = on.has(k); c.id = name; who.htmlFor = c.id;
   c.onchange = () => { on[c.checked ? 'add' : 'delete'](k); changed(); };
-  who.append(el('b', '', l.player), el('span', '', `${l.line} ${l.stat}${l.trust === 'Weaker' ? ' · weaker stat' : ''}`));
+  who.append(el('b', '', l.player), el('span', '', `${l.line} ${l.stat} · ${l.game}${l.trust === 'Weaker' ? ' · weaker stat' : ''}`));
   const gap = at(el('i', 'tb-gap'), x(l.implied)); gap.style.width = x(l.model) - x(l.implied) + '%'; gap.style.background = C1; gap.style.opacity = 0.35;
   const m = at(el('i', 'tb-pt'), x(l.model)); m.style.background = C1;
   t.append(gap, at(el('i', 'tb-pt fd'), x(l.implied)), m, at(el('span', 'tb-num l', pc(l.implied)), x(l.implied)), at(el('span', 'tb-num r', pc(l.model)), x(l.model)));
@@ -305,7 +347,8 @@ function legRow(l, name, x, on, changed, list) {
   const b = el('button', 'tb-more', 'Matchup'); b.type = 'button';
   b.setAttribute('aria-expanded', String(S.open === k)); b.setAttribute('aria-label', `Matchup for ${l.player} ${l.line} ${l.stat}`);
   b.onclick = () => { S.open = S.open === k ? null : k; redraw(list); };
-  row.append(c, who, t, el('span', 'tb-odds', us(l.odds)), h, b);
+  const rk = el('span', 'tb-rank', nth(l.allowed_rank)); rk.title = `${l.defense} allows the ${nth(l.allowed_rank)} most ${l.stat} to ${l.pos}s`;
+  row.append(c, who, t, el('span', 'tb-odds', us(l.odds)), h, rk, b);
   if (S.open === k) row.append(detail(l));
   return row;
 }
@@ -317,60 +360,37 @@ function price(legs) {
 }
 const small = (p) => (p < 0.001 ? 'under 0.1%' : p < 0.1 ? (p * 100).toFixed(1) + '%' : pc(p));
 
-function multi(legs) {
-  const q = price(legs), out = [], box = el('div', 'tb-price tb-pays'), ul = el('ul', 'tb-list');
-  out.push(el('p', 'tb-big', small(q.p)), el('p', 'tb-sub', legs.length === 1 ? 'chance this leg hits' : `chance all ${legs.length} legs hit, about 1 in ${Math.round(1 / q.p).toLocaleString('en-US')}`));
-  [[q.shared ? 'FanDuel pays less than' : 'FanDuel pays about', q.pays], ['Take it only at or above', q.fair]].forEach(([a, b]) => {
-    const d = el('div'); d.append(el('span', 'tb-small', a), el('b', '', b)); box.append(d);
-  });
-  out.push(box);
-  if (q.shared) out.push(el('p', 'tb-small', 'Two or more legs share a game, so FanDuel sets its own lower price. Compare that price with the one on the right.'));
-  legs.forEach((l) => { const li = el('li'), w = el('span', '', `${l.player} ${l.line} ${l.stat}`); w.append(el('small', '', `${l.game} · ${pc(l.model)}`)); li.append(w, el('span', '', us(l.odds))); ul.append(li); });
-  out.push(ul);
-  return out;
-}
-
-dash.draw('parlay', (box) => {
-  const v = get();
-  if (!v) return wait(box);
-  const legs = onePer(v), o = open(v);
-  if (!legs.length) { box.replaceChildren(el('p', 'tb-sub', o.games.length ? 'No leg beats FanDuel\u2019s price today.' : 'Every game on this slate has started.')); return; }
-  const none = o.games.filter((x) => !x.legs.length).map((x) => x.g.game), b = el('button', 'tb-reset', 'Copy to your slip');
-  b.type = 'button';
-  b.onclick = () => { S.mine = new Set(legs.map(id)); redraw('custom', 'every', 'sum'); };
-  box.replaceChildren(...multi(legs), b);
-  const why = [none.length ? `No leg from ${none.join(', ')}: nothing there beats FanDuel\u2019s price.` : '', o.gone ? `${o.gone} ${o.gone === 1 ? 'game has' : 'games have'} started and ${o.gone === 1 ? 'is' : 'are'} left out.` : ''].filter(Boolean).join(' ');
-  if (why) { const p = el('p', 'tb-small', why); p.style.marginTop = '12px'; box.append(p); }
-});
-
-dash.draw('custom', (box) => {
-  const v = get();
-  if (!v) return wait(box);
-  const legs = open(v).legs.filter((l) => S.mine.has(id(l)));
-  if (!legs.length) { box.replaceChildren(el('p', 'tb-sub', 'Tick legs from any game below to price them together.')); return; }
-  const b = el('button', 'tb-reset', 'Clear');
-  b.type = 'button';
-  b.onclick = () => { S.mine = new Set(); redraw('custom', 'every', 'sum'); };
-  box.replaceChildren(...multi(legs), b);
-});
+const inSlip = (v) => { const by = new Map(open(v).legs.map((l) => [id(l), l])); return [...S.mine].map((k) => by.get(k)).filter(Boolean); };
 
 dash.draw('sum', (box) => {
-  const v = get(), legs = v ? open(v).legs.filter((l) => S.mine.has(id(l))) : [];
+  const v = get(), legs = v ? inSlip(v) : [];
   if (!legs.length) { box.replaceChildren(); return; }
-  const q = price(legs);
-  box.replaceChildren(el('b', '', `Your slip: ${legs.length} ${legs.length === 1 ? 'leg' : 'legs'}`), el('span', '', `${small(q.p)} chance`), el('span', '', `take at ${q.fair} or above`));
+  const q = price(legs), a = el('a', '', 'See slip'); a.href = '#slip';
+  a.onclick = (e) => { e.preventDefault(); $('slip').scrollIntoView({block: 'start'}); };
+  box.replaceChildren(el('b', '', `${legs.length} ${legs.length === 1 ? 'leg' : 'legs'} · ${q.shared ? 'under ' : ''}${q.pays}`), el('span', '', `${small(q.p)} chance`), el('span', '', `take at ${q.fair} or above`), a);
 });
 
-dash.draw('every', (box) => {
+/* One row per leg, in the order added, with the whole slip's price and chance after that leg. */
+dash.draw('slip', (box) => {
   const v = get();
   if (!v) return wait(box);
-  const o = open(v), x = scale(o.legs);
-  if (!o.legs.length) { box.replaceChildren(el('p', 'tb-sub', o.games.length ? 'No leg beats FanDuel\u2019s price today.' : 'Every game on this slate has started.')); return; }
-  box.replaceChildren(...o.games.filter((g) => g.legs.length).flatMap(({g, legs}) => {
-    const h = el('h3', 'tb-group', g.game);
-    h.append(el('span', '', g.kickoff));
-    return [h, ...legs.map((l) => legRow(l, 'any-' + v.legs.indexOf(l), x, S.mine, () => redraw('custom', 'sum'), 'every'))];
-  }));
+  const legs = inSlip(v);
+  if (!legs.length) { box.replaceChildren(el('p', 'tb-sub', 'Tick a leg above to start. Each leg you add shows here with the new odds and the new chance of hitting.')); return; }
+  const q = price(legs), top = el('div', 'tb-totals'), head = el('div', 'tb-step h');
+  [[q.shared ? 'FanDuel pays less than' : 'FanDuel pays about', q.pays], ['Chance all hit', small(q.p)], ['Take it only at or above', q.fair]].forEach(([a, b]) => { const d = el('div'); d.append(el('span', 'tb-small', a), el('b', '', b)); top.append(d); });
+  [['', ''], ['', 'Leg added'], ['n', 'Its odds'], ['', 'Chance all hit so far'], ['n', 'Slip odds'], ['n', 'Take at'], ['', '']].forEach(([c, t]) => head.append(el('span', c, t)));
+  const rows = legs.map((l, i) => {
+    const s = price(legs.slice(0, i + 1)), row = el('div', 'tb-step'), who = el('span', 'tb-who who'), bar = el('span', 'tb-bar'), fill = el('i'), f = el('span', 'tb-fill'), b = el('button', 'tb-more', 'Remove');
+    who.append(el('b', '', l.player), el('span', '', `${l.line} ${l.stat} · ${l.game}`));
+    fill.style.width = s.p * 100 + '%'; fill.style.background = C1; bar.append(fill); f.append(bar, el('span', '', small(s.p)));
+    b.type = 'button'; b.setAttribute('aria-label', `Remove ${l.player} ${l.line} ${l.stat}`); b.onclick = () => { S.mine.delete(id(l)); slipChanged(); };
+    row.append(el('span', 'tb-small', i + 1), who, el('span', 'n leg', us(l.odds)), f, el('span', 'n now pay', (s.shared ? '< ' : '') + s.pays), el('span', 'n min', s.fair), b);
+    return row;
+  });
+  const clear = el('button', 'tb-reset', 'Clear slip'); clear.type = 'button'; clear.onclick = () => { S.mine = new Set(); slipChanged(); };
+  box.replaceChildren(top, head, ...rows);
+  if (q.shared) { const p = el('p', 'tb-small', 'When two legs come from the same game, the slip odds show as "less than". FanDuel sets its own lower same-game price, and the feed doesn\'t include it.'); p.style.marginTop = '10px'; box.append(p); }
+  box.append(clear);
 });
 
 function detail(l) {
@@ -390,7 +410,7 @@ function detail(l) {
 dash.draw('defense', (box) => {
   const v = get();
   if (!v) return wait(box);
-  const mine = v.defense.filter((r) => r.game === S.game);
+  const mine = v.defense.filter((r) => r.game === S.f.game);
   box.replaceChildren(...[...new Set(mine.map((r) => r.team))].map((team) => {
     const t = el('table'), head = el('tr'), body = el('tbody'), th = el('thead');
     ['Allowed to', 'Yards', 'Rank', 'TDs', 'Rank', 'Games with a TD'].forEach((x) => { const c = el('th', '', x); c.scope = 'col'; head.append(c); });
@@ -417,7 +437,7 @@ dash.draw('lines', (box) => {
     tip.style.top = a.top - b.top - tip.offsetHeight - 8 + 'px';
   };
   const hint = (n, text) => { n.onpointerenter = () => show(n, text); n.onpointerleave = () => { tip.hidden = true; }; n.onclick = () => show(n, text); return n; };
-  const rows = v.lines.filter((l) => l.game === S.game);
+  const rows = v.lines.filter((l) => l.game === S.f.game);
   if (!rows.length) { box.replaceChildren(el('p', 'tb-sub', 'No lines for this game.')); return; }
   box.replaceChildren(...rows.map((l) => {
     const log = l.log.split('|').map((s) => { const i = s.lastIndexOf(':'); return {when: s.slice(0, i), n: +s.slice(i + 1)}; });
@@ -443,7 +463,7 @@ dash.draw('lines', (box) => {
 dash.draw('notes', (box) => {
   const v = get();
   if (!v) { box.replaceChildren(); return; }
-  const n = S.all ? ['Every leg added cuts the chance. Longer slips miss far more often than they hit.', 'Open a game above for its injury and role notes.'] : v.notes.filter((r) => r.game === S.game).map((r) => r.text);
+  const n = !S.f.game ? ['Every leg added cuts the chance. Longer slips miss far more often than they hit.', 'Choose a game in the menu for its injury notes, defense ranks and recent games.'] : v.notes.filter((r) => r.game === S.f.game).map((r) => r.text);
   box.replaceChildren(...n.concat('Check that the FanDuel price still matches.').map((t) => el('li', '', t)));
 });
 
