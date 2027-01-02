@@ -1,7 +1,7 @@
 """Build the Tsunami Bets NBA dashboard data from results/nba/latest. Same rows and rules as report.py (NFL).
 Usage: python report_nba.py [notes.json] [out.json]     notes.json is the same as for report.py
 Also writes results/nba/slips_DATE.csv so grade can score the suggested slips. Only games with pulled props are shown."""
-import json, os, sys
+import json, math, os, re, sys
 from datetime import datetime
 from zoneinfo import ZoneInfo
 import pandas as pd
@@ -25,6 +25,27 @@ def save_slips(date, open_games, legs, final):
     both = [d for d in (old[~old.game.isin(open_games)], new) if len(d)]
     if both: pd.concat(both).to_csv(f, index=False)
     elif os.path.exists(f): os.remove(f)
+
+
+def fanduel_ids(odds, markets):
+    """(player, market, "X+") -> "marketId:selectionId" from FanDuel's bet-slip links. Empty for pulls made without links."""
+    out = {}
+    for g in odds["games"]:
+        for b in g.get("props", []):
+            for m in b["markets"]:
+                for o in m["outcomes"]:
+                    k = re.search(r"marketId(?:\[0\]|%5B0%5D)?=([\d.]+)&selectionId(?:\[0\]|%5B0%5D)?=(\d+)", o.get("link") or "")
+                    if k and b["key"] == "fanduel" and o["name"] == "Over" and o.get("point") is not None:
+                        out[T.norm(o["description"]), markets.get(m["key"].replace("_alternate", "")), f"{math.ceil(o['point'])}+"] = f"{k[1]}:{k[2]}"
+    return out
+
+
+def print_links(legs):
+    """One line per suggested slip, for the report."""
+    for game in dict.fromkeys(l["game"] for l in legs if l["picked"]):
+        ids = [l.get("fd") for l in legs if l["picked"] and l["game"] == game]
+        if all(ids):
+            print(f"FANDUEL LINK {game}: https://sportsbook.fanduel.com/addToBetslip?" + "&".join(f"marketId[{i}]={x.split(':')[0]}&selectionId[{i}]={x.split(':')[1]}" for i, x in enumerate(ids)))
 
 
 def main(notes_path=None, out="dashboard.json"):
@@ -64,14 +85,14 @@ def main(notes_path=None, out="dashboard.json"):
                 rows.append(dict(kind="defense", game=game, team=team, pos=q.capitalize() + "s", **{n: round(float(v[c]), 1) for n, c in (("pts", "pts"), ("reb", "reb"), ("ast", "ast"), ("threes", "3pm"))},
                                  **{n + "_rank": int(k[c]) for n, c in (("pts", "pts"), ("reb", "reb"), ("ast", "ast"), ("threes", "3pm"))}))
     picks = {(k, T.norm(p), m, l) for k, v in notes.get("picks", {}).items() for p, m, l in v}
-    legs = []
+    legs, ids = [], fanduel_ids(odds, T.FEED)
     for (pid, mkt), x in s[s.eligible & (s.model >= .2)].groupby(["player_id", "market"]):
         chosen = x[[(g, T.norm(p), mkt, l) in picks for g, p, l in zip(x.game, x.player, x.line)]]
         r = (chosen if len(chosen) else x.sort_values("model", ascending=False)).iloc[0]
         h = by_id[int(pid)].tail(10); need = int(r.line[:-1]); hit, de, q = h[mkt] >= need, opp[r.team], h.group.iloc[-1]
         if pd.isna(q): continue
         vs, vs_hits, vs_games = faced(de, q, mkt, need)
-        legs.append(dict(kind="leg", game=r.game, player=r.player, team=r.team, market=mkt, player_id=int(pid), stat=STAT[mkt], line=r.line, odds=int(r.odds), model=float(r.model),
+        legs.append(dict(kind="leg", game=r.game, player=r.player, team=r.team, market=mkt, player_id=int(pid), stat=STAT[mkt], line=r.line, fd=ids.get((T.norm(r.player), mkt, r.line)), odds=int(r.odds), model=float(r.model),
                          implied=float(r.fd_implied), ev=float(r.ev), hits3=int(hit.tail(3).sum()), hits5=int(hit.tail(5).sum()), hits=int(hit.sum()), games=len(h), pos=q, defense=de,
                          allowed=round(float(allowed[mkt][de, q]), 1), allowed_rank=int(ranks[mkt][de, q]), vs=vs, vs_hits=vs_hits, vs_games=vs_games,
                          trust="Weaker" if mkt in WEAKER else "Stronger", picked=len(chosen) > 0))
@@ -81,6 +102,7 @@ def main(notes_path=None, out="dashboard.json"):
             if l["model"] >= MIN_PICK and per.get(l["player"], 0) < 2 and len(slip) < LEGS:
                 slip.append(l); per[l["player"]] = per.get(l["player"], 0) + 1
         for l in slip if len(slip) == LEGS else []: l["picked"] = True
+    print_links(legs)
     save_slips(date, open_games, [l for l in legs if l["picked"]], bool(notes_path))
     rows += [{k: v for k, v in l.items() if k not in ("market", "player_id")} for l in sorted(legs, key=lambda l: -l["ev"])]
     # last 10 games against FanDuel's line: the rung priced closest to even

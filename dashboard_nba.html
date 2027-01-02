@@ -141,6 +141,7 @@
 .tb-duo{grid-template-columns:minmax(0,1fr) 340px;align-items:start}
 .tb-slot{align-self:stretch;min-height:0}
 .tb-slot{container-type:size;min-height:600px}
+.tb-slot:has(svg){min-height:1020px}
 .tb-stick{position:sticky;top:12px}
 .tb-slot #slip{height:33.333cqh;min-height:300px;overflow-y:auto}
 .tb-slot .tb-totals{grid-template-columns:repeat(3,auto);gap:10px;margin:10px 0}.tb-slot .tb-totals b{font-size:18px}
@@ -158,6 +159,13 @@
 .tb-go button:disabled{opacity:.45;cursor:default}
 #track p{margin-top:8px}#track .tb-list{margin-top:10px;padding-top:10px}#track .tb-list:empty{display:none}
 #track .tb-more{flex:none;align-self:start;padding:3px 10px;min-height:32px}
+.tb-fd{display:grid;gap:8px;margin-bottom:14px}.tb-fd:empty{display:none}
+.tb-fd a{display:block;text-align:center;font-weight:var(--cds-font-weight-medium);background:var(--color-fg);color:var(--color-panel);border-radius:var(--cds-radius);padding:11px 16px;text-decoration:none}
+.tb-fd .row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tb-fd svg{width:min(100%,230px);justify-self:center;background:#fff;border-radius:var(--cds-radius)}
+.tb-two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tb-boost{margin-top:8px!important}
+#track-go{background:none;color:inherit}
 </style>
 
 <div class="tb">
@@ -179,6 +187,11 @@
       <fieldset><legend>Model’s chance: <span data-draw="chancetext"></span></legend><input type="range" id="f-chance" min="20" max="70" step="5" value="20" aria-label="Lowest model chance"></fieldset>
       <fieldset><legend>Hit in last 10: <span data-draw="formtext"></span></legend><input type="range" id="f-form" min="0" max="10" value="0" aria-label="Fewest hits in last 10"></fieldset>
       <fieldset><legend>Load a suggested slip</legend><div class="tb-chips" data-draw="suggest" data-source="slate"></div></fieldset>
+      <fieldset><legend>FanDuel profit boost</legend>
+        <div class="tb-two"><select id="b-pct" aria-label="Boost size"><option value="0">No boost</option><option value="20">20%</option><option value="25">25%</option><option value="30">30%</option><option value="40">40%</option><option value="50">50%</option><option value="100">100%</option></select>
+        <select id="b-legs" aria-label="Fewest legs the boost allows"><option value="2">2+ legs</option><option value="3" selected>3+ legs</option><option value="4">4+ legs</option><option value="5">5+ legs</option></select></div>
+        <div class="tb-chips"><button type="button" class="tb-chip" id="b-likely">Build most likely</button><button type="button" class="tb-chip" id="b-value">Build best value</button></div>
+        <p class="tb-small">Match these to the boost in your FanDuel app. Check its sport, minimum odds and maximum bet there.</p></fieldset>
       <button type="button" class="tb-chip" id="f-clear">Clear filters</button>
     </aside>
 
@@ -203,7 +216,8 @@
         <div data-draw="slip" data-source="slate" aria-live="polite"></div>
       </section>
       <section class="tb-card" id="track">
-        <label class="tb-small" for="fd-price">FanDuel's price for this slip, if you have it</label>
+        <div class="tb-fd" data-draw="fanduel" data-source="slate"></div>
+        <label class="tb-small" for="fd-price">FanDuel's price before any boost, if you have it</label>
         <div class="tb-go"><input id="fd-price" inputmode="text" autocomplete="off" placeholder="+450"><button type="button" id="track-go" disabled>Track this bet</button></div>
         <p class="tb-small" id="t-bad" hidden>Enter the price like +450 or -110, or leave it blank.</p>
         <p class="tb-small" id="t-fail" hidden>That wasn’t saved. Check that you’re signed in and try again.</p>
@@ -233,9 +247,10 @@
   </div></div>
 </div>
 
+<script src="qr.js"></script>
 <script>
 const NONE = {game: '', stats: [], q: '', odds: '0-99999', chance: 20, form: 0};
-const S = {open: null, more: false, sort: 'ev', f: {...NONE}, mine: new Set()};
+const S = {boost: 0, qr: false, open: null, more: false, sort: 'ev', f: {...NONE}, mine: new Set()};
 const SHOWN = 12;
 const C1 = dash.colors[0], C2 = dash.colors[1];
 document.querySelectorAll('.tb-c1').forEach((e) => { e.style.background = C1; });
@@ -304,7 +319,7 @@ $('f-chance').oninput = (e) => { S.f.chance = +e.target.value; changed(); };
 $('f-form').oninput = (e) => { S.f.form = +e.target.value; changed(); };
 $('f-clear').onclick = () => { S.f = {...NONE, stats: []}; S.sort = 'ev'; changed(); };
 const chip = (text, go) => { const b = el('button', 'tb-chip', text); b.type = 'button'; b.onclick = go; return b; };
-const slipChanged = () => { redraw('board', 'sum', 'slip'); canTrack(); };
+const slipChanged = () => { S.qr = false; redraw('board', 'sum', 'slip', 'fanduel'); canTrack(); };
 const wait = (box) => { const s = dash.data('slate').status; box.replaceChildren(el('p', 'tb-small', s === 'error' ? 'This part could not load.' : 'Loading')); };
 const redraw = (...n) => n.forEach((x) => dash.draw(x));
 
@@ -387,7 +402,8 @@ function legRow(l, name, x, on, changed, list) {
 /* Legs from different games multiply. Two from one game don't: FanDuel prices those as a same game parlay. */
 function price(legs) {
   const p = legs.reduce((a, l) => a * l.model, 1), games = new Set(legs.map((l) => l.game)).size;
-  return {p, fair: us(toUs(1 / p)), pays: us(toUs(legs.reduce((a, l) => a * dec(l.odds), 1))), shared: games < legs.length};
+  const d = legs.reduce((a, l) => a * dec(l.odds), 1), k = 1 + S.boost / 100;
+  return {p, fair: us(toUs(1 + (1 / p - 1) / k)), pays: us(toUs(d)), boosted: us(toUs(1 + (d - 1) * k)), even: 1 / (1 + (d - 1) * k), shared: games < legs.length};
 }
 const small = (p) => (p < 0.001 ? 'under 0.1%' : p < 0.1 ? (p * 100).toFixed(1) + '%' : pc(p));
 
@@ -400,6 +416,40 @@ dash.draw('sum', (box) => {
   a.onclick = (e) => { e.preventDefault(); $('slip').scrollIntoView({block: 'start'}); };
   box.replaceChildren(el('b', '', `${legs.length} ${legs.length === 1 ? 'leg' : 'legs'} · ${q.shared ? 'under ' : ''}${q.pays}`), el('span', '', `${small(q.p)} chance`), el('span', '', `take at ${q.fair} or above`), a);
 });
+
+/* FanDuel's own link that fills its bet slip. It never places a bet: you review it and set the stake in FanDuel. */
+function fdLink(legs) {
+  const ids = legs.map((l) => /^([\d.]+):(\d+)$/.exec(l.fd || ''));
+  return legs.length && ids.every(Boolean) ? 'https://sportsbook.fanduel.com/addToBetslip?' + ids.map((m, i) => `marketId%5B${i}%5D=${m[1]}&selectionId%5B${i}%5D=${m[2]}`).join('&') : '';
+}
+function qrSvg(text) {
+  const q = window.qrcode(0, 'L'); q.addData(text); q.make();
+  const n = q.getModuleCount(), ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg'), path = document.createElementNS(ns, 'path');
+  let d = ''; for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) if (q.isDark(r, c)) d += `M${c + 4} ${r + 4}h1v1h-1z`;
+  svg.setAttribute('viewBox', `0 0 ${n + 8} ${n + 8}`); svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', 'QR code that opens this slip in FanDuel'); svg.setAttribute('shape-rendering', 'crispEdges');
+  path.setAttribute('d', d); path.setAttribute('fill', '#000'); svg.append(path); return svg;
+}
+dash.draw('fanduel', (box) => {
+  const v = get(), legs = v ? inSlip(v) : [], url = fdLink(legs);
+  if (!legs.length) { box.replaceChildren(); return; }
+  if (!url) { box.replaceChildren(el('p', 'tb-small', v.legs.some((l) => l.fd) ? 'FanDuel gave no link for one of these legs.' : 'These prices were pulled before FanDuel links were added. The next pull will have them.')); return; }
+  const a = el('a', '', 'Open in FanDuel'), row = el('div', 'row'), qr = el('button', 'tb-more', S.qr ? 'Hide code' : 'Send to phone'), copy = el('button', 'tb-more', 'Copy link');
+  a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer'; qr.type = copy.type = 'button'; qr.setAttribute('aria-expanded', String(S.qr));
+  qr.onclick = () => { S.qr = !S.qr; redraw('fanduel'); };
+  copy.onclick = async () => { try { await navigator.clipboard.writeText(url); copy.textContent = 'Copied'; } catch { copy.textContent = 'Couldn\u2019t copy'; } };
+  row.append(qr, copy); box.replaceChildren(a, row);
+  if (S.qr && window.qrcode) box.append(qrSvg(url), el('p', 'tb-small', 'Scan with your phone\u2019s camera to open this slip in FanDuel.'));
+});
+
+/* A slip for a boost: one leg per game while games last, one per player. Plus-money legs, so it is always longer than +100. */
+function boostSlip(how) {
+  const v = get(), want = +$('b-legs').value, legs = v ? [...open(v).legs].sort((a, b) => b[how] - a[how]) : [], out = [];
+  [true, false].forEach((fresh) => legs.forEach((l) => { if (out.length < want && !out.some((o) => o.player === l.player || (fresh && o.game === l.game))) out.push(l); }));
+  S.mine = new Set(out.map(id)); slipChanged();
+}
+$('b-pct').onchange = (e) => { S.boost = +e.target.value; slipChanged(); };
+$('b-likely').onclick = () => boostSlip('model');
+$('b-value').onclick = () => boostSlip('ev');
 
 /* Tracked bets: one private row per slip, graded each morning by the tracker task. */
 const SPORT = 'NBA';
@@ -422,14 +472,14 @@ $('track-go').onclick = async () => {
   const q = price(legs); $('track-go').disabled = true;
   const keep = ['player', 'team', 'game', 'stat', 'line', 'odds', 'model', 'implied', 'ev', 'hits3', 'hits5', 'hits', 'games', 'pos', 'defense', 'allowed_rank', 'trust'];
   try {
-    await (await store()).add({sport: SPORT, date: slateDay(v), tracked_at: new Date().toISOString(), key: keyOf(legs), count: legs.length, model: q.p, fair: q.fair, max_price: q.pays, same_game: q.shared,
+    await (await store()).add({sport: SPORT, date: slateDay(v), tracked_at: new Date().toISOString(), key: keyOf(legs), count: legs.length, model: q.p, fair: q.fair, max_price: q.pays, same_game: q.shared, boost: S.boost,
       fd_price: typed ? +typed : null, legs: JSON.stringify(legs.map((l) => Object.fromEntries(keep.map((k) => [k, l[k] ?? null]))))});
     $('fd-price').value = '';
   } catch { $('t-fail').hidden = false; canTrack(); }
 };
 dash.draw('tracked', (box) => {
   box.replaceChildren(...tracked(get()).map((t) => {
-    const li = el('li'), w = el('span', '', `Tracked: ${t.count} ${+t.count === 1 ? 'leg' : 'legs'}${t.fd_price ? ' at ' + us(+t.fd_price) : ''}`), b = el('button', 'tb-more', 'Remove');
+    const li = el('li'), w = el('span', '', `Tracked: ${t.count} ${+t.count === 1 ? 'leg' : 'legs'}${t.fd_price ? ' at ' + us(+t.fd_price) : ''}${+t.boost ? `, ${t.boost}% boost` : ''}`), b = el('button', 'tb-more', 'Remove');
     w.append(el('small', '', JSON.parse(t.legs).map((l) => `${l.player} ${l.line}`).join(', ')));
     b.type = 'button'; b.setAttribute('aria-label', 'Remove this tracked bet');
     b.onclick = async () => { b.disabled = true; try { await (await store()).doc(t.id).delete(); } catch { b.disabled = false; $('t-fail').hidden = false; } };
@@ -456,7 +506,9 @@ dash.draw('slip', (box) => {
     return row;
   });
   const clear = el('button', 'tb-reset', 'Clear slip'); clear.type = 'button'; clear.onclick = () => { S.mine = new Set(); slipChanged(); };
-  box.replaceChildren(top, head, ...rows);
+  const plus = el('p', 'tb-small tb-boost', !S.boost ? '' : q.shared ? `With your ${S.boost}% boost. Enter it in FanDuel, then take the slip only if the price before the boost is ${q.fair} or better.`
+    : `With your ${S.boost}% boost it pays about ${q.boosted}, so it breaks even if it hits ${small(q.even)} of the time. \u201cTake it only at\u201d is the price before the boost.`);
+  box.replaceChildren(top, ...(S.boost ? [plus] : []), head, ...rows);
   if (q.shared) { const p = el('p', 'tb-small', 'When two legs come from the same game, the slip odds show as "less than". FanDuel sets its own lower same-game price, and the feed doesn\'t include it.'); p.style.marginTop = '10px'; box.append(p); }
   box.append(clear);
 });

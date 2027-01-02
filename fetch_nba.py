@@ -58,7 +58,7 @@ def main(force=False, teams="", now=None):
         if got == n:
             break
         try:
-            ev, left = f.get(f"/sports/{KEY}/events/{g['id']}/odds", bookmakers=f.BOOKS, markets=",".join(markets), oddsFormat="american")
+            ev, left = f.get(f"/sports/{KEY}/events/{g['id']}/odds", bookmakers=f.BOOKS, markets=",".join(markets), oddsFormat="american", includeLinks="true")
             g["props"] = ev.get("bookmakers", [])
         except Exception as e:                             # keep going if one game fails
             g["props_error"] = type(e).__name__
