@@ -140,7 +140,7 @@
 
 <div class="tb">
   <header class="tb-bar0">
-    <button type="button" class="tb-burger" id="burger" aria-expanded="false" aria-controls="menu"><i aria-hidden="true"></i><span id="burger-text">Filters</span></button>
+    <button type="button" class="tb-burger" id="burger" aria-expanded="false" aria-controls="menu"><i aria-hidden="true"></i><span>Filters <span data-draw="filtercount"></span></span></button>
     <div><h1 id="top">Tsunami Bets NBA</h1>
     <p class="tb-sub" data-draw="summary" data-source="slate">—</p></div>
   </header>
@@ -154,8 +154,8 @@
       <fieldset><legend>Stat</legend><div class="tb-chips" data-draw="stats" data-source="slate"></div></fieldset>
       <fieldset><legend>Player</legend><input type="search" id="f-q" placeholder="Name or team" aria-label="Player or team"></fieldset>
       <fieldset><legend>Odds</legend><select id="f-odds" aria-label="Odds"><option value="0-99999">Any plus money</option><option value="0-150">+100 to +150</option><option value="151-250">+151 to +250</option><option value="251-99999">+251 or longer</option></select></fieldset>
-      <fieldset><legend>Model’s chance: <span id="f-chance-t">any</span></legend><input type="range" id="f-chance" min="20" max="70" step="5" value="20" aria-label="Lowest model chance"></fieldset>
-      <fieldset><legend>Hit in last 10: <span id="f-form-t">any</span></legend><input type="range" id="f-form" min="0" max="10" value="0" aria-label="Fewest hits in last 10"></fieldset>
+      <fieldset><legend>Model’s chance: <span data-draw="chancetext"></span></legend><input type="range" id="f-chance" min="20" max="70" step="5" value="20" aria-label="Lowest model chance"></fieldset>
+      <fieldset><legend>Hit in last 10: <span data-draw="formtext"></span></legend><input type="range" id="f-form" min="0" max="10" value="0" aria-label="Fewest hits in last 10"></fieldset>
       <fieldset><legend>Load a suggested slip</legend><div class="tb-chips" data-draw="suggest" data-source="slate"></div></fieldset>
       <button type="button" class="tb-chip" id="f-clear">Clear filters</button>
     </aside>
@@ -231,7 +231,7 @@ function open(v) {
   return {games, legs: games.flatMap((x) => x.legs), gone: v.games.length - games.length};
 }
 const onePer = (v, how) => open(v).games.filter((x) => x.legs.length).map((x) => x.legs.reduce((a, l) => (l[how] > a[how] ? l : a)));
-const $ = (i) => document.getElementById(i);
+const $ = (i) => document.getElementById(i) || document.createElement('select');
 const SORT = {ev: (a, b) => b.ev - a.ev, model: (a, b) => b.model - a.model, edge: (a, b) => (b.model - b.implied) - (a.model - a.implied), odds: (a, b) => b.odds - a.odds,
   hits: (a, b) => b.hits / b.games - a.hits / a.games || b.model - a.model, rank: (a, b) => a.allowed_rank - b.allowed_rank || b.ev - a.ev};
 /* The legs the filters leave, in the chosen order. */
@@ -247,21 +247,19 @@ function active() {
   if (f.game) out.push([f.game, () => { f.game = ''; }]);
   f.stats.forEach((s) => out.push([s, () => { f.stats = f.stats.filter((x) => x !== s); }]));
   if (f.q.trim()) out.push([`\u201c${f.q.trim()}\u201d`, () => { f.q = ''; }]);
-  if (f.odds !== NONE.odds) out.push([$('f-odds').querySelector(`[value="${f.odds}"]`).textContent, () => { f.odds = NONE.odds; }]);
+  if (f.odds !== NONE.odds) out.push([($('f-odds').querySelector(`[value="${f.odds}"]`) || {textContent: 'Odds ' + f.odds}).textContent, () => { f.odds = NONE.odds; }]);
   if (f.chance > 20) out.push([`${f.chance}%+ chance`, () => { f.chance = 20; }]);
   if (f.form) out.push([`${f.form}+ of last 10`, () => { f.form = 0; }]);
   return out;
 }
 function sync() {
-  const f = S.f, n = active().length;
+  const f = S.f;
   $('f-sort').value = S.sort; $('f-game').value = f.game; $('f-odds').value = f.odds; $('f-chance').value = f.chance; $('f-form').value = f.form;
   if ($('f-q').value !== f.q) $('f-q').value = f.q;
-  $('f-chance-t').textContent = f.chance > 20 ? f.chance + '% or more' : 'any'; $('f-form-t').textContent = f.form ? f.form + ' or more' : 'any';
   document.querySelectorAll('[data-stat]').forEach((b) => b.setAttribute('aria-pressed', String(f.stats.includes(b.dataset.stat))));
-  $('burger-text').textContent = n ? `Filters (${n})` : 'Filters';
   $('one-game').hidden = !f.game;
 }
-function changed() { S.more = false; sync(); redraw('active', 'count', 'board', 'defense', 'lines', 'notes'); }
+function changed() { S.more = false; sync(); redraw('filtercount', 'chancetext', 'formtext', 'active', 'count', 'board', 'defense', 'lines', 'notes'); }
 $('burger').onclick = () => { const on = $('menu').hidden; $('menu').hidden = !on; $('shell').classList.toggle('open', on); $('burger').setAttribute('aria-expanded', String(on)); };
 $('f-sort').onchange = (e) => { S.sort = e.target.value; changed(); };
 $('f-game').onchange = (e) => { S.f.game = e.target.value; changed(); };
@@ -281,6 +279,10 @@ dash.draw('summary', (box) => {
   const n = v.slips.length;
   box.textContent = `${v.record.slate}. ${n ? n + (n === 1 ? ' slip' : ' slips') : 'No slip'} from ${v.games.length} ${v.games.length === 1 ? 'game' : 'games'}${v.record.unpriced ? ` with props (${v.record.unpriced} more today not pulled)` : ''}, FanDuel prices from ${v.record.pulled}.`;
 });
+
+dash.draw('filtercount', (box) => { const n = active().length; box.textContent = n ? `(${n})` : ''; });
+dash.draw('chancetext', (box) => { box.textContent = S.f.chance > 20 ? S.f.chance + '% or more' : 'any'; });
+dash.draw('formtext', (box) => { box.textContent = S.f.form ? S.f.form + ' or more' : 'any'; });
 
 dash.draw('gamelist', (box) => {
   const v = get();
@@ -310,7 +312,7 @@ dash.draw('active', (box) => { box.replaceChildren(...active().map(([t, off]) =>
 
 dash.draw('count', (box) => {
   const v = get();
-  box.textContent = v ? `${view(v).length} of ${open(v).legs.length} legs, sorted by ${$('f-sort').selectedOptions[0].textContent.toLowerCase()}` : '';
+  box.textContent = v ? `${view(v).length} of ${open(v).legs.length} legs, sorted by ${($('f-sort').selectedOptions[0] || {textContent: 'best value'}).textContent.toLowerCase()}` : '';
 });
 
 dash.draw('board', (box) => {
