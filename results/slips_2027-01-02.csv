@@ -1,0 +1,5 @@
+date,gkey,game,player,player_id,team,market,line,odds,model,source
+2027-01-02,202617,WAS @ JAX,Jakobi Meyers,00-0034960,JAX,receptions,5+,146,0.474,auto
+2027-01-02,202617,WAS @ JAX,Jayden Daniels,00-0039910,WAS,passing_tds,2+,220,0.354,auto
+2027-01-02,202617,WAS @ JAX,Josh Cameron,00-0041100,JAX,receiving_yards,30+,130,0.442,auto
+2027-01-02,202617,WAS @ JAX,Josh Cameron,00-0041100,JAX,receptions,3+,118,0.507,auto
