@@ -21,4 +21,4 @@ jobs:
           git add results/
           git diff --cached --quiet && { echo "nothing new"; exit 0; }
           git commit -m "graded $(date -u +%F)"
-          git push
+          git pull -q --rebase --autostash && git push

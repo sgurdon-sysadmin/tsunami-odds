@@ -1,0 +1,70 @@
+name: Fetch NBA odds
+on:
+  schedule:
+    # One pull per NBA day, 2 hours before the first tip. Same hourly tries as the NFL feed, on its own API key.
+    - cron: "7 * * 1-6,10-12 *"
+  workflow_dispatch:
+    inputs:
+      teams: {description: "Only these teams, e.g. Lakers, Celtics (blank = closest spreads)", required: false, default: ""}
+permissions:
+  contents: write
+jobs:
+  wait:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    outputs:
+      go: ${{ steps.t.outputs.go }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - id: t
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY_NBA }}
+          EVENT: ${{ github.event_name }}
+          N: ${{ github.run_number }}
+        run: |
+          go() { echo "go=$1" >> "$GITHUB_OUTPUT"; echo "go=$1: $2"; exit 0; }
+          [ -n "$ODDS_API_KEY" ] || go no "the ODDS_API_KEY_NBA secret is not set yet"
+          [ "$EVENT" = workflow_dispatch ] && go yes "manual run, no waiting"
+          at=$(python fetch_nba.py --plan)
+          [ "$at" = none ] && go no "no games left today, or already pulled"
+          left=$(( at + N % 5 * 120 - $(date +%s) ))
+          [ "$left" -gt 18000 ] && go no "over 5 hours early, a later try will take it"
+          [ "$left" -gt 0 ] && { echo "holding $((left / 60)) minutes"; sleep "$left"; }
+          go yes "pull time"
+  fetch:
+    needs: wait
+    if: needs.wait.outputs.go == 'yes'
+    concurrency: tsunami-nba
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Fetch
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY_NBA }}
+          TEAMS: ${{ github.event.inputs.teams }}
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && '--force' || '' }}
+        run: python fetch_nba.py $FORCE --teams "$TEAMS"
+      - name: Commit snapshot
+        id: snap
+        run: |
+          git config user.name "tsunami-bot"; git config user.email "tsunami-bot@users.noreply.github.com"
+          git add odds/nba_latest.json
+          git diff --cached --quiet && { echo "nothing new"; exit 0; }
+          git commit -m "nba odds $(date -u +%FT%TZ)"
+          git pull -q --rebase --autostash && git push
+          echo "score=yes" >> $GITHUB_OUTPUT
+      - name: Grade past days, then score today
+        if: steps.snap.outputs.score == 'yes'
+        run: |
+          pip install -q pandas pyarrow scipy
+          python tsunami_nba.py grade || echo "grading failed"
+          python tsunami_nba.py score odds/nba_latest.json
+          python report_nba.py "" /tmp/dashboard.json || echo "slip log failed"
+          git add results/nba/
+          git commit -m "nba scored $(date -u +%F)"
+          git pull -q --rebase --autostash && git push
