@@ -111,7 +111,8 @@
 .tb-chips:empty{display:none}
 .tb-chip{font:inherit;font-size:var(--cds-font-size-caption);color:inherit;background:none;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);min-height:36px;padding:0 11px;cursor:pointer}
 .tb-chip[aria-pressed=true]{border-color:var(--color-fg);box-shadow:inset 0 0 0 1px var(--color-fg)}
-.tb-main{display:grid;gap:var(--cds-gap-lg)}
+.tb-main,.tb-duo{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--cds-gap-lg)}
+.tb-why{margin-top:14px}.tb-why summary{cursor:pointer;font-weight:var(--cds-font-weight-medium)}.tb-why p{margin-top:8px;max-width:90ch}
 .tb-title{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px}
 #legs .tb-leg{grid-template-columns:22px minmax(0,240px) minmax(150px,1fr) 62px 130px 62px 84px;column-gap:16px}
 #legs .tb-head{padding-bottom:6px}
@@ -161,6 +162,7 @@
     </aside>
 
     <div class="tb-main">
+      <div class="tb-duo">
       <section class="tb-card" id="legs" data-embeddable>
         <div class="tb-title"><h2>Legs that beat FanDuel's price</h2><span class="tb-small" data-draw="count" data-source="slate" aria-live="polite"></span></div>
         <div class="tb-key">
@@ -171,12 +173,14 @@
         <div class="tb-leg tb-head"><span></span><span>Leg</span><span></span><span class="tb-odds">Odds</span><span class="tb-l3"><span>Last 3</span><span>Last 5</span><span>Last 10</span></span><span class="tb-rank">Defense</span><span></span></div>
         <div data-draw="board" data-source="slate"></div>
         <div class="tb-sum" data-draw="sum" data-source="slate"></div>
+        <details class="tb-why"><summary>Why these picks?</summary><p>Each pick is a plus-money leg where our model gives the player a better chance than FanDuel's price does. The open dot is the chance built into FanDuel's odds, and the filled dot is our model's chance, based on his last 20 games and the defense he faces. The shaded bar between the dots is your edge: a +150 leg only has to hit 40% of the time to break even, so if it really hits 50%, you come out ahead over time. Look for a wide bar, then check the matchup and his recent games. The model is still being graded against real results, so treat it as a reason to look closer, not a promise.</p></details>
       </section>
 
       <section class="tb-card" id="slip" data-embeddable>
         <h2>Bet slip</h2>
         <div data-draw="slip" data-source="slate" aria-live="polite"></div>
       </section>
+      </div>
 
       <div class="tb-view" id="one-game" hidden>
         <section class="tb-card" id="defense" data-embeddable>
@@ -385,7 +389,7 @@ dash.draw('slip', (box) => {
   });
   const clear = el('button', 'tb-reset', 'Clear slip'); clear.type = 'button'; clear.onclick = () => { S.mine = new Set(); slipChanged(); };
   box.replaceChildren(top, head, ...rows);
-  if (q.shared) { const p = el('p', 'tb-small', 'Two or more legs share a game. FanDuel sets its own lower same-game price, so check it in the app against \u201cTake it only at or above.\u201d'); p.style.marginTop = '10px'; box.append(p); }
+  if (q.shared) { const p = el('p', 'tb-small', 'When two legs come from the same game, the slip odds show as "less than". FanDuel sets its own lower same-game price, and the feed doesn\'t include it.'); p.style.marginTop = '10px'; box.append(p); }
   box.append(clear);
 });
 
