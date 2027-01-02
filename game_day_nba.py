@@ -14,4 +14,4 @@ def load(now):
 
 if __name__ == "__main__":
     now = datetime.fromisoformat(sys.argv[1]).replace(tzinfo=ET) if len(sys.argv) > 1 else datetime.now(ET)
-    print(*decide(load(now), now), sep=": ")
+    print(": ".join(decide(load(now), now)).replace("NFL", "NBA").replace("kickoff", "tip"))

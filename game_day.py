@@ -12,10 +12,10 @@ URL = "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
 def decide(kickoffs, now):
     today = sorted(k for k in kickoffs if k.date() == now.date())
     if not today:
-        return "STOP", "no games today"
+        return "STOP", "no NFL games today"
     left, first = [k for k in today if k > now], today[0]
     until = first - now
-    when = f"first start {first:%H:%M} ET, {len(left)} of {len(today)} games left"
+    when = f"first kickoff {first:%H:%M} ET, {len(left)} of {len(today)} games left"
     if until > timedelta(minutes=125):
         return "STOP", f"too early, a later wake has it ({when})"
     if until > timedelta(minutes=65):

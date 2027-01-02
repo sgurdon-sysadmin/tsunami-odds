@@ -61,7 +61,7 @@ jobs:
           git diff --cached --quiet -- odds/nfl_latest.json || echo "score=yes" >> $GITHUB_OUTPUT
           git diff --cached --quiet && { echo "nothing new"; exit 0; }
           git commit -m "odds $(date -u +%FT%TZ)"
-          git pull -q --rebase --autostash && git push
+          git push
       - name: Score with the model
         if: steps.snap.outputs.score == 'yes'
         run: |
@@ -81,4 +81,4 @@ jobs:
           python report.py "" /tmp/w/dashboard.json || echo "slip log failed"
           git add results/
           git commit -m "scored $D"
-          git pull -q --rebase --autostash && git push
+          git push

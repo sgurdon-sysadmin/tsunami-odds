@@ -2,6 +2,8 @@ name: Fetch NBA odds
 on:
   schedule:
     # One pull per NBA day, 2 hours before the first tip. Same hourly tries as the NFL feed, on its own API key.
+    # Separate from the NFL: NBA code and results live on the nba branch. Only this file is on main, because
+    # GitHub runs schedules only from there. Nothing here reads or writes main.
     - cron: "7 * * 1-6,10-12 *"
   workflow_dispatch:
     inputs:
@@ -17,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: nba
       - id: t
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY_NBA }}
@@ -42,7 +44,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: nba
       - name: Fetch
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY_NBA }}
@@ -56,7 +58,7 @@ jobs:
           git add odds/nba_latest.json
           git diff --cached --quiet && { echo "nothing new"; exit 0; }
           git commit -m "nba odds $(date -u +%FT%TZ)"
-          git pull -q --rebase --autostash && git push
+          git pull -q --rebase --autostash origin nba && git push origin HEAD:nba
           echo "score=yes" >> $GITHUB_OUTPUT
       - name: Grade past days, then score today
         if: steps.snap.outputs.score == 'yes'
@@ -67,4 +69,4 @@ jobs:
           python report_nba.py "" /tmp/dashboard.json || echo "slip log failed"
           git add results/nba/
           git commit -m "nba scored $(date -u +%F)"
-          git pull -q --rebase --autostash && git push
+          git pull -q --rebase --autostash origin nba && git push origin HEAD:nba
