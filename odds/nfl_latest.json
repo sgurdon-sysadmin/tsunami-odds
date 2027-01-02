@@ -1,10 +1,10 @@
 {
  "sport": "nfl",
- "slate_date": "2026-12-31",
- "fetched_at": "2026-12-31T23:22:08.515585+00:00",
- "credits_remaining": "1",
+ "slate_date": "2027-01-02",
+ "fetched_at": "2027-01-02T19:39:07.472064+00:00",
+ "credits_remaining": "469",
  "books": "fanduel",
- "prop_markets": "player_reception_yds_alternate,player_receptions_alternate,player_rush_yds_alternate,player_pass_yds_alternate,player_anytime_td,player_pass_tds_alternate,player_pass_rush_yds_alternate,player_rush_reception_yds,player_pass_tds,player_pass_rush_yds,player_reception_yds,player_rush_yds,player_receptions",
+ "prop_markets": "player_reception_yds_alternate,player_receptions_alternate,player_rush_yds_alternate,player_pass_yds_alternate,player_anytime_td,player_pass_tds_alternate,player_pass_rush_yds_alternate,player_rush_reception_yds,player_pass_tds,player_pass_rush_yds,player_reception_yds,player_rush_yds,player_receptions,player_pass_yds",
  "fanduel_has": [
   "player_1st_td",
   "player_anytime_td",
@@ -40,47 +40,47 @@
  ],
  "games": [
   {
-   "id": "be268ce293cf4fad1c0c867a3ca4c257",
+   "id": "c96a3e9e40569b4ed5a546dff131c61d",
    "sport_key": "americanfootball_nfl",
    "sport_title": "NFL",
-   "commence_time": "2027-01-01T01:16:00Z",
-   "home_team": "Cincinnati Bengals",
-   "away_team": "Baltimore Ravens",
+   "commence_time": "2027-01-02T21:31:00Z",
+   "home_team": "Jacksonville Jaguars",
+   "away_team": "Washington Commanders",
    "bookmakers": [
     {
      "key": "fanduel",
      "title": "FanDuel",
-     "last_update": "2026-12-31T23:21:52Z",
+     "last_update": "2027-01-02T19:39:00Z",
      "markets": [
       {
        "key": "spreads",
-       "last_update": "2026-12-31T23:21:52Z",
+       "last_update": "2027-01-02T19:39:00Z",
        "outcomes": [
         {
-         "name": "Baltimore Ravens",
-         "price": 100,
-         "point": 10.5
+         "name": "Jacksonville Jaguars",
+         "price": -110,
+         "point": -6.5
         },
         {
-         "name": "Cincinnati Bengals",
-         "price": -120,
-         "point": -10.5
+         "name": "Washington Commanders",
+         "price": -110,
+         "point": 6.5
         }
        ]
       },
       {
        "key": "totals",
-       "last_update": "2026-12-31T23:21:52Z",
+       "last_update": "2027-01-02T19:39:00Z",
        "outcomes": [
         {
          "name": "Over",
-         "price": -110,
-         "point": 51.5
+         "price": -105,
+         "point": 43.5
         },
         {
          "name": "Under",
-         "price": -110,
-         "point": 51.5
+         "price": -115,
+         "point": 43.5
         }
        ]
       }
@@ -94,2834 +94,5258 @@
      "markets": [
       {
        "key": "player_anytime_td",
-       "last_update": "2026-12-31T23:21:55Z",
+       "last_update": "2027-01-02T19:39:04Z",
        "outcomes": [
         {
          "name": "Yes",
-         "description": "Ja'Marr Chase",
-         "price": -155
+         "description": "Bhayshul Tuten",
+         "price": -105
         },
         {
          "name": "Yes",
-         "description": "Tee Higgins",
-         "price": -115
-        },
-        {
-         "name": "Yes",
-         "description": "Chase Brown",
-         "price": -110
-        },
-        {
-         "name": "Yes",
-         "description": "Derrick Henry",
-         "price": 125
-        },
-        {
-         "name": "Yes",
-         "description": "Samaje Perine",
+         "description": "Jacory Croskey-Merritt",
          "price": 120
         },
         {
          "name": "Yes",
-         "description": "Zay Flowers",
-         "price": 220
+         "description": "Parker Washington",
+         "price": 140
         },
         {
          "name": "Yes",
-         "description": "Justice Hill",
-         "price": 220
+         "description": "Jakobi Meyers",
+         "price": 200
         },
         {
          "name": "Yes",
-         "description": "Mike Gesicki",
-         "price": 220
+         "description": "Brenton Strange",
+         "price": 280
         },
         {
          "name": "Yes",
-         "description": "Ja'Kobi Lane",
-         "price": 270
+         "description": "Antonio Williams",
+         "price": 280
         },
         {
          "name": "Yes",
-         "description": "Mark Andrews",
-         "price": 390
+         "description": "J.K. Dobbins",
+         "price": 290
         },
         {
          "name": "Yes",
-         "description": "Joe Burrow",
-         "price": 460
+         "description": "Stefon Diggs",
+         "price": 300
         },
         {
          "name": "Yes",
-         "description": "Andrei Iosivas",
-         "price": 480
+         "description": "Josh Cameron",
+         "price": 370
         },
         {
          "name": "Yes",
-         "description": "Cincinnati Bengals Defense",
-         "price": 500
+         "description": "Chig Okonkwo",
+         "price": 370
         },
         {
          "name": "Yes",
-         "description": "Drew Sample",
-         "price": 600
+         "description": "Jayden Daniels",
+         "price": 420
         },
         {
          "name": "Yes",
-         "description": "Jack Endries",
-         "price": 600
+         "description": "Trevor Lawrence",
+         "price": 490
         },
         {
          "name": "Yes",
-         "description": "Baltimore Ravens Defense",
-         "price": 650
+         "description": "Austin Ekeler",
+         "price": 700
         },
         {
          "name": "Yes",
-         "description": "Matthew Hibner",
-         "price": 800
+         "description": "Chris Rodriguez Jr.",
+         "price": 750
         },
         {
          "name": "Yes",
-         "description": "Gage Larvadain",
+         "description": "Washington Commanders Defense",
          "price": 850
         },
         {
          "name": "Yes",
-         "description": "Dohnte Meyers",
+         "description": "Nate Boerkircher",
          "price": 900
         },
         {
          "name": "Yes",
-         "description": "Josh Cuevas",
-         "price": 950
+         "description": "Jacksonville Jaguars Defense",
+         "price": 1000
         },
         {
          "name": "Yes",
-         "description": "Jacoby Brissett",
-         "price": 950
+         "description": "Van Jefferson",
+         "price": 1000
         },
         {
          "name": "Yes",
-         "description": "Elijah Sarratt",
-         "price": 1400
+         "description": "Jauan Jennings",
+         "price": 1100
         },
         {
          "name": "Yes",
-         "description": "Cam Grandy",
-         "price": 1900
+         "description": "Travis Hunter",
+         "price": 1200
         },
         {
          "name": "Yes",
-         "description": "Colbie Young",
-         "price": 2000
+         "description": "Rachaad White",
+         "price": 1200
         },
         {
          "name": "Yes",
-         "description": "Devin Duvernay",
-         "price": 2200
+         "description": "Ben Sinnott",
+         "price": 1300
         },
         {
          "name": "Yes",
-         "description": "Tahj Brooks",
+         "description": "CJ Williams",
+         "price": 1700
+        },
+        {
+         "name": "Yes",
+         "description": "Ameer Abdullah",
          "price": 2700
         },
         {
          "name": "Yes",
-         "description": "Nick Vannett",
+         "description": "LeQuint Allen Jr.",
          "price": 2700
         },
         {
          "name": "Yes",
-         "description": "Adam Randall",
+         "description": "Colson Yankoff",
+         "price": 2700
+        },
+        {
+         "name": "Yes",
+         "description": "John Bates",
+         "price": 2700
+        },
+        {
+         "name": "Yes",
+         "description": "Quintin Morris",
          "price": 4000
         },
         {
          "name": "Yes",
-         "description": "Rasheen Ali",
+         "description": "Tanner Koziol",
          "price": 4000
+        },
+        {
+         "name": "Yes",
+         "description": "Jaden Bradley",
+         "price": 4500
         }
        ]
       },
       {
        "key": "player_pass_rush_yds",
-       "last_update": "2026-12-31T23:21:55Z",
+       "last_update": "2027-01-02T19:39:04Z",
        "outcomes": [
         {
          "name": "Over",
-         "description": "Jacoby Brissett",
+         "description": "Jayden Daniels",
          "price": -113,
-         "point": 250.5
+         "point": 241.5
         },
         {
          "name": "Under",
-         "description": "Jacoby Brissett",
+         "description": "Jayden Daniels",
          "price": -113,
-         "point": 250.5
+         "point": 241.5
         },
         {
          "name": "Over",
-         "description": "Joe Burrow",
+         "description": "Trevor Lawrence",
          "price": -113,
-         "point": 292.5
+         "point": 249.5
         },
         {
          "name": "Under",
-         "description": "Joe Burrow",
+         "description": "Trevor Lawrence",
          "price": -113,
-         "point": 292.5
+         "point": 249.5
         }
        ]
       },
       {
        "key": "player_pass_rush_yds_alternate",
-       "last_update": "2026-12-31T23:21:55Z",
+       "last_update": "2027-01-02T19:39:04Z",
        "outcomes": [
         {
          "name": "Over",
-         "description": "Jacoby Brissett",
-         "price": -1000,
+         "description": "Trevor Lawrence",
+         "price": -900,
          "point": 174.5
         },
         {
          "name": "Over",
-         "description": "Jacoby Brissett",
+         "description": "Trevor Lawrence",
          "price": -420,
          "point": 199.5
         },
         {
          "name": "Over",
-         "description": "Jacoby Brissett",
+         "description": "Trevor Lawrence",
          "price": -220,
          "point": 224.5
         },
         {
          "name": "Over",
-         "description": "Jacoby Brissett",
-         "price": -118,
+         "description": "Trevor Lawrence",
+         "price": -114,
          "point": 249.5
         },
         {
          "name": "Over",
-         "description": "Jacoby Brissett",
-         "price": 154,
+         "description": "Trevor Lawrence",
+         "price": 158,
          "point": 274.5
         },
         {
          "name": "Over",
-         "description": "Jacoby Brissett",
-         "price": 265,
+         "description": "Trevor Lawrence",
+         "price": 270,
          "point": 299.5
         },
         {
          "name": "Over",
-         "description": "Jacoby Brissett",
-         "price": 430,
+         "description": "Trevor Lawrence",
+         "price": 470,
          "point": 324.5
         },
         {
          "name": "Over",
-         "description": "Jacoby Brissett",
+         "description": "Trevor Lawrence",
          "price": 750,
          "point": 349.5
         },
         {
          "name": "Over",
-         "description": "Jacoby Brissett",
+         "description": "Trevor Lawrence",
          "price": 1200,
          "point": 374.5
         },
         {
          "name": "Over",
-         "description": "Joe Burrow",
-         "price": -1800,
+         "description": "Jayden Daniels",
+         "price": -800,
+         "point": 174.5
+        },
+        {
+         "name": "Over",
+         "description": "Jayden Daniels",
+         "price": -350,
          "point": 199.5
         },
         {
          "name": "Over",
-         "description": "Joe Burrow",
-         "price": -670,
+         "description": "Jayden Daniels",
+         "price": -180,
          "point": 224.5
         },
         {
          "name": "Over",
-         "description": "Joe Burrow",
-         "price": -330,
+         "description": "Jayden Daniels",
+         "price": 106,
          "point": 249.5
         },
         {
          "name": "Over",
-         "description": "Joe Burrow",
-         "price": -180,
+         "description": "Jayden Daniels",
+         "price": 194,
          "point": 274.5
         },
         {
          "name": "Over",
-         "description": "Joe Burrow",
-         "price": 102,
+         "description": "Jayden Daniels",
+         "price": 320,
          "point": 299.5
         },
         {
          "name": "Over",
-         "description": "Joe Burrow",
-         "price": 182,
+         "description": "Jayden Daniels",
+         "price": 580,
          "point": 324.5
         },
         {
          "name": "Over",
-         "description": "Joe Burrow",
-         "price": 310,
+         "description": "Jayden Daniels",
+         "price": 920,
          "point": 349.5
         },
         {
          "name": "Over",
-         "description": "Joe Burrow",
-         "price": 550,
+         "description": "Jayden Daniels",
+         "price": 1500,
          "point": 374.5
-        },
-        {
-         "name": "Over",
-         "description": "Joe Burrow",
-         "price": 880,
-         "point": 399.5
-        },
-        {
-         "name": "Over",
-         "description": "Joe Burrow",
-         "price": 1400,
-         "point": 424.5
         }
        ]
       },
       {
        "key": "player_pass_tds",
-       "last_update": "2026-12-31T23:21:55Z",
+       "last_update": "2027-01-02T19:39:04Z",
        "outcomes": [
         {
          "name": "Over",
-         "description": "Joe Burrow",
-         "price": -115,
-         "point": 2.5
+         "description": "Trevor Lawrence",
+         "price": -110,
+         "point": 1.5
         },
         {
          "name": "Under",
-         "description": "Joe Burrow",
-         "price": -113,
-         "point": 2.5
+         "description": "Trevor Lawrence",
+         "price": -118,
+         "point": 1.5
         },
         {
          "name": "Over",
-         "description": "Jacoby Brissett",
-         "price": 142,
-         "point": 1.5
+         "description": "Jayden Daniels",
+         "price": -265,
+         "point": 0.5
         },
         {
          "name": "Under",
-         "description": "Jacoby Brissett",
-         "price": -188,
-         "point": 1.5
+         "description": "Jayden Daniels",
+         "price": 195,
+         "point": 0.5
         }
        ]
       },
       {
        "key": "player_pass_tds_alternate",
-       "last_update": "2026-12-31T23:21:55Z",
+       "last_update": "2027-01-02T19:39:04Z",
        "outcomes": [
         {
          "name": "Over",
-         "description": "Jacoby Brissett",
-         "price": -420,
+         "description": "Trevor Lawrence",
+         "price": -700,
          "point": 0.5
         },
         {
          "name": "Over",
-         "description": "Jacoby Brissett",
-         "price": 140,
+         "description": "Trevor Lawrence",
+         "price": -112,
          "point": 1.5
         },
         {
          "name": "Over",
-         "description": "Jacoby Brissett",
-         "price": 550,
+         "description": "Trevor Lawrence",
+         "price": 350,
          "point": 2.5
         },
         {
          "name": "Over",
-         "description": "Joe Burrow",
-         "price": -470,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Joe Burrow",
-         "price": -118,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Joe Burrow",
-         "price": 280,
+         "description": "Trevor Lawrence",
+         "price": 1000,
          "point": 3.5
         },
         {
          "name": "Over",
-         "description": "Joe Burrow",
-         "price": 880,
-         "point": 4.5
+         "description": "Jayden Daniels",
+         "price": -270,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Jayden Daniels",
+         "price": 220,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Jayden Daniels",
+         "price": 850,
+         "point": 2.5
+        }
+       ]
+      },
+      {
+       "key": "player_pass_yds",
+       "last_update": "2027-01-02T19:39:04Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Jayden Daniels",
+         "price": -113,
+         "point": 208.5
+        },
+        {
+         "name": "Under",
+         "description": "Jayden Daniels",
+         "price": -113,
+         "point": 208.5
+        },
+        {
+         "name": "Over",
+         "description": "Trevor Lawrence",
+         "price": -113,
+         "point": 232.5
+        },
+        {
+         "name": "Under",
+         "description": "Trevor Lawrence",
+         "price": -113,
+         "point": 232.5
         }
        ]
       },
       {
        "key": "player_pass_yds_alternate",
-       "last_update": "2026-12-31T23:21:55Z",
+       "last_update": "2027-01-02T19:39:04Z",
        "outcomes": [
         {
          "name": "Over",
-         "description": "Jacoby Brissett",
-         "price": -1800,
+         "description": "Trevor Lawrence",
+         "price": -1450,
          "point": 149.5
         },
         {
          "name": "Over",
-         "description": "Jacoby Brissett",
-         "price": -650,
+         "description": "Trevor Lawrence",
+         "price": -550,
          "point": 174.5
         },
         {
          "name": "Over",
-         "description": "Jacoby Brissett",
-         "price": -310,
+         "description": "Trevor Lawrence",
+         "price": -275,
          "point": 199.5
         },
         {
          "name": "Over",
-         "description": "Jacoby Brissett",
-         "price": -160,
+         "description": "Trevor Lawrence",
+         "price": -140,
          "point": 224.5
         },
         {
          "name": "Over",
-         "description": "Jacoby Brissett",
-         "price": 116,
+         "description": "Trevor Lawrence",
+         "price": 130,
          "point": 249.5
         },
         {
          "name": "Over",
-         "description": "Jacoby Brissett",
-         "price": 200,
+         "description": "Trevor Lawrence",
+         "price": 225,
          "point": 274.5
         },
         {
          "name": "Over",
-         "description": "Jacoby Brissett",
-         "price": 350,
-         "point": 299.5
-        },
-        {
-         "name": "Over",
-         "description": "Jacoby Brissett",
-         "price": 580,
-         "point": 324.5
-        },
-        {
-         "name": "Over",
-         "description": "Jacoby Brissett",
-         "price": 920,
-         "point": 349.5
-        },
-        {
-         "name": "Over",
-         "description": "Jacoby Brissett",
-         "price": 1400,
-         "point": 374.5
-        },
-        {
-         "name": "Over",
-         "description": "Joe Burrow",
-         "price": -1200,
-         "point": 199.5
-        },
-        {
-         "name": "Over",
-         "description": "Joe Burrow",
-         "price": -500,
-         "point": 224.5
-        },
-        {
-         "name": "Over",
-         "description": "Joe Burrow",
-         "price": -250,
-         "point": 249.5
-        },
-        {
-         "name": "Over",
-         "description": "Joe Burrow",
-         "price": -136,
-         "point": 274.5
-        },
-        {
-         "name": "Over",
-         "description": "Joe Burrow",
-         "price": 134,
-         "point": 299.5
-        },
-        {
-         "name": "Over",
-         "description": "Joe Burrow",
-         "price": 230,
-         "point": 324.5
-        },
-        {
-         "name": "Over",
-         "description": "Joe Burrow",
+         "description": "Trevor Lawrence",
          "price": 400,
+         "point": 299.5
+        },
+        {
+         "name": "Over",
+         "description": "Trevor Lawrence",
+         "price": 640,
+         "point": 324.5
+        },
+        {
+         "name": "Over",
+         "description": "Trevor Lawrence",
+         "price": 1100,
          "point": 349.5
         },
         {
          "name": "Over",
-         "description": "Joe Burrow",
-         "price": 680,
+         "description": "Trevor Lawrence",
+         "price": 1700,
          "point": 374.5
         },
         {
          "name": "Over",
-         "description": "Joe Burrow",
-         "price": 1100,
-         "point": 399.5
+         "description": "Jayden Daniels",
+         "price": -670,
+         "point": 149.5
+        },
+        {
+         "name": "Over",
+         "description": "Jayden Daniels",
+         "price": -290,
+         "point": 174.5
+        },
+        {
+         "name": "Over",
+         "description": "Jayden Daniels",
+         "price": -146,
+         "point": 199.5
+        },
+        {
+         "name": "Over",
+         "description": "Jayden Daniels",
+         "price": 132,
+         "point": 224.5
+        },
+        {
+         "name": "Over",
+         "description": "Jayden Daniels",
+         "price": 235,
+         "point": 249.5
+        },
+        {
+         "name": "Over",
+         "description": "Jayden Daniels",
+         "price": 410,
+         "point": 274.5
+        },
+        {
+         "name": "Over",
+         "description": "Jayden Daniels",
+         "price": 750,
+         "point": 299.5
+        },
+        {
+         "name": "Over",
+         "description": "Jayden Daniels",
+         "price": 1200,
+         "point": 324.5
         }
        ]
       },
       {
        "key": "player_reception_yds",
-       "last_update": "2026-12-31T23:21:55Z",
+       "last_update": "2027-01-02T19:39:04Z",
        "outcomes": [
         {
          "name": "Over",
-         "description": "Andrei Iosivas",
-         "price": -113,
-         "point": 10.5
-        },
-        {
-         "name": "Under",
-         "description": "Andrei Iosivas",
-         "price": -113,
-         "point": 10.5
-        },
-        {
-         "name": "Over",
-         "description": "Tee Higgins",
-         "price": -113,
-         "point": 68.5
-        },
-        {
-         "name": "Under",
-         "description": "Tee Higgins",
-         "price": -113,
-         "point": 68.5
-        },
-        {
-         "name": "Over",
-         "description": "Elijah Sarratt",
-         "price": -102,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Elijah Sarratt",
-         "price": -125,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Mark Andrews",
-         "price": -113,
-         "point": 25.5
-        },
-        {
-         "name": "Under",
-         "description": "Mark Andrews",
-         "price": -113,
-         "point": 25.5
-        },
-        {
-         "name": "Over",
-         "description": "Zay Flowers",
-         "price": -113,
-         "point": 76.5
-        },
-        {
-         "name": "Under",
-         "description": "Zay Flowers",
-         "price": -113,
-         "point": 76.5
-        },
-        {
-         "name": "Over",
-         "description": "Mike Gesicki",
-         "price": -113,
-         "point": 17.5
-        },
-        {
-         "name": "Under",
-         "description": "Mike Gesicki",
-         "price": -113,
-         "point": 17.5
-        },
-        {
-         "name": "Over",
-         "description": "Dohnte Meyers",
-         "price": -113,
-         "point": 7.5
-        },
-        {
-         "name": "Under",
-         "description": "Dohnte Meyers",
-         "price": -113,
-         "point": 7.5
-        },
-        {
-         "name": "Over",
-         "description": "Chase Brown",
-         "price": -113,
-         "point": 19.5
-        },
-        {
-         "name": "Under",
-         "description": "Chase Brown",
-         "price": -113,
-         "point": 19.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Kobi Lane",
-         "price": -113,
-         "point": 49.5
-        },
-        {
-         "name": "Under",
-         "description": "Ja'Kobi Lane",
-         "price": -113,
-         "point": 49.5
-        },
-        {
-         "name": "Over",
-         "description": "Justice Hill",
-         "price": -113,
-         "point": 18.5
-        },
-        {
-         "name": "Under",
-         "description": "Justice Hill",
-         "price": -113,
-         "point": 18.5
-        },
-        {
-         "name": "Over",
-         "description": "Samaje Perine",
-         "price": -113,
-         "point": 9.5
-        },
-        {
-         "name": "Under",
-         "description": "Samaje Perine",
-         "price": -113,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Marr Chase",
-         "price": -113,
-         "point": 85.5
-        },
-        {
-         "name": "Under",
-         "description": "Ja'Marr Chase",
-         "price": -113,
-         "point": 85.5
-        },
-        {
-         "name": "Over",
-         "description": "Jack Endries",
-         "price": -120,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Jack Endries",
+         "description": "Van Jefferson",
          "price": -106,
          "point": 8.5
         },
         {
-         "name": "Over",
-         "description": "Drew Sample",
-         "price": -106,
-         "point": 7.5
-        },
-        {
          "name": "Under",
-         "description": "Drew Sample",
+         "description": "Van Jefferson",
          "price": -120,
-         "point": 7.5
+         "point": 8.5
         },
         {
          "name": "Over",
-         "description": "Derrick Henry",
-         "price": -113,
-         "point": 7.5
+         "description": "Travis Hunter",
+         "price": 114,
+         "point": 3.5
         },
         {
          "name": "Under",
-         "description": "Derrick Henry",
-         "price": -113,
-         "point": 7.5
+         "description": "Travis Hunter",
+         "price": -146,
+         "point": 3.5
         },
         {
          "name": "Over",
-         "description": "Josh Cuevas",
-         "price": -113,
-         "point": 7.5
+         "description": "Rachaad White",
+         "price": -106,
+         "point": 4.5
         },
         {
          "name": "Under",
-         "description": "Josh Cuevas",
-         "price": -113,
-         "point": 7.5
+         "description": "Rachaad White",
+         "price": -120,
+         "point": 4.5
         },
         {
          "name": "Over",
-         "description": "Matthew Hibner",
+         "description": "Jauan Jennings",
          "price": -113,
-         "point": 13.5
+         "point": 3.5
         },
         {
          "name": "Under",
-         "description": "Matthew Hibner",
+         "description": "Jauan Jennings",
          "price": -113,
-         "point": 13.5
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Ben Sinnott",
+         "price": -113,
+         "point": 8.5
+        },
+        {
+         "name": "Under",
+         "description": "Ben Sinnott",
+         "price": -113,
+         "point": 8.5
+        },
+        {
+         "name": "Over",
+         "description": "Jacory Croskey-Merritt",
+         "price": -113,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Jacory Croskey-Merritt",
+         "price": -113,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Cameron",
+         "price": -113,
+         "point": 23.5
+        },
+        {
+         "name": "Under",
+         "description": "Josh Cameron",
+         "price": -113,
+         "point": 23.5
+        },
+        {
+         "name": "Over",
+         "description": "Chig Okonkwo",
+         "price": -113,
+         "point": 29.5
+        },
+        {
+         "name": "Under",
+         "description": "Chig Okonkwo",
+         "price": -113,
+         "point": 29.5
+        },
+        {
+         "name": "Over",
+         "description": "Stefon Diggs",
+         "price": -113,
+         "point": 42.5
+        },
+        {
+         "name": "Under",
+         "description": "Stefon Diggs",
+         "price": -113,
+         "point": 42.5
+        },
+        {
+         "name": "Over",
+         "description": "Antonio Williams",
+         "price": -113,
+         "point": 54.5
+        },
+        {
+         "name": "Under",
+         "description": "Antonio Williams",
+         "price": -113,
+         "point": 54.5
+        },
+        {
+         "name": "Over",
+         "description": "Brenton Strange",
+         "price": -113,
+         "point": 35.5
+        },
+        {
+         "name": "Under",
+         "description": "Brenton Strange",
+         "price": -113,
+         "point": 35.5
+        },
+        {
+         "name": "Over",
+         "description": "Parker Washington",
+         "price": -113,
+         "point": 71.5
+        },
+        {
+         "name": "Under",
+         "description": "Parker Washington",
+         "price": -113,
+         "point": 71.5
+        },
+        {
+         "name": "Over",
+         "description": "Jakobi Meyers",
+         "price": -113,
+         "point": 46.5
+        },
+        {
+         "name": "Under",
+         "description": "Jakobi Meyers",
+         "price": -113,
+         "point": 46.5
+        },
+        {
+         "name": "Over",
+         "description": "Austin Ekeler",
+         "price": -113,
+         "point": 11.5
+        },
+        {
+         "name": "Under",
+         "description": "Austin Ekeler",
+         "price": -113,
+         "point": 11.5
+        },
+        {
+         "name": "Over",
+         "description": "Nate Boerkircher",
+         "price": -113,
+         "point": 6.5
+        },
+        {
+         "name": "Under",
+         "description": "Nate Boerkircher",
+         "price": -113,
+         "point": 6.5
+        },
+        {
+         "name": "Over",
+         "description": "Bhayshul Tuten",
+         "price": -113,
+         "point": 8.5
+        },
+        {
+         "name": "Under",
+         "description": "Bhayshul Tuten",
+         "price": -113,
+         "point": 8.5
         }
        ]
       },
       {
        "key": "player_reception_yds_alternate",
-       "last_update": "2026-12-31T23:21:55Z",
+       "last_update": "2027-01-02T19:39:04Z",
        "outcomes": [
         {
          "name": "Over",
-         "description": "Andrei Iosivas",
-         "price": -230,
-         "point": 4.5
-        },
-        {
-         "name": "Over",
-         "description": "Andrei Iosivas",
-         "price": -125,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Andrei Iosivas",
-         "price": 130,
-         "point": 14.5
-        },
-        {
-         "name": "Over",
-         "description": "Andrei Iosivas",
-         "price": 194,
-         "point": 19.5
-        },
-        {
-         "name": "Over",
-         "description": "Andrei Iosivas",
-         "price": 270,
-         "point": 24.5
-        },
-        {
-         "name": "Over",
-         "description": "Andrei Iosivas",
-         "price": 370,
-         "point": 29.5
-        },
-        {
-         "name": "Over",
-         "description": "Andrei Iosivas",
-         "price": 640,
-         "point": 39.5
-        },
-        {
-         "name": "Over",
-         "description": "Elijah Sarratt",
-         "price": 108,
-         "point": 4.5
-        },
-        {
-         "name": "Over",
-         "description": "Elijah Sarratt",
-         "price": 198,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Elijah Sarratt",
-         "price": 320,
-         "point": 14.5
-        },
-        {
-         "name": "Over",
-         "description": "Elijah Sarratt",
-         "price": 490,
-         "point": 19.5
-        },
-        {
-         "name": "Over",
-         "description": "Elijah Sarratt",
-         "price": 700,
-         "point": 24.5
-        },
-        {
-         "name": "Over",
-         "description": "Elijah Sarratt",
-         "price": 920,
-         "point": 29.5
-        },
-        {
-         "name": "Over",
-         "description": "Chase Brown",
-         "price": -900,
-         "point": 4.5
-        },
-        {
-         "name": "Over",
-         "description": "Chase Brown",
-         "price": -360,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Chase Brown",
-         "price": -200,
-         "point": 14.5
-        },
-        {
-         "name": "Over",
-         "description": "Chase Brown",
-         "price": -114,
-         "point": 19.5
-        },
-        {
-         "name": "Over",
-         "description": "Chase Brown",
-         "price": 132,
-         "point": 24.5
-        },
-        {
-         "name": "Over",
-         "description": "Chase Brown",
-         "price": 194,
-         "point": 29.5
-        },
-        {
-         "name": "Over",
-         "description": "Chase Brown",
-         "price": 350,
-         "point": 39.5
-        },
-        {
-         "name": "Over",
-         "description": "Chase Brown",
-         "price": 580,
-         "point": 49.5
-        },
-        {
-         "name": "Over",
-         "description": "Chase Brown",
-         "price": 880,
-         "point": 59.5
-        },
-        {
-         "name": "Over",
-         "description": "Chase Brown",
-         "price": 1280,
-         "point": 69.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Marr Chase",
-         "price": -1450,
-         "point": 39.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Marr Chase",
-         "price": -670,
-         "point": 49.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Marr Chase",
-         "price": -360,
-         "point": 59.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Marr Chase",
-         "price": -230,
-         "point": 69.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Marr Chase",
-         "price": -146,
-         "point": 79.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Marr Chase",
-         "price": 104,
-         "point": 89.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Marr Chase",
-         "price": 154,
-         "point": 99.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Marr Chase",
-         "price": 210,
-         "point": 109.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Marr Chase",
-         "price": 350,
-         "point": 124.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Marr Chase",
-         "price": 700,
-         "point": 149.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Marr Chase",
-         "price": 1280,
-         "point": 174.5
-        },
-        {
-         "name": "Over",
-         "description": "Zay Flowers",
-         "price": -1600,
-         "point": 29.5
-        },
-        {
-         "name": "Over",
-         "description": "Zay Flowers",
-         "price": -670,
-         "point": 39.5
-        },
-        {
-         "name": "Over",
-         "description": "Zay Flowers",
-         "price": -390,
-         "point": 49.5
-        },
-        {
-         "name": "Over",
-         "description": "Zay Flowers",
-         "price": -240,
-         "point": 59.5
-        },
-        {
-         "name": "Over",
-         "description": "Zay Flowers",
-         "price": -154,
-         "point": 69.5
-        },
-        {
-         "name": "Over",
-         "description": "Zay Flowers",
-         "price": 100,
-         "point": 79.5
-        },
-        {
-         "name": "Over",
-         "description": "Zay Flowers",
-         "price": 144,
-         "point": 89.5
-        },
-        {
-         "name": "Over",
-         "description": "Zay Flowers",
-         "price": 200,
-         "point": 99.5
-        },
-        {
-         "name": "Over",
-         "description": "Zay Flowers",
-         "price": 280,
-         "point": 109.5
-        },
-        {
-         "name": "Over",
-         "description": "Zay Flowers",
-         "price": 450,
-         "point": 124.5
-        },
-        {
-         "name": "Over",
-         "description": "Zay Flowers",
-         "price": 880,
-         "point": 149.5
-        },
-        {
-         "name": "Over",
-         "description": "Zay Flowers",
-         "price": 1700,
-         "point": 174.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Kobi Lane",
-         "price": -1400,
-         "point": 14.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Kobi Lane",
-         "price": -700,
-         "point": 19.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Kobi Lane",
-         "price": -470,
-         "point": 24.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Kobi Lane",
-         "price": -320,
-         "point": 29.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Kobi Lane",
+         "description": "Ben Sinnott",
          "price": -188,
-         "point": 39.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Kobi Lane",
-         "price": -114,
-         "point": 49.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Kobi Lane",
-         "price": 138,
-         "point": 59.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Kobi Lane",
-         "price": 200,
-         "point": 69.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Kobi Lane",
-         "price": 290,
-         "point": 79.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Kobi Lane",
-         "price": 410,
-         "point": 89.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Kobi Lane",
-         "price": 580,
-         "point": 99.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Kobi Lane",
-         "price": 750,
-         "point": 109.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Kobi Lane",
-         "price": 1200,
-         "point": 124.5
-        },
-        {
-         "name": "Over",
-         "description": "Mike Gesicki",
-         "price": -500,
          "point": 4.5
         },
         {
          "name": "Over",
-         "description": "Mike Gesicki",
-         "price": -260,
+         "description": "Ben Sinnott",
+         "price": 100,
          "point": 9.5
         },
         {
          "name": "Over",
-         "description": "Mike Gesicki",
-         "price": -154,
+         "description": "Ben Sinnott",
+         "price": 162,
          "point": 14.5
         },
         {
          "name": "Over",
-         "description": "Mike Gesicki",
-         "price": 104,
+         "description": "Ben Sinnott",
+         "price": 235,
          "point": 19.5
         },
         {
          "name": "Over",
-         "description": "Mike Gesicki",
-         "price": 154,
+         "description": "Ben Sinnott",
+         "price": 350,
          "point": 24.5
         },
         {
          "name": "Over",
-         "description": "Mike Gesicki",
-         "price": 225,
+         "description": "Ben Sinnott",
+         "price": 490,
          "point": 29.5
         },
         {
          "name": "Over",
-         "description": "Mike Gesicki",
-         "price": 410,
+         "description": "Ben Sinnott",
+         "price": 880,
          "point": 39.5
         },
         {
          "name": "Over",
-         "description": "Mike Gesicki",
-         "price": 750,
+         "description": "Jakobi Meyers",
+         "price": -1200,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "Jakobi Meyers",
+         "price": -670,
+         "point": 19.5
+        },
+        {
+         "name": "Over",
+         "description": "Jakobi Meyers",
+         "price": -420,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "Jakobi Meyers",
+         "price": -300,
+         "point": 29.5
+        },
+        {
+         "name": "Over",
+         "description": "Jakobi Meyers",
+         "price": -162,
+         "point": 39.5
+        },
+        {
+         "name": "Over",
+         "description": "Jakobi Meyers",
+         "price": 102,
          "point": 49.5
         },
         {
          "name": "Over",
-         "description": "Mike Gesicki",
-         "price": 1200,
+         "description": "Jakobi Meyers",
+         "price": 158,
          "point": 59.5
         },
         {
          "name": "Over",
-         "description": "Mike Gesicki",
-         "price": 1700,
+         "description": "Jakobi Meyers",
+         "price": 225,
          "point": 69.5
         },
         {
          "name": "Over",
-         "description": "Tee Higgins",
+         "description": "Jakobi Meyers",
+         "price": 320,
+         "point": 79.5
+        },
+        {
+         "name": "Over",
+         "description": "Jakobi Meyers",
+         "price": 470,
+         "point": 89.5
+        },
+        {
+         "name": "Over",
+         "description": "Jakobi Meyers",
+         "price": 640,
+         "point": 99.5
+        },
+        {
+         "name": "Over",
+         "description": "Jakobi Meyers",
+         "price": 880,
+         "point": 109.5
+        },
+        {
+         "name": "Over",
+         "description": "Jakobi Meyers",
+         "price": 1260,
+         "point": 124.5
+        },
+        {
+         "name": "Over",
+         "description": "Antonio Williams",
+         "price": -1200,
+         "point": 19.5
+        },
+        {
+         "name": "Over",
+         "description": "Antonio Williams",
+         "price": -700,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "Antonio Williams",
+         "price": -470,
+         "point": 29.5
+        },
+        {
+         "name": "Over",
+         "description": "Antonio Williams",
+         "price": -245,
+         "point": 39.5
+        },
+        {
+         "name": "Over",
+         "description": "Antonio Williams",
+         "price": -140,
+         "point": 49.5
+        },
+        {
+         "name": "Over",
+         "description": "Antonio Williams",
+         "price": 114,
+         "point": 59.5
+        },
+        {
+         "name": "Over",
+         "description": "Antonio Williams",
+         "price": 174,
+         "point": 69.5
+        },
+        {
+         "name": "Over",
+         "description": "Antonio Williams",
+         "price": 250,
+         "point": 79.5
+        },
+        {
+         "name": "Over",
+         "description": "Antonio Williams",
+         "price": 360,
+         "point": 89.5
+        },
+        {
+         "name": "Over",
+         "description": "Antonio Williams",
+         "price": 520,
+         "point": 99.5
+        },
+        {
+         "name": "Over",
+         "description": "Antonio Williams",
+         "price": 700,
+         "point": 109.5
+        },
+        {
+         "name": "Over",
+         "description": "Antonio Williams",
+         "price": 1100,
+         "point": 124.5
+        },
+        {
+         "name": "Over",
+         "description": "Rachaad White",
+         "price": -108,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Rachaad White",
+         "price": 200,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Rachaad White",
+         "price": 360,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "Rachaad White",
+         "price": 550,
+         "point": 19.5
+        },
+        {
+         "name": "Over",
+         "description": "Rachaad White",
+         "price": 800,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "Travis Hunter",
+         "price": 122,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Travis Hunter",
+         "price": 200,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Travis Hunter",
+         "price": 310,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "Travis Hunter",
+         "price": 430,
+         "point": 19.5
+        },
+        {
+         "name": "Over",
+         "description": "Travis Hunter",
+         "price": 630,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "Travis Hunter",
+         "price": 750,
+         "point": 29.5
+        },
+        {
+         "name": "Over",
+         "description": "Stefon Diggs",
+         "price": -1100,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "Stefon Diggs",
+         "price": -600,
+         "point": 19.5
+        },
+        {
+         "name": "Over",
+         "description": "Stefon Diggs",
+         "price": -390,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "Stefon Diggs",
+         "price": -260,
+         "point": 29.5
+        },
+        {
+         "name": "Over",
+         "description": "Stefon Diggs",
+         "price": -136,
+         "point": 39.5
+        },
+        {
+         "name": "Over",
+         "description": "Stefon Diggs",
+         "price": 128,
+         "point": 49.5
+        },
+        {
+         "name": "Over",
+         "description": "Stefon Diggs",
+         "price": 205,
+         "point": 59.5
+        },
+        {
+         "name": "Over",
+         "description": "Stefon Diggs",
+         "price": 310,
+         "point": 69.5
+        },
+        {
+         "name": "Over",
+         "description": "Stefon Diggs",
+         "price": 470,
+         "point": 79.5
+        },
+        {
+         "name": "Over",
+         "description": "Stefon Diggs",
+         "price": 640,
+         "point": 89.5
+        },
+        {
+         "name": "Over",
+         "description": "Stefon Diggs",
+         "price": 880,
+         "point": 99.5
+        },
+        {
+         "name": "Over",
+         "description": "Stefon Diggs",
+         "price": 1200,
+         "point": 109.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Cameron",
+         "price": -850,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Cameron",
+         "price": -400,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Cameron",
+         "price": -245,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Cameron",
+         "price": -158,
+         "point": 19.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Cameron",
+         "price": -106,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Cameron",
+         "price": 130,
+         "point": 29.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Cameron",
+         "price": 225,
+         "point": 39.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Cameron",
+         "price": 370,
+         "point": 49.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Cameron",
+         "price": 580,
+         "point": 59.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Cameron",
+         "price": 880,
+         "point": 69.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Cameron",
+         "price": 1260,
+         "point": 79.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Cameron",
+         "price": 1700,
+         "point": 89.5
+        },
+        {
+         "name": "Over",
+         "description": "Brenton Strange",
+         "price": -1200,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Brenton Strange",
+         "price": -600,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "Brenton Strange",
+         "price": -350,
+         "point": 19.5
+        },
+        {
+         "name": "Over",
+         "description": "Brenton Strange",
+         "price": -245,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "Brenton Strange",
+         "price": -168,
+         "point": 29.5
+        },
+        {
+         "name": "Over",
+         "description": "Brenton Strange",
+         "price": 112,
+         "point": 39.5
+        },
+        {
+         "name": "Over",
+         "description": "Brenton Strange",
+         "price": 188,
+         "point": 49.5
+        },
+        {
+         "name": "Over",
+         "description": "Brenton Strange",
+         "price": 300,
+         "point": 59.5
+        },
+        {
+         "name": "Over",
+         "description": "Brenton Strange",
+         "price": 450,
+         "point": 69.5
+        },
+        {
+         "name": "Over",
+         "description": "Brenton Strange",
+         "price": 680,
+         "point": 79.5
+        },
+        {
+         "name": "Over",
+         "description": "Brenton Strange",
+         "price": 920,
+         "point": 89.5
+        },
+        {
+         "name": "Over",
+         "description": "Brenton Strange",
+         "price": 1280,
+         "point": 99.5
+        },
+        {
+         "name": "Over",
+         "description": "Parker Washington",
          "price": -1600,
          "point": 24.5
         },
         {
          "name": "Over",
-         "description": "Tee Higgins",
-         "price": -1100,
+         "description": "Parker Washington",
+         "price": -1000,
          "point": 29.5
         },
         {
          "name": "Over",
-         "description": "Tee Higgins",
-         "price": -470,
+         "description": "Parker Washington",
+         "price": -490,
          "point": 39.5
         },
         {
          "name": "Over",
-         "description": "Tee Higgins",
-         "price": -275,
+         "description": "Parker Washington",
+         "price": -290,
          "point": 49.5
         },
         {
          "name": "Over",
-         "description": "Tee Higgins",
-         "price": -172,
+         "description": "Parker Washington",
+         "price": -188,
          "point": 59.5
         },
         {
          "name": "Over",
-         "description": "Tee Higgins",
-         "price": -112,
+         "description": "Parker Washington",
+         "price": -122,
          "point": 69.5
         },
         {
          "name": "Over",
-         "description": "Tee Higgins",
-         "price": 134,
+         "description": "Parker Washington",
+         "price": 118,
          "point": 79.5
         },
         {
          "name": "Over",
-         "description": "Tee Higgins",
-         "price": 194,
+         "description": "Parker Washington",
+         "price": 172,
          "point": 89.5
         },
         {
          "name": "Over",
-         "description": "Tee Higgins",
-         "price": 265,
+         "description": "Parker Washington",
+         "price": 225,
          "point": 99.5
         },
         {
          "name": "Over",
-         "description": "Tee Higgins",
-         "price": 360,
+         "description": "Parker Washington",
+         "price": 310,
          "point": 109.5
         },
         {
          "name": "Over",
-         "description": "Tee Higgins",
-         "price": 580,
+         "description": "Parker Washington",
+         "price": 490,
          "point": 124.5
         },
         {
          "name": "Over",
-         "description": "Tee Higgins",
-         "price": 1100,
+         "description": "Parker Washington",
+         "price": 880,
          "point": 149.5
         },
         {
          "name": "Over",
-         "description": "Dohnte Meyers",
+         "description": "Parker Washington",
+         "price": 1500,
+         "point": 174.5
+        },
+        {
+         "name": "Over",
+         "description": "Nate Boerkircher",
          "price": -152,
          "point": 4.5
         },
         {
          "name": "Over",
-         "description": "Dohnte Meyers",
-         "price": 108,
+         "description": "Nate Boerkircher",
+         "price": 128,
          "point": 9.5
         },
         {
          "name": "Over",
-         "description": "Dohnte Meyers",
-         "price": 168,
-         "point": 14.5
-        },
-        {
-         "name": "Over",
-         "description": "Dohnte Meyers",
-         "price": 240,
-         "point": 19.5
-        },
-        {
-         "name": "Over",
-         "description": "Dohnte Meyers",
-         "price": 320,
-         "point": 24.5
-        },
-        {
-         "name": "Over",
-         "description": "Dohnte Meyers",
-         "price": 450,
-         "point": 29.5
-        },
-        {
-         "name": "Over",
-         "description": "Dohnte Meyers",
-         "price": 750,
-         "point": 39.5
-        },
-        {
-         "name": "Over",
-         "description": "Jack Endries",
-         "price": -240,
-         "point": 4.5
-        },
-        {
-         "name": "Over",
-         "description": "Jack Endries",
-         "price": -102,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Jack Endries",
-         "price": 174,
-         "point": 14.5
-        },
-        {
-         "name": "Over",
-         "description": "Jack Endries",
-         "price": 290,
-         "point": 19.5
-        },
-        {
-         "name": "Over",
-         "description": "Jack Endries",
-         "price": 450,
-         "point": 24.5
-        },
-        {
-         "name": "Over",
-         "description": "Jack Endries",
-         "price": 680,
-         "point": 29.5
-        },
-        {
-         "name": "Over",
-         "description": "Derrick Henry",
-         "price": -188,
-         "point": 4.5
-        },
-        {
-         "name": "Over",
-         "description": "Derrick Henry",
-         "price": 118,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Derrick Henry",
+         "description": "Nate Boerkircher",
          "price": 205,
          "point": 14.5
         },
         {
          "name": "Over",
-         "description": "Derrick Henry",
+         "description": "Nate Boerkircher",
          "price": 320,
          "point": 19.5
         },
         {
          "name": "Over",
-         "description": "Derrick Henry",
+         "description": "Nate Boerkircher",
          "price": 490,
          "point": 24.5
         },
         {
          "name": "Over",
-         "description": "Derrick Henry",
-         "price": 700,
+         "description": "Nate Boerkircher",
+         "price": 680,
          "point": 29.5
         },
         {
          "name": "Over",
-         "description": "Samaje Perine",
-         "price": -260,
+         "description": "Jacory Croskey-Merritt",
+         "price": 114,
          "point": 4.5
         },
         {
          "name": "Over",
-         "description": "Samaje Perine",
-         "price": -114,
+         "description": "Jacory Croskey-Merritt",
+         "price": 235,
          "point": 9.5
         },
         {
          "name": "Over",
-         "description": "Samaje Perine",
-         "price": 152,
+         "description": "Jacory Croskey-Merritt",
+         "price": 410,
          "point": 14.5
         },
         {
          "name": "Over",
-         "description": "Samaje Perine",
-         "price": 235,
+         "description": "Jacory Croskey-Merritt",
+         "price": 640,
          "point": 19.5
         },
         {
          "name": "Over",
-         "description": "Samaje Perine",
-         "price": 360,
+         "description": "Jacory Croskey-Merritt",
+         "price": 920,
          "point": 24.5
         },
         {
          "name": "Over",
-         "description": "Samaje Perine",
-         "price": 520,
+         "description": "Austin Ekeler",
+         "price": -320,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Austin Ekeler",
+         "price": -144,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Austin Ekeler",
+         "price": 122,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "Austin Ekeler",
+         "price": 188,
+         "point": 19.5
+        },
+        {
+         "name": "Over",
+         "description": "Austin Ekeler",
+         "price": 270,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "Austin Ekeler",
+         "price": 390,
          "point": 29.5
         },
         {
          "name": "Over",
-         "description": "Samaje Perine",
-         "price": 920,
+         "description": "Austin Ekeler",
+         "price": 700,
          "point": 39.5
         },
         {
          "name": "Over",
-         "description": "Samaje Perine",
-         "price": 1500,
+         "description": "Chig Okonkwo",
+         "price": -850,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Chig Okonkwo",
+         "price": -440,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "Chig Okonkwo",
+         "price": -260,
+         "point": 19.5
+        },
+        {
+         "name": "Over",
+         "description": "Chig Okonkwo",
+         "price": -172,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "Chig Okonkwo",
+         "price": -114,
+         "point": 29.5
+        },
+        {
+         "name": "Over",
+         "description": "Chig Okonkwo",
+         "price": 174,
+         "point": 39.5
+        },
+        {
+         "name": "Over",
+         "description": "Chig Okonkwo",
+         "price": 300,
          "point": 49.5
         },
         {
          "name": "Over",
-         "description": "Drew Sample",
-         "price": -178,
-         "point": 4.5
-        },
-        {
-         "name": "Over",
-         "description": "Drew Sample",
-         "price": 124,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Drew Sample",
-         "price": 225,
-         "point": 14.5
-        },
-        {
-         "name": "Over",
-         "description": "Drew Sample",
-         "price": 370,
-         "point": 19.5
-        },
-        {
-         "name": "Over",
-         "description": "Drew Sample",
-         "price": 580,
-         "point": 24.5
-        },
-        {
-         "name": "Over",
-         "description": "Drew Sample",
-         "price": 850,
-         "point": 29.5
-        },
-        {
-         "name": "Over",
-         "description": "Josh Cuevas",
-         "price": -158,
-         "point": 4.5
-        },
-        {
-         "name": "Over",
-         "description": "Josh Cuevas",
-         "price": 116,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Josh Cuevas",
-         "price": 178,
-         "point": 14.5
-        },
-        {
-         "name": "Over",
-         "description": "Josh Cuevas",
-         "price": 270,
-         "point": 19.5
-        },
-        {
-         "name": "Over",
-         "description": "Josh Cuevas",
-         "price": 370,
-         "point": 24.5
-        },
-        {
-         "name": "Over",
-         "description": "Josh Cuevas",
+         "description": "Chig Okonkwo",
          "price": 520,
+         "point": 59.5
+        },
+        {
+         "name": "Over",
+         "description": "Chig Okonkwo",
+         "price": 800,
+         "point": 69.5
+        },
+        {
+         "name": "Over",
+         "description": "Chig Okonkwo",
+         "price": 1200,
+         "point": 79.5
+        },
+        {
+         "name": "Over",
+         "description": "Chig Okonkwo",
+         "price": 1700,
+         "point": 89.5
+        },
+        {
+         "name": "Over",
+         "description": "Jauan Jennings",
+         "price": -102,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Jauan Jennings",
+         "price": 164,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Jauan Jennings",
+         "price": 240,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "Jauan Jennings",
+         "price": 360,
+         "point": 19.5
+        },
+        {
+         "name": "Over",
+         "description": "Jauan Jennings",
+         "price": 490,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "Jauan Jennings",
+         "price": 630,
          "point": 29.5
         },
         {
          "name": "Over",
-         "description": "Josh Cuevas",
+         "description": "Jauan Jennings",
          "price": 880,
          "point": 39.5
         },
         {
          "name": "Over",
-         "description": "Justice Hill",
-         "price": -750,
+         "description": "Bhayshul Tuten",
+         "price": -215,
          "point": 4.5
         },
         {
          "name": "Over",
-         "description": "Justice Hill",
-         "price": -320,
+         "description": "Bhayshul Tuten",
+         "price": 102,
          "point": 9.5
         },
         {
          "name": "Over",
-         "description": "Justice Hill",
-         "price": -178,
+         "description": "Bhayshul Tuten",
+         "price": 178,
          "point": 14.5
         },
         {
          "name": "Over",
-         "description": "Justice Hill",
-         "price": -104,
+         "description": "Bhayshul Tuten",
+         "price": 270,
          "point": 19.5
         },
         {
          "name": "Over",
-         "description": "Justice Hill",
-         "price": 148,
+         "description": "Bhayshul Tuten",
+         "price": 400,
          "point": 24.5
         },
         {
          "name": "Over",
-         "description": "Justice Hill",
-         "price": 210,
+         "description": "Bhayshul Tuten",
+         "price": 580,
          "point": 29.5
         },
         {
          "name": "Over",
-         "description": "Justice Hill",
-         "price": 390,
+         "description": "Bhayshul Tuten",
+         "price": 920,
          "point": 39.5
         },
         {
          "name": "Over",
-         "description": "Justice Hill",
-         "price": 680,
-         "point": 49.5
-        },
-        {
-         "name": "Over",
-         "description": "Justice Hill",
-         "price": 1000,
-         "point": 59.5
-        },
-        {
-         "name": "Over",
-         "description": "Justice Hill",
-         "price": 1500,
-         "point": 69.5
-        },
-        {
-         "name": "Over",
-         "description": "Mark Andrews",
-         "price": -650,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Mark Andrews",
-         "price": -330,
-         "point": 14.5
-        },
-        {
-         "name": "Over",
-         "description": "Mark Andrews",
-         "price": -200,
-         "point": 19.5
-        },
-        {
-         "name": "Over",
-         "description": "Mark Andrews",
-         "price": -125,
-         "point": 24.5
-        },
-        {
-         "name": "Over",
-         "description": "Mark Andrews",
-         "price": 118,
-         "point": 29.5
-        },
-        {
-         "name": "Over",
-         "description": "Mark Andrews",
-         "price": 235,
-         "point": 39.5
-        },
-        {
-         "name": "Over",
-         "description": "Mark Andrews",
-         "price": 410,
-         "point": 49.5
-        },
-        {
-         "name": "Over",
-         "description": "Mark Andrews",
-         "price": 750,
-         "point": 59.5
-        },
-        {
-         "name": "Over",
-         "description": "Mark Andrews",
-         "price": 1200,
-         "point": 69.5
-        },
-        {
-         "name": "Over",
-         "description": "Mark Andrews",
-         "price": 1700,
-         "point": 79.5
-        },
-        {
-         "name": "Over",
-         "description": "Matthew Hibner",
-         "price": -390,
+         "description": "Van Jefferson",
+         "price": -166,
          "point": 4.5
         },
         {
          "name": "Over",
-         "description": "Matthew Hibner",
-         "price": -186,
+         "description": "Van Jefferson",
+         "price": 104,
          "point": 9.5
         },
         {
          "name": "Over",
-         "description": "Matthew Hibner",
-         "price": -102,
+         "description": "Van Jefferson",
+         "price": 162,
          "point": 14.5
         },
         {
          "name": "Over",
-         "description": "Matthew Hibner",
-         "price": 154,
+         "description": "Van Jefferson",
+         "price": 225,
          "point": 19.5
         },
         {
          "name": "Over",
-         "description": "Matthew Hibner",
-         "price": 230,
+         "description": "Van Jefferson",
+         "price": 310,
          "point": 24.5
         },
         {
          "name": "Over",
-         "description": "Matthew Hibner",
-         "price": 320,
+         "description": "Van Jefferson",
+         "price": 400,
          "point": 29.5
         },
         {
          "name": "Over",
-         "description": "Matthew Hibner",
+         "description": "Van Jefferson",
          "price": 640,
          "point": 39.5
+        },
+        {
+         "name": "Over",
+         "description": "Van Jefferson",
+         "price": 920,
+         "point": 49.5
         }
        ]
       },
       {
        "key": "player_receptions",
-       "last_update": "2026-12-31T23:21:55Z",
+       "last_update": "2027-01-02T19:39:04Z",
        "outcomes": [
         {
          "name": "Over",
-         "description": "Andrei Iosivas",
-         "price": 168,
+         "description": "Austin Ekeler",
+         "price": -114,
          "point": 1.5
         },
         {
          "name": "Under",
-         "description": "Andrei Iosivas",
-         "price": -230,
+         "description": "Austin Ekeler",
+         "price": -114,
          "point": 1.5
         },
         {
          "name": "Over",
-         "description": "Ja'Kobi Lane",
-         "price": -122,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Ja'Kobi Lane",
-         "price": -108,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Marr Chase",
-         "price": -158,
-         "point": 6.5
-        },
-        {
-         "name": "Under",
-         "description": "Ja'Marr Chase",
-         "price": 118,
-         "point": 6.5
-        },
-        {
-         "name": "Over",
-         "description": "Jack Endries",
-         "price": -102,
-         "point": 1.5
-        },
-        {
-         "name": "Under",
-         "description": "Jack Endries",
-         "price": -130,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Zay Flowers",
-         "price": 130,
-         "point": 6.5
-        },
-        {
-         "name": "Under",
-         "description": "Zay Flowers",
-         "price": -174,
-         "point": 6.5
-        },
-        {
-         "name": "Over",
-         "description": "Dohnte Meyers",
-         "price": -188,
-         "point": 0.5
-        },
-        {
-         "name": "Under",
-         "description": "Dohnte Meyers",
-         "price": 140,
-         "point": 0.5
-        },
-        {
-         "name": "Over",
-         "description": "Mike Gesicki",
-         "price": -172,
-         "point": 1.5
-        },
-        {
-         "name": "Under",
-         "description": "Mike Gesicki",
-         "price": 128,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Drew Sample",
-         "price": 120,
-         "point": 1.5
-        },
-        {
-         "name": "Under",
-         "description": "Drew Sample",
-         "price": -160,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Chase Brown",
-         "price": 116,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Chase Brown",
-         "price": -154,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Mark Andrews",
-         "price": 124,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Mark Andrews",
-         "price": -166,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Justice Hill",
-         "price": -148,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Justice Hill",
-         "price": 112,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Derrick Henry",
-         "price": 124,
-         "point": 1.5
-        },
-        {
-         "name": "Under",
-         "description": "Derrick Henry",
-         "price": -166,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Samaje Perine",
-         "price": -102,
-         "point": 1.5
-        },
-        {
-         "name": "Under",
-         "description": "Samaje Perine",
-         "price": -130,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Josh Cuevas",
+         "description": "Rachaad White",
          "price": -205,
          "point": 0.5
         },
         {
          "name": "Under",
-         "description": "Josh Cuevas",
+         "description": "Rachaad White",
          "price": 152,
          "point": 0.5
         },
         {
          "name": "Over",
-         "description": "Tee Higgins",
-         "price": -122,
+         "description": "Travis Hunter",
+         "price": -102,
+         "point": 0.5
+        },
+        {
+         "name": "Under",
+         "description": "Travis Hunter",
+         "price": -130,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Ben Sinnott",
+         "price": -250,
+         "point": 0.5
+        },
+        {
+         "name": "Under",
+         "description": "Ben Sinnott",
+         "price": 182,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Jacory Croskey-Merritt",
+         "price": -148,
+         "point": 0.5
+        },
+        {
+         "name": "Under",
+         "description": "Jacory Croskey-Merritt",
+         "price": 112,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Cameron",
+         "price": 118,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Josh Cameron",
+         "price": -158,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Antonio Williams",
+         "price": -118,
          "point": 4.5
         },
         {
          "name": "Under",
-         "description": "Tee Higgins",
-         "price": -108,
+         "description": "Antonio Williams",
+         "price": -112,
          "point": 4.5
         },
         {
          "name": "Over",
-         "description": "Matthew Hibner",
-         "price": -136,
+         "description": "Chig Okonkwo",
+         "price": 108,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Chig Okonkwo",
+         "price": -144,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Stefon Diggs",
+         "price": 116,
+         "point": 4.5
+        },
+        {
+         "name": "Under",
+         "description": "Stefon Diggs",
+         "price": -154,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Brenton Strange",
+         "price": 124,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Brenton Strange",
+         "price": -166,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Parker Washington",
+         "price": -144,
+         "point": 4.5
+        },
+        {
+         "name": "Under",
+         "description": "Parker Washington",
+         "price": 108,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Nate Boerkircher",
+         "price": -225,
+         "point": 0.5
+        },
+        {
+         "name": "Under",
+         "description": "Nate Boerkircher",
+         "price": 164,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Jakobi Meyers",
+         "price": 148,
+         "point": 4.5
+        },
+        {
+         "name": "Under",
+         "description": "Jakobi Meyers",
+         "price": -200,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Van Jefferson",
+         "price": -210,
+         "point": 0.5
+        },
+        {
+         "name": "Under",
+         "description": "Van Jefferson",
+         "price": 154,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Jauan Jennings",
+         "price": -128,
+         "point": 0.5
+        },
+        {
+         "name": "Under",
+         "description": "Jauan Jennings",
+         "price": -104,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Bhayshul Tuten",
+         "price": -108,
          "point": 1.5
         },
         {
          "name": "Under",
-         "description": "Matthew Hibner",
-         "price": 102,
+         "description": "Bhayshul Tuten",
+         "price": -122,
          "point": 1.5
         }
        ]
       },
       {
        "key": "player_receptions_alternate",
-       "last_update": "2026-12-31T23:21:55Z",
+       "last_update": "2027-01-02T19:39:04Z",
        "outcomes": [
         {
          "name": "Over",
-         "description": "Andrei Iosivas",
-         "price": -300,
-         "point": 0.5
-        },
-        {
-         "name": "Over",
-         "description": "Andrei Iosivas",
-         "price": 162,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Andrei Iosivas",
-         "price": 520,
+         "description": "Stefon Diggs",
+         "price": -490,
          "point": 2.5
         },
         {
          "name": "Over",
-         "description": "Tee Higgins",
-         "price": -800,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Tee Higgins",
-         "price": -280,
+         "description": "Stefon Diggs",
+         "price": -200,
          "point": 3.5
         },
         {
          "name": "Over",
-         "description": "Tee Higgins",
-         "price": -122,
+         "description": "Stefon Diggs",
+         "price": 114,
          "point": 4.5
         },
         {
          "name": "Over",
-         "description": "Tee Higgins",
-         "price": 164,
+         "description": "Stefon Diggs",
+         "price": 220,
          "point": 5.5
         },
         {
          "name": "Over",
-         "description": "Tee Higgins",
-         "price": 310,
+         "description": "Stefon Diggs",
+         "price": 400,
          "point": 6.5
         },
         {
          "name": "Over",
-         "description": "Tee Higgins",
-         "price": 580,
+         "description": "Stefon Diggs",
+         "price": 700,
          "point": 7.5
         },
         {
          "name": "Over",
-         "description": "Tee Higgins",
-         "price": 920,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Tee Higgins",
-         "price": 1500,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Kobi Lane",
-         "price": -1100,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Kobi Lane",
-         "price": -310,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Kobi Lane",
-         "price": -125,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Kobi Lane",
-         "price": 178,
-         "point": 4.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Kobi Lane",
-         "price": 350,
-         "point": 5.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Kobi Lane",
-         "price": 640,
-         "point": 6.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Kobi Lane",
+         "description": "Stefon Diggs",
          "price": 1200,
-         "point": 7.5
-        },
-        {
-         "name": "Over",
-         "description": "Mark Andrews",
-         "price": -650,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Mark Andrews",
-         "price": -205,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Mark Andrews",
-         "price": 122,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Mark Andrews",
-         "price": 270,
-         "point": 4.5
-        },
-        {
-         "name": "Over",
-         "description": "Mark Andrews",
-         "price": 520,
-         "point": 5.5
-        },
-        {
-         "name": "Over",
-         "description": "Mark Andrews",
-         "price": 920,
-         "point": 6.5
-        },
-        {
-         "name": "Over",
-         "description": "Mark Andrews",
-         "price": 1500,
-         "point": 7.5
-        },
-        {
-         "name": "Over",
-         "description": "Zay Flowers",
-         "price": -700,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Zay Flowers",
-         "price": -310,
-         "point": 4.5
-        },
-        {
-         "name": "Over",
-         "description": "Zay Flowers",
-         "price": -154,
-         "point": 5.5
-        },
-        {
-         "name": "Over",
-         "description": "Zay Flowers",
-         "price": 128,
-         "point": 6.5
-        },
-        {
-         "name": "Over",
-         "description": "Zay Flowers",
-         "price": 225,
-         "point": 7.5
-        },
-        {
-         "name": "Over",
-         "description": "Zay Flowers",
-         "price": 390,
          "point": 8.5
         },
         {
          "name": "Over",
-         "description": "Zay Flowers",
+         "description": "Rachaad White",
+         "price": -210,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Rachaad White",
+         "price": 225,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Rachaad White",
          "price": 640,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Zay Flowers",
-         "price": 1000,
-         "point": 10.5
-        },
-        {
-         "name": "Over",
-         "description": "Zay Flowers",
-         "price": 1500,
-         "point": 11.5
-        },
-        {
-         "name": "Over",
-         "description": "Dohnte Meyers",
-         "price": -188,
-         "point": 0.5
-        },
-        {
-         "name": "Over",
-         "description": "Dohnte Meyers",
-         "price": 260,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Dohnte Meyers",
-         "price": 800,
          "point": 2.5
         },
         {
          "name": "Over",
-         "description": "Jack Endries",
-         "price": -450,
+         "description": "Travis Hunter",
+         "price": -110,
          "point": 0.5
         },
         {
          "name": "Over",
-         "description": "Jack Endries",
+         "description": "Travis Hunter",
+         "price": 390,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Travis Hunter",
+         "price": 920,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Ben Sinnott",
+         "price": -250,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Ben Sinnott",
+         "price": 188,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Ben Sinnott",
+         "price": 550,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Van Jefferson",
+         "price": -215,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Van Jefferson",
+         "price": 200,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Van Jefferson",
+         "price": 550,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Chig Okonkwo",
+         "price": -750,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Chig Okonkwo",
+         "price": -245,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Chig Okonkwo",
          "price": 102,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Jack Endries",
-         "price": 300,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Jack Endries",
-         "price": 750,
          "point": 3.5
         },
         {
          "name": "Over",
-         "description": "Derrick Henry",
-         "price": -380,
-         "point": 0.5
-        },
-        {
-         "name": "Over",
-         "description": "Derrick Henry",
-         "price": 124,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Derrick Henry",
-         "price": 360,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Derrick Henry",
-         "price": 880,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Chase Brown",
-         "price": -550,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Chase Brown",
-         "price": -188,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Chase Brown",
-         "price": 126,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Chase Brown",
-         "price": 260,
+         "description": "Chig Okonkwo",
+         "price": 220,
          "point": 4.5
         },
         {
          "name": "Over",
-         "description": "Chase Brown",
-         "price": 490,
+         "description": "Chig Okonkwo",
+         "price": 410,
          "point": 5.5
         },
         {
          "name": "Over",
-         "description": "Chase Brown",
-         "price": 850,
+         "description": "Chig Okonkwo",
+         "price": 800,
          "point": 6.5
         },
         {
          "name": "Over",
-         "description": "Chase Brown",
+         "description": "Chig Okonkwo",
          "price": 1280,
          "point": 7.5
         },
         {
          "name": "Over",
-         "description": "Justice Hill",
-         "price": -440,
+         "description": "Josh Cameron",
+         "price": -1600,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Cameron",
+         "price": -260,
          "point": 1.5
         },
         {
          "name": "Over",
-         "description": "Justice Hill",
-         "price": -146,
+         "description": "Josh Cameron",
+         "price": 118,
          "point": 2.5
         },
         {
          "name": "Over",
-         "description": "Justice Hill",
-         "price": 168,
+         "description": "Josh Cameron",
+         "price": 280,
          "point": 3.5
         },
         {
          "name": "Over",
-         "description": "Justice Hill",
-         "price": 350,
+         "description": "Josh Cameron",
+         "price": 630,
          "point": 4.5
         },
         {
          "name": "Over",
-         "description": "Justice Hill",
-         "price": 680,
+         "description": "Josh Cameron",
+         "price": 1200,
          "point": 5.5
         },
         {
          "name": "Over",
-         "description": "Justice Hill",
-         "price": 1200,
-         "point": 6.5
-        },
-        {
-         "name": "Over",
-         "description": "Mike Gesicki",
+         "description": "Parker Washington",
          "price": -900,
-         "point": 0.5
-        },
-        {
-         "name": "Over",
-         "description": "Mike Gesicki",
-         "price": -172,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Mike Gesicki",
-         "price": 182,
          "point": 2.5
         },
         {
          "name": "Over",
-         "description": "Mike Gesicki",
-         "price": 430,
+         "description": "Parker Washington",
+         "price": -320,
          "point": 3.5
         },
         {
          "name": "Over",
-         "description": "Mike Gesicki",
-         "price": 880,
+         "description": "Parker Washington",
+         "price": -146,
          "point": 4.5
         },
         {
          "name": "Over",
-         "description": "Drew Sample",
-         "price": -320,
-         "point": 0.5
+         "description": "Parker Washington",
+         "price": 136,
+         "point": 5.5
         },
         {
          "name": "Over",
-         "description": "Drew Sample",
-         "price": 130,
-         "point": 1.5
+         "description": "Parker Washington",
+         "price": 240,
+         "point": 6.5
         },
         {
          "name": "Over",
-         "description": "Drew Sample",
-         "price": 360,
+         "description": "Parker Washington",
+         "price": 430,
+         "point": 7.5
+        },
+        {
+         "name": "Over",
+         "description": "Parker Washington",
+         "price": 750,
+         "point": 8.5
+        },
+        {
+         "name": "Over",
+         "description": "Parker Washington",
+         "price": 1200,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Antonio Williams",
+         "price": -700,
          "point": 2.5
         },
         {
          "name": "Over",
-         "description": "Drew Sample",
-         "price": 850,
+         "description": "Antonio Williams",
+         "price": -270,
          "point": 3.5
         },
         {
          "name": "Over",
-         "description": "Samaje Perine",
-         "price": -470,
+         "description": "Antonio Williams",
+         "price": -120,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Antonio Williams",
+         "price": 168,
+         "point": 5.5
+        },
+        {
+         "name": "Over",
+         "description": "Antonio Williams",
+         "price": 310,
+         "point": 6.5
+        },
+        {
+         "name": "Over",
+         "description": "Antonio Williams",
+         "price": 580,
+         "point": 7.5
+        },
+        {
+         "name": "Over",
+         "description": "Antonio Williams",
+         "price": 920,
+         "point": 8.5
+        },
+        {
+         "name": "Over",
+         "description": "Antonio Williams",
+         "price": 1500,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Nate Boerkircher",
+         "price": -220,
          "point": 0.5
         },
         {
          "name": "Over",
-         "description": "Samaje Perine",
-         "price": -102,
+         "description": "Nate Boerkircher",
+         "price": 210,
          "point": 1.5
         },
         {
          "name": "Over",
-         "description": "Samaje Perine",
+         "description": "Nate Boerkircher",
+         "price": 640,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Jakobi Meyers",
+         "price": -1400,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Jakobi Meyers",
+         "price": -360,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Jakobi Meyers",
+         "price": -148,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Jakobi Meyers",
+         "price": 146,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Jakobi Meyers",
+         "price": 270,
+         "point": 5.5
+        },
+        {
+         "name": "Over",
+         "description": "Jakobi Meyers",
+         "price": 490,
+         "point": 6.5
+        },
+        {
+         "name": "Over",
+         "description": "Jakobi Meyers",
+         "price": 850,
+         "point": 7.5
+        },
+        {
+         "name": "Over",
+         "description": "Jakobi Meyers",
+         "price": 1280,
+         "point": 8.5
+        },
+        {
+         "name": "Over",
+         "description": "Bhayshul Tuten",
+         "price": -490,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Bhayshul Tuten",
+         "price": -110,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Bhayshul Tuten",
          "price": 270,
          "point": 2.5
         },
         {
          "name": "Over",
-         "description": "Samaje Perine",
-         "price": 630,
+         "description": "Bhayshul Tuten",
+         "price": 640,
          "point": 3.5
         },
         {
          "name": "Over",
-         "description": "Samaje Perine",
-         "price": 1200,
-         "point": 4.5
-        },
-        {
-         "name": "Over",
-         "description": "Josh Cuevas",
-         "price": -205,
+         "description": "Austin Ekeler",
+         "price": -580,
          "point": 0.5
         },
         {
          "name": "Over",
-         "description": "Josh Cuevas",
-         "price": 230,
+         "description": "Austin Ekeler",
+         "price": -122,
          "point": 1.5
         },
         {
          "name": "Over",
-         "description": "Josh Cuevas",
-         "price": 700,
+         "description": "Austin Ekeler",
+         "price": 230,
          "point": 2.5
         },
         {
          "name": "Over",
-         "description": "Ja'Marr Chase",
-         "price": -700,
+         "description": "Austin Ekeler",
+         "price": 580,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Jauan Jennings",
+         "price": -138,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Jauan Jennings",
+         "price": 270,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Jauan Jennings",
+         "price": 630,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Brenton Strange",
+         "price": -670,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Brenton Strange",
+         "price": -210,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Brenton Strange",
+         "price": 124,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Brenton Strange",
+         "price": 265,
          "point": 4.5
         },
         {
          "name": "Over",
-         "description": "Ja'Marr Chase",
-         "price": -310,
+         "description": "Brenton Strange",
+         "price": 550,
          "point": 5.5
         },
         {
          "name": "Over",
-         "description": "Ja'Marr Chase",
-         "price": -158,
+         "description": "Brenton Strange",
+         "price": 920,
          "point": 6.5
         },
         {
          "name": "Over",
-         "description": "Ja'Marr Chase",
-         "price": 116,
+         "description": "Brenton Strange",
+         "price": 1500,
          "point": 7.5
         },
         {
          "name": "Over",
-         "description": "Ja'Marr Chase",
-         "price": 194,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Marr Chase",
-         "price": 320,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Marr Chase",
-         "price": 520,
-         "point": 10.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Marr Chase",
-         "price": 800,
-         "point": 11.5
-        },
-        {
-         "name": "Over",
-         "description": "Ja'Marr Chase",
-         "price": 1200,
-         "point": 12.5
-        },
-        {
-         "name": "Over",
-         "description": "Matthew Hibner",
-         "price": -670,
+         "description": "Jacory Croskey-Merritt",
+         "price": -158,
          "point": 0.5
         },
         {
          "name": "Over",
-         "description": "Matthew Hibner",
-         "price": -136,
+         "description": "Jacory Croskey-Merritt",
+         "price": 290,
          "point": 1.5
         },
         {
          "name": "Over",
-         "description": "Matthew Hibner",
-         "price": 220,
+         "description": "Jacory Croskey-Merritt",
+         "price": 880,
          "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Matthew Hibner",
-         "price": 550,
-         "point": 3.5
         }
        ]
       },
       {
        "key": "player_rush_reception_yds",
-       "last_update": "2026-12-31T23:21:55Z",
+       "last_update": "2027-01-02T19:39:04Z",
        "outcomes": [
         {
          "name": "Over",
-         "description": "Chase Brown",
-         "price": -113,
-         "point": 68.5
-        },
-        {
-         "name": "Under",
-         "description": "Chase Brown",
-         "price": -113,
-         "point": 68.5
-        },
-        {
-         "name": "Over",
-         "description": "Justice Hill",
-         "price": -111,
-         "point": 60.5
-        },
-        {
-         "name": "Under",
-         "description": "Justice Hill",
+         "description": "Austin Ekeler",
          "price": -115,
-         "point": 60.5
+         "point": 28.5
+        },
+        {
+         "name": "Under",
+         "description": "Austin Ekeler",
+         "price": -111,
+         "point": 28.5
         },
         {
          "name": "Over",
-         "description": "Derrick Henry",
+         "description": "Jacory Croskey-Merritt",
          "price": -113,
          "point": 53.5
         },
         {
          "name": "Under",
-         "description": "Derrick Henry",
+         "description": "Jacory Croskey-Merritt",
          "price": -113,
          "point": 53.5
         },
         {
          "name": "Over",
-         "description": "Samaje Perine",
+         "description": "Bhayshul Tuten",
          "price": -113,
-         "point": 43.5
+         "point": 63.5
         },
         {
          "name": "Under",
-         "description": "Samaje Perine",
+         "description": "Bhayshul Tuten",
          "price": -113,
-         "point": 43.5
+         "point": 63.5
         }
        ]
       },
       {
        "key": "player_rush_yds",
-       "last_update": "2026-12-31T23:21:55Z",
+       "last_update": "2027-01-02T19:39:04Z",
        "outcomes": [
         {
          "name": "Over",
-         "description": "Joe Burrow",
-         "price": -106,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Joe Burrow",
-         "price": -120,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Justice Hill",
-         "price": -113,
-         "point": 38.5
-        },
-        {
-         "name": "Under",
-         "description": "Justice Hill",
-         "price": -113,
-         "point": 38.5
-        },
-        {
-         "name": "Over",
-         "description": "Jacoby Brissett",
-         "price": -113,
-         "point": 9.5
-        },
-        {
-         "name": "Under",
-         "description": "Jacoby Brissett",
-         "price": -113,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Derrick Henry",
-         "price": -113,
-         "point": 43.5
-        },
-        {
-         "name": "Under",
-         "description": "Derrick Henry",
-         "price": -113,
-         "point": 43.5
-        },
-        {
-         "name": "Over",
-         "description": "Samaje Perine",
+         "description": "Jayden Daniels",
          "price": -113,
          "point": 29.5
         },
         {
          "name": "Under",
-         "description": "Samaje Perine",
+         "description": "Jayden Daniels",
          "price": -113,
          "point": 29.5
         },
         {
          "name": "Over",
-         "description": "Chase Brown",
+         "description": "Trevor Lawrence",
          "price": -113,
-         "point": 43.5
+         "point": 13.5
         },
         {
          "name": "Under",
-         "description": "Chase Brown",
+         "description": "Trevor Lawrence",
          "price": -113,
-         "point": 43.5
+         "point": 13.5
+        },
+        {
+         "name": "Over",
+         "description": "Austin Ekeler",
+         "price": -113,
+         "point": 13.5
+        },
+        {
+         "name": "Under",
+         "description": "Austin Ekeler",
+         "price": -113,
+         "point": 13.5
+        },
+        {
+         "name": "Over",
+         "description": "J.K. Dobbins",
+         "price": -113,
+         "point": 38.5
+        },
+        {
+         "name": "Under",
+         "description": "J.K. Dobbins",
+         "price": -113,
+         "point": 38.5
+        },
+        {
+         "name": "Over",
+         "description": "Bhayshul Tuten",
+         "price": -113,
+         "point": 50.5
+        },
+        {
+         "name": "Under",
+         "description": "Bhayshul Tuten",
+         "price": -113,
+         "point": 50.5
+        },
+        {
+         "name": "Over",
+         "description": "Jacory Croskey-Merritt",
+         "price": -113,
+         "point": 46.5
+        },
+        {
+         "name": "Under",
+         "description": "Jacory Croskey-Merritt",
+         "price": -113,
+         "point": 46.5
+        },
+        {
+         "name": "Over",
+         "description": "Chris Rodriguez Jr.",
+         "price": -113,
+         "point": 5.5
+        },
+        {
+         "name": "Under",
+         "description": "Chris Rodriguez Jr.",
+         "price": -113,
+         "point": 5.5
         }
        ]
       },
       {
        "key": "player_rush_yds_alternate",
-       "last_update": "2026-12-31T23:21:55Z",
+       "last_update": "2027-01-02T19:39:04Z",
        "outcomes": [
         {
          "name": "Over",
-         "description": "Justice Hill",
-         "price": -1200,
+         "description": "Austin Ekeler",
+         "price": -500,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Austin Ekeler",
+         "price": -200,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Austin Ekeler",
+         "price": -102,
          "point": 14.5
         },
         {
          "name": "Over",
-         "description": "Justice Hill",
-         "price": -580,
+         "description": "Austin Ekeler",
+         "price": 168,
          "point": 19.5
         },
         {
          "name": "Over",
-         "description": "Justice Hill",
-         "price": -330,
+         "description": "Austin Ekeler",
+         "price": 260,
          "point": 24.5
         },
         {
          "name": "Over",
-         "description": "Justice Hill",
+         "description": "Austin Ekeler",
+         "price": 390,
+         "point": 29.5
+        },
+        {
+         "name": "Over",
+         "description": "Austin Ekeler",
+         "price": 750,
+         "point": 39.5
+        },
+        {
+         "name": "Over",
+         "description": "J.K. Dobbins",
+         "price": -1000,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "J.K. Dobbins",
+         "price": -500,
+         "point": 19.5
+        },
+        {
+         "name": "Over",
+         "description": "J.K. Dobbins",
+         "price": -320,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "J.K. Dobbins",
          "price": -215,
          "point": 29.5
         },
         {
          "name": "Over",
-         "description": "Justice Hill",
-         "price": 104,
+         "description": "J.K. Dobbins",
+         "price": -108,
          "point": 39.5
         },
         {
          "name": "Over",
-         "description": "Justice Hill",
-         "price": 194,
+         "description": "J.K. Dobbins",
+         "price": 162,
          "point": 49.5
         },
         {
          "name": "Over",
-         "description": "Justice Hill",
-         "price": 320,
+         "description": "J.K. Dobbins",
+         "price": 270,
          "point": 59.5
         },
         {
          "name": "Over",
-         "description": "Justice Hill",
-         "price": 520,
+         "description": "J.K. Dobbins",
+         "price": 410,
          "point": 69.5
         },
         {
          "name": "Over",
-         "description": "Justice Hill",
-         "price": 800,
+         "description": "J.K. Dobbins",
+         "price": 630,
          "point": 79.5
         },
         {
          "name": "Over",
-         "description": "Justice Hill",
+         "description": "J.K. Dobbins",
+         "price": 880,
+         "point": 89.5
+        },
+        {
+         "name": "Over",
+         "description": "J.K. Dobbins",
          "price": 1200,
-         "point": 89.5
-        },
-        {
-         "name": "Over",
-         "description": "Justice Hill",
-         "price": 1500,
          "point": 99.5
         },
         {
          "name": "Over",
-         "description": "Joe Burrow",
-         "price": -205,
-         "point": 4.5
-        },
-        {
-         "name": "Over",
-         "description": "Joe Burrow",
-         "price": 108,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Joe Burrow",
-         "price": 198,
-         "point": 14.5
-        },
-        {
-         "name": "Over",
-         "description": "Joe Burrow",
-         "price": 350,
-         "point": 19.5
-        },
-        {
-         "name": "Over",
-         "description": "Joe Burrow",
-         "price": 550,
-         "point": 24.5
-        },
-        {
-         "name": "Over",
-         "description": "Joe Burrow",
-         "price": 850,
-         "point": 29.5
-        },
-        {
-         "name": "Over",
-         "description": "Joe Burrow",
-         "price": 1500,
-         "point": 39.5
-        },
-        {
-         "name": "Over",
-         "description": "Derrick Henry",
-         "price": -900,
-         "point": 19.5
-        },
-        {
-         "name": "Over",
-         "description": "Derrick Henry",
-         "price": -470,
-         "point": 24.5
-        },
-        {
-         "name": "Over",
-         "description": "Derrick Henry",
-         "price": -300,
-         "point": 29.5
-        },
-        {
-         "name": "Over",
-         "description": "Derrick Henry",
-         "price": -136,
-         "point": 39.5
-        },
-        {
-         "name": "Over",
-         "description": "Derrick Henry",
-         "price": 140,
-         "point": 49.5
-        },
-        {
-         "name": "Over",
-         "description": "Derrick Henry",
-         "price": 225,
-         "point": 59.5
-        },
-        {
-         "name": "Over",
-         "description": "Derrick Henry",
-         "price": 360,
-         "point": 69.5
-        },
-        {
-         "name": "Over",
-         "description": "Derrick Henry",
-         "price": 550,
-         "point": 79.5
-        },
-        {
-         "name": "Over",
-         "description": "Derrick Henry",
-         "price": 800,
-         "point": 89.5
-        },
-        {
-         "name": "Over",
-         "description": "Derrick Henry",
-         "price": 1100,
-         "point": 99.5
-        },
-        {
-         "name": "Over",
-         "description": "Derrick Henry",
+         "description": "J.K. Dobbins",
          "price": 1500,
          "point": 109.5
         },
         {
          "name": "Over",
-         "description": "Chase Brown",
-         "price": -1450,
-         "point": 14.5
-        },
-        {
-         "name": "Over",
-         "description": "Chase Brown",
-         "price": -700,
+         "description": "Jacory Croskey-Merritt",
+         "price": -1200,
          "point": 19.5
         },
         {
          "name": "Over",
-         "description": "Chase Brown",
-         "price": -440,
+         "description": "Jacory Croskey-Merritt",
+         "price": -600,
          "point": 24.5
         },
         {
          "name": "Over",
-         "description": "Chase Brown",
-         "price": -290,
+         "description": "Jacory Croskey-Merritt",
+         "price": -390,
          "point": 29.5
         },
         {
          "name": "Over",
-         "description": "Chase Brown",
-         "price": -146,
+         "description": "Jacory Croskey-Merritt",
+         "price": -182,
          "point": 39.5
         },
         {
          "name": "Over",
-         "description": "Chase Brown",
-         "price": 118,
+         "description": "Jacory Croskey-Merritt",
+         "price": 104,
          "point": 49.5
         },
         {
          "name": "Over",
-         "description": "Chase Brown",
-         "price": 188,
+         "description": "Jacory Croskey-Merritt",
+         "price": 178,
          "point": 59.5
         },
         {
          "name": "Over",
-         "description": "Chase Brown",
-         "price": 280,
+         "description": "Jacory Croskey-Merritt",
+         "price": 270,
          "point": 69.5
         },
         {
          "name": "Over",
-         "description": "Chase Brown",
+         "description": "Jacory Croskey-Merritt",
          "price": 400,
          "point": 79.5
         },
         {
          "name": "Over",
-         "description": "Chase Brown",
+         "description": "Jacory Croskey-Merritt",
          "price": 580,
          "point": 89.5
         },
         {
          "name": "Over",
-         "description": "Chase Brown",
-         "price": 800,
+         "description": "Jacory Croskey-Merritt",
+         "price": 850,
          "point": 99.5
         },
         {
          "name": "Over",
-         "description": "Chase Brown",
+         "description": "Jacory Croskey-Merritt",
          "price": 1100,
          "point": 109.5
         },
         {
          "name": "Over",
-         "description": "Chase Brown",
-         "price": 1500,
+         "description": "Jacory Croskey-Merritt",
+         "price": 1700,
          "point": 124.5
         },
         {
          "name": "Over",
-         "description": "Jacoby Brissett",
-         "price": -275,
-         "point": 4.5
-        },
-        {
-         "name": "Over",
-         "description": "Jacoby Brissett",
-         "price": -114,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Jacoby Brissett",
-         "price": 178,
-         "point": 14.5
-        },
-        {
-         "name": "Over",
-         "description": "Jacoby Brissett",
-         "price": 310,
+         "description": "Bhayshul Tuten",
+         "price": -1450,
          "point": 19.5
         },
         {
          "name": "Over",
-         "description": "Jacoby Brissett",
-         "price": 490,
+         "description": "Bhayshul Tuten",
+         "price": -750,
          "point": 24.5
         },
         {
          "name": "Over",
-         "description": "Jacoby Brissett",
-         "price": 750,
-         "point": 29.5
-        },
-        {
-         "name": "Over",
-         "description": "Samaje Perine",
-         "price": -1000,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Samaje Perine",
+         "description": "Bhayshul Tuten",
          "price": -450,
-         "point": 14.5
-        },
-        {
-         "name": "Over",
-         "description": "Samaje Perine",
-         "price": -260,
-         "point": 19.5
-        },
-        {
-         "name": "Over",
-         "description": "Samaje Perine",
-         "price": -172,
-         "point": 24.5
-        },
-        {
-         "name": "Over",
-         "description": "Samaje Perine",
-         "price": -114,
          "point": 29.5
         },
         {
          "name": "Over",
-         "description": "Samaje Perine",
-         "price": 164,
+         "description": "Bhayshul Tuten",
+         "price": -225,
          "point": 39.5
         },
         {
          "name": "Over",
-         "description": "Samaje Perine",
-         "price": 280,
+         "description": "Bhayshul Tuten",
+         "price": -122,
          "point": 49.5
         },
         {
          "name": "Over",
-         "description": "Samaje Perine",
+         "description": "Bhayshul Tuten",
+         "price": 140,
+         "point": 59.5
+        },
+        {
+         "name": "Over",
+         "description": "Bhayshul Tuten",
+         "price": 220,
+         "point": 69.5
+        },
+        {
+         "name": "Over",
+         "description": "Bhayshul Tuten",
+         "price": 320,
+         "point": 79.5
+        },
+        {
+         "name": "Over",
+         "description": "Bhayshul Tuten",
+         "price": 470,
+         "point": 89.5
+        },
+        {
+         "name": "Over",
+         "description": "Bhayshul Tuten",
+         "price": 640,
+         "point": 99.5
+        },
+        {
+         "name": "Over",
+         "description": "Bhayshul Tuten",
+         "price": 880,
+         "point": 109.5
+        },
+        {
+         "name": "Over",
+         "description": "Bhayshul Tuten",
+         "price": 1280,
+         "point": 124.5
+        },
+        {
+         "name": "Over",
+         "description": "Trevor Lawrence",
+         "price": -490,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Trevor Lawrence",
+         "price": -200,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Trevor Lawrence",
+         "price": 100,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "Trevor Lawrence",
+         "price": 178,
+         "point": 19.5
+        },
+        {
+         "name": "Over",
+         "description": "Trevor Lawrence",
+         "price": 280,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "Trevor Lawrence",
+         "price": 410,
+         "point": 29.5
+        },
+        {
+         "name": "Over",
+         "description": "Trevor Lawrence",
+         "price": 880,
+         "point": 39.5
+        },
+        {
+         "name": "Over",
+         "description": "Jayden Daniels",
+         "price": -1800,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Jayden Daniels",
+         "price": -650,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "Jayden Daniels",
+         "price": -320,
+         "point": 19.5
+        },
+        {
+         "name": "Over",
+         "description": "Jayden Daniels",
+         "price": -188,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "Jayden Daniels",
+         "price": -114,
+         "point": 29.5
+        },
+        {
+         "name": "Over",
+         "description": "Jayden Daniels",
+         "price": 194,
+         "point": 39.5
+        },
+        {
+         "name": "Over",
+         "description": "Jayden Daniels",
+         "price": 390,
+         "point": 49.5
+        },
+        {
+         "name": "Over",
+         "description": "Jayden Daniels",
+         "price": 700,
+         "point": 59.5
+        },
+        {
+         "name": "Over",
+         "description": "Jayden Daniels",
+         "price": 1200,
+         "point": 69.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "67d842cb73300ef923959105698b63bb",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2027-01-03T01:01:00Z",
+   "home_team": "Los Angeles Chargers",
+   "away_team": "Kansas City Chiefs",
+   "bookmakers": [
+    {
+     "key": "fanduel",
+     "title": "FanDuel",
+     "last_update": "2027-01-02T19:39:00Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2027-01-02T19:39:00Z",
+       "outcomes": [
+        {
+         "name": "Kansas City Chiefs",
+         "price": 100,
+         "point": -7.5
+        },
+        {
+         "name": "Los Angeles Chargers",
+         "price": -120,
+         "point": 7.5
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2027-01-02T19:39:00Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": -104,
+         "point": 44.5
+        },
+        {
+         "name": "Under",
+         "price": -116,
+         "point": 44.5
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "key": "fanduel",
+     "title": "FanDuel",
+     "markets": [
+      {
+       "key": "player_anytime_td",
+       "last_update": "2027-01-02T19:39:07Z",
+       "outcomes": [
+        {
+         "name": "Yes",
+         "description": "Kenneth Walker III",
+         "price": -230
+        },
+        {
+         "name": "Yes",
+         "description": "Travis Kelce",
+         "price": 140
+        },
+        {
+         "name": "Yes",
+         "description": "Omarion Hampton",
+         "price": 140
+        },
+        {
+         "name": "Yes",
+         "description": "Rashee Rice",
+         "price": 220
+        },
+        {
+         "name": "Yes",
+         "description": "Ladd McConkey",
+         "price": 230
+        },
+        {
+         "name": "Yes",
+         "description": "Josh Downs",
+         "price": 240
+        },
+        {
+         "name": "Yes",
+         "description": "Quentin Johnston",
+         "price": 330
+        },
+        {
+         "name": "Yes",
+         "description": "Cyrus Allen",
+         "price": 400
+        },
+        {
+         "name": "Yes",
+         "description": "David Njoku",
+         "price": 410
+        },
+        {
+         "name": "Yes",
+         "description": "Justin Herbert",
+         "price": 500
+        },
+        {
+         "name": "Yes",
+         "description": "Noah Gray",
+         "price": 550
+        },
+        {
+         "name": "Yes",
+         "description": "Emmett Johnson",
+         "price": 550
+        },
+        {
+         "name": "Yes",
+         "description": "Patrick Mahomes",
+         "price": 650
+        },
+        {
+         "name": "Yes",
+         "description": "Charlie Kolar",
+         "price": 700
+        },
+        {
+         "name": "Yes",
+         "description": "Los Angeles Chargers Defense",
+         "price": 800
+        },
+        {
+         "name": "Yes",
+         "description": "Kansas City Chiefs Defense",
+         "price": 850
+        },
+        {
+         "name": "Yes",
+         "description": "Oronde Gadsden II",
+         "price": 950
+        },
+        {
+         "name": "Yes",
+         "description": "Derius Davis",
+         "price": 1000
+        },
+        {
+         "name": "Yes",
+         "description": "Andrew Armstrong",
+         "price": 1100
+        },
+        {
+         "name": "Yes",
+         "description": "Kimani Vidal",
+         "price": 1600
+        },
+        {
+         "name": "Yes",
+         "description": "KeAndre Lambert-Smith",
+         "price": 1600
+        },
+        {
+         "name": "Yes",
+         "description": "Jake Briningstool",
+         "price": 1700
+        },
+        {
+         "name": "Yes",
+         "description": "Keaton Mitchell",
+         "price": 1800
+        },
+        {
+         "name": "Yes",
+         "description": "Greg Desrosiers Jr.",
+         "price": 3300
+        },
+        {
+         "name": "Yes",
+         "description": "Scott Matlock",
+         "price": 3300
+        },
+        {
+         "name": "Yes",
+         "description": "Jaydn Ott",
+         "price": 6000
+        }
+       ]
+      },
+      {
+       "key": "player_pass_rush_yds",
+       "last_update": "2027-01-02T19:39:07Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Patrick Mahomes",
+         "price": -113,
+         "point": 260.5
+        },
+        {
+         "name": "Under",
+         "description": "Patrick Mahomes",
+         "price": -113,
+         "point": 260.5
+        },
+        {
+         "name": "Over",
+         "description": "Justin Herbert",
+         "price": -113,
+         "point": 246.5
+        },
+        {
+         "name": "Under",
+         "description": "Justin Herbert",
+         "price": -113,
+         "point": 246.5
+        }
+       ]
+      },
+      {
+       "key": "player_pass_rush_yds_alternate",
+       "last_update": "2027-01-02T19:39:07Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Patrick Mahomes",
+         "price": -1450,
+         "point": 174.5
+        },
+        {
+         "name": "Over",
+         "description": "Patrick Mahomes",
+         "price": -550,
+         "point": 199.5
+        },
+        {
+         "name": "Over",
+         "description": "Patrick Mahomes",
+         "price": -275,
+         "point": 224.5
+        },
+        {
+         "name": "Over",
+         "description": "Patrick Mahomes",
+         "price": -152,
+         "point": 249.5
+        },
+        {
+         "name": "Over",
+         "description": "Patrick Mahomes",
+         "price": 124,
+         "point": 274.5
+        },
+        {
+         "name": "Over",
+         "description": "Patrick Mahomes",
+         "price": 220,
+         "point": 299.5
+        },
+        {
+         "name": "Over",
+         "description": "Patrick Mahomes",
+         "price": 360,
+         "point": 324.5
+        },
+        {
+         "name": "Over",
+         "description": "Patrick Mahomes",
+         "price": 630,
+         "point": 349.5
+        },
+        {
+         "name": "Over",
+         "description": "Patrick Mahomes",
+         "price": 920,
+         "point": 374.5
+        },
+        {
+         "name": "Over",
+         "description": "Patrick Mahomes",
+         "price": 1500,
+         "point": 399.5
+        },
+        {
+         "name": "Over",
+         "description": "Justin Herbert",
+         "price": -900,
+         "point": 174.5
+        },
+        {
+         "name": "Over",
+         "description": "Justin Herbert",
+         "price": -400,
+         "point": 199.5
+        },
+        {
+         "name": "Over",
+         "description": "Justin Herbert",
+         "price": -200,
+         "point": 224.5
+        },
+        {
+         "name": "Over",
+         "description": "Justin Herbert",
+         "price": -104,
+         "point": 249.5
+        },
+        {
+         "name": "Over",
+         "description": "Justin Herbert",
+         "price": 174,
+         "point": 274.5
+        },
+        {
+         "name": "Over",
+         "description": "Justin Herbert",
+         "price": 300,
+         "point": 299.5
+        },
+        {
+         "name": "Over",
+         "description": "Justin Herbert",
+         "price": 520,
+         "point": 324.5
+        },
+        {
+         "name": "Over",
+         "description": "Justin Herbert",
+         "price": 850,
+         "point": 349.5
+        },
+        {
+         "name": "Over",
+         "description": "Justin Herbert",
+         "price": 1280,
+         "point": 374.5
+        }
+       ]
+      },
+      {
+       "key": "player_pass_tds",
+       "last_update": "2027-01-02T19:39:07Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Justin Herbert",
+         "price": 192,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Justin Herbert",
+         "price": -265,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Patrick Mahomes",
+         "price": -140,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Patrick Mahomes",
+         "price": 108,
+         "point": 1.5
+        }
+       ]
+      },
+      {
+       "key": "player_pass_tds_alternate",
+       "last_update": "2027-01-02T19:39:07Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Patrick Mahomes",
+         "price": -1000,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Patrick Mahomes",
+         "price": -144,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Patrick Mahomes",
+         "price": 270,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Patrick Mahomes",
+         "price": 880,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Justin Herbert",
+         "price": -310,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Justin Herbert",
+         "price": 194,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Justin Herbert",
+         "price": 750,
+         "point": 2.5
+        }
+       ]
+      },
+      {
+       "key": "player_pass_yds",
+       "last_update": "2027-01-02T19:39:07Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Justin Herbert",
+         "price": -113,
+         "point": 218.5
+        },
+        {
+         "name": "Under",
+         "description": "Justin Herbert",
+         "price": -113,
+         "point": 218.5
+        },
+        {
+         "name": "Over",
+         "description": "Patrick Mahomes",
+         "price": -113,
+         "point": 247.5
+        },
+        {
+         "name": "Under",
+         "description": "Patrick Mahomes",
+         "price": -113,
+         "point": 247.5
+        }
+       ]
+      },
+      {
+       "key": "player_pass_yds_alternate",
+       "last_update": "2027-01-02T19:39:07Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Justin Herbert",
+         "price": -900,
+         "point": 149.5
+        },
+        {
+         "name": "Over",
+         "description": "Justin Herbert",
+         "price": -390,
+         "point": 174.5
+        },
+        {
+         "name": "Over",
+         "description": "Justin Herbert",
+         "price": -192,
+         "point": 199.5
+        },
+        {
+         "name": "Over",
+         "description": "Justin Herbert",
+         "price": 102,
+         "point": 224.5
+        },
+        {
+         "name": "Over",
+         "description": "Justin Herbert",
+         "price": 188,
+         "point": 249.5
+        },
+        {
+         "name": "Over",
+         "description": "Justin Herbert",
+         "price": 320,
+         "point": 274.5
+        },
+        {
+         "name": "Over",
+         "description": "Justin Herbert",
+         "price": 580,
+         "point": 299.5
+        },
+        {
+         "name": "Over",
+         "description": "Justin Herbert",
+         "price": 880,
+         "point": 324.5
+        },
+        {
+         "name": "Over",
+         "description": "Justin Herbert",
+         "price": 1400,
+         "point": 349.5
+        },
+        {
+         "name": "Over",
+         "description": "Patrick Mahomes",
+         "price": -900,
+         "point": 174.5
+        },
+        {
+         "name": "Over",
+         "description": "Patrick Mahomes",
+         "price": -420,
+         "point": 199.5
+        },
+        {
+         "name": "Over",
+         "description": "Patrick Mahomes",
+         "price": -210,
+         "point": 224.5
+        },
+        {
+         "name": "Over",
+         "description": "Patrick Mahomes",
+         "price": -110,
+         "point": 249.5
+        },
+        {
+         "name": "Over",
+         "description": "Patrick Mahomes",
+         "price": 168,
+         "point": 274.5
+        },
+        {
+         "name": "Over",
+         "description": "Patrick Mahomes",
+         "price": 280,
+         "point": 299.5
+        },
+        {
+         "name": "Over",
+         "description": "Patrick Mahomes",
+         "price": 490,
+         "point": 324.5
+        },
+        {
+         "name": "Over",
+         "description": "Patrick Mahomes",
+         "price": 850,
+         "point": 349.5
+        },
+        {
+         "name": "Over",
+         "description": "Patrick Mahomes",
+         "price": 1260,
+         "point": 374.5
+        }
+       ]
+      },
+      {
+       "key": "player_reception_yds",
+       "last_update": "2027-01-02T19:39:07Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Oronde Gadsden II",
+         "price": -113,
+         "point": 8.5
+        },
+        {
+         "name": "Under",
+         "description": "Oronde Gadsden II",
+         "price": -113,
+         "point": 8.5
+        },
+        {
+         "name": "Over",
+         "description": "Emmett Johnson",
+         "price": -113,
+         "point": 11.5
+        },
+        {
+         "name": "Under",
+         "description": "Emmett Johnson",
+         "price": -113,
+         "point": 11.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenneth Walker III",
+         "price": -113,
+         "point": 17.5
+        },
+        {
+         "name": "Under",
+         "description": "Kenneth Walker III",
+         "price": -113,
+         "point": 17.5
+        },
+        {
+         "name": "Over",
+         "description": "Cyrus Allen",
+         "price": -113,
+         "point": 23.5
+        },
+        {
+         "name": "Under",
+         "description": "Cyrus Allen",
+         "price": -113,
+         "point": 23.5
+        },
+        {
+         "name": "Over",
+         "description": "Noah Gray",
+         "price": -113,
+         "point": 14.5
+        },
+        {
+         "name": "Under",
+         "description": "Noah Gray",
+         "price": -113,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "Quentin Johnston",
+         "price": -113,
+         "point": 41.5
+        },
+        {
+         "name": "Under",
+         "description": "Quentin Johnston",
+         "price": -113,
+         "point": 41.5
+        },
+        {
+         "name": "Over",
+         "description": "David Njoku",
+         "price": -113,
+         "point": 25.5
+        },
+        {
+         "name": "Under",
+         "description": "David Njoku",
+         "price": -113,
+         "point": 25.5
+        },
+        {
+         "name": "Over",
+         "description": "Rashee Rice",
+         "price": -113,
+         "point": 48.5
+        },
+        {
+         "name": "Under",
+         "description": "Rashee Rice",
+         "price": -113,
+         "point": 48.5
+        },
+        {
+         "name": "Over",
+         "description": "Ladd McConkey",
+         "price": -113,
+         "point": 55.5
+        },
+        {
+         "name": "Under",
+         "description": "Ladd McConkey",
+         "price": -113,
+         "point": 55.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Downs",
+         "price": -113,
+         "point": 38.5
+        },
+        {
+         "name": "Under",
+         "description": "Josh Downs",
+         "price": -113,
+         "point": 38.5
+        },
+        {
+         "name": "Over",
+         "description": "Charlie Kolar",
+         "price": -113,
+         "point": 15.5
+        },
+        {
+         "name": "Under",
+         "description": "Charlie Kolar",
+         "price": -113,
+         "point": 15.5
+        },
+        {
+         "name": "Over",
+         "description": "Travis Kelce",
+         "price": -113,
+         "point": 58.5
+        },
+        {
+         "name": "Under",
+         "description": "Travis Kelce",
+         "price": -113,
+         "point": 58.5
+        },
+        {
+         "name": "Over",
+         "description": "Omarion Hampton",
+         "price": -113,
+         "point": 9.5
+        },
+        {
+         "name": "Under",
+         "description": "Omarion Hampton",
+         "price": -113,
+         "point": 9.5
+        }
+       ]
+      },
+      {
+       "key": "player_reception_yds_alternate",
+       "last_update": "2027-01-02T19:39:07Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Kenneth Walker III",
+         "price": -670,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenneth Walker III",
+         "price": -280,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenneth Walker III",
+         "price": -154,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenneth Walker III",
+         "price": 104,
+         "point": 19.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenneth Walker III",
+         "price": 162,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenneth Walker III",
+         "price": 225,
+         "point": 29.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenneth Walker III",
+         "price": 430,
+         "point": 39.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenneth Walker III",
+         "price": 750,
+         "point": 49.5
+        },
+        {
+         "name": "Over",
+         "description": "Noah Gray",
+         "price": -390,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Noah Gray",
+         "price": -194,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Noah Gray",
+         "price": -114,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "Noah Gray",
+         "price": 140,
+         "point": 19.5
+        },
+        {
+         "name": "Over",
+         "description": "Noah Gray",
+         "price": 205,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "Noah Gray",
+         "price": 290,
+         "point": 29.5
+        },
+        {
+         "name": "Over",
+         "description": "Noah Gray",
+         "price": 550,
+         "point": 39.5
+        },
+        {
+         "name": "Over",
+         "description": "Noah Gray",
+         "price": 880,
+         "point": 49.5
+        },
+        {
+         "name": "Over",
+         "description": "Rashee Rice",
+         "price": -1800,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "Rashee Rice",
+         "price": -900,
+         "point": 19.5
+        },
+        {
+         "name": "Over",
+         "description": "Rashee Rice",
+         "price": -550,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "Rashee Rice",
+         "price": -360,
+         "point": 29.5
+        },
+        {
+         "name": "Over",
+         "description": "Rashee Rice",
+         "price": -188,
+         "point": 39.5
+        },
+        {
+         "name": "Over",
+         "description": "Rashee Rice",
+         "price": -108,
+         "point": 49.5
+        },
+        {
+         "name": "Over",
+         "description": "Rashee Rice",
+         "price": 148,
+         "point": 59.5
+        },
+        {
+         "name": "Over",
+         "description": "Rashee Rice",
+         "price": 225,
+         "point": 69.5
+        },
+        {
+         "name": "Over",
+         "description": "Rashee Rice",
+         "price": 350,
+         "point": 79.5
+        },
+        {
+         "name": "Over",
+         "description": "Rashee Rice",
+         "price": 520,
+         "point": 89.5
+        },
+        {
+         "name": "Over",
+         "description": "Rashee Rice",
+         "price": 700,
+         "point": 99.5
+        },
+        {
+         "name": "Over",
+         "description": "Rashee Rice",
+         "price": 920,
+         "point": 109.5
+        },
+        {
+         "name": "Over",
+         "description": "Rashee Rice",
+         "price": 1400,
+         "point": 124.5
+        },
+        {
+         "name": "Over",
+         "description": "Emmett Johnson",
+         "price": -290,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Emmett Johnson",
+         "price": -140,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Emmett Johnson",
+         "price": 118,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "Emmett Johnson",
+         "price": 182,
+         "point": 19.5
+        },
+        {
+         "name": "Over",
+         "description": "Emmett Johnson",
+         "price": 265,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "Emmett Johnson",
+         "price": 370,
+         "point": 29.5
+        },
+        {
+         "name": "Over",
+         "description": "Emmett Johnson",
+         "price": 680,
+         "point": 39.5
+        },
+        {
+         "name": "Over",
+         "description": "Charlie Kolar",
+         "price": -470,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Charlie Kolar",
+         "price": -225,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Charlie Kolar",
+         "price": -128,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "Charlie Kolar",
+         "price": 130,
+         "point": 19.5
+        },
+        {
+         "name": "Over",
+         "description": "Charlie Kolar",
+         "price": 194,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "Charlie Kolar",
+         "price": 280,
+         "point": 29.5
+        },
+        {
+         "name": "Over",
+         "description": "Charlie Kolar",
+         "price": 550,
+         "point": 39.5
+        },
+        {
+         "name": "Over",
+         "description": "Charlie Kolar",
+         "price": 920,
+         "point": 49.5
+        },
+        {
+         "name": "Over",
+         "description": "Charlie Kolar",
+         "price": 1500,
+         "point": 59.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Downs",
+         "price": -1400,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Downs",
+         "price": -670,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Downs",
+         "price": -420,
+         "point": 19.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Downs",
+         "price": -275,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Downs",
+         "price": -200,
+         "point": 29.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Downs",
+         "price": -108,
+         "point": 39.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Downs",
+         "price": 154,
+         "point": 49.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Downs",
+         "price": 230,
+         "point": 59.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Downs",
+         "price": 350,
+         "point": 69.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Downs",
+         "price": 520,
+         "point": 79.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Downs",
+         "price": 750,
+         "point": 89.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Downs",
+         "price": 920,
+         "point": 99.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Downs",
+         "price": 1280,
+         "point": 109.5
+        },
+        {
+         "name": "Over",
+         "description": "Travis Kelce",
+         "price": -1800,
+         "point": 19.5
+        },
+        {
+         "name": "Over",
+         "description": "Travis Kelce",
+         "price": -1000,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "Travis Kelce",
+         "price": -600,
+         "point": 29.5
+        },
+        {
+         "name": "Over",
+         "description": "Travis Kelce",
+         "price": -310,
+         "point": 39.5
+        },
+        {
+         "name": "Over",
+         "description": "Travis Kelce",
+         "price": -180,
+         "point": 49.5
+        },
+        {
+         "name": "Over",
+         "description": "Travis Kelce",
+         "price": -110,
+         "point": 59.5
+        },
+        {
+         "name": "Over",
+         "description": "Travis Kelce",
+         "price": 144,
+         "point": 69.5
+        },
+        {
+         "name": "Over",
+         "description": "Travis Kelce",
+         "price": 210,
+         "point": 79.5
+        },
+        {
+         "name": "Over",
+         "description": "Travis Kelce",
+         "price": 310,
+         "point": 89.5
+        },
+        {
+         "name": "Over",
+         "description": "Travis Kelce",
+         "price": 430,
+         "point": 99.5
+        },
+        {
+         "name": "Over",
+         "description": "Travis Kelce",
+         "price": 630,
+         "point": 109.5
+        },
+        {
+         "name": "Over",
+         "description": "Travis Kelce",
+         "price": 920,
+         "point": 124.5
+        },
+        {
+         "name": "Over",
+         "description": "Quentin Johnston",
+         "price": -1600,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Quentin Johnston",
+         "price": -800,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "Quentin Johnston",
+         "price": -470,
+         "point": 19.5
+        },
+        {
+         "name": "Over",
+         "description": "Quentin Johnston",
+         "price": -320,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "Quentin Johnston",
+         "price": -235,
+         "point": 29.5
+        },
+        {
+         "name": "Over",
+         "description": "Quentin Johnston",
+         "price": -130,
+         "point": 39.5
+        },
+        {
+         "name": "Over",
+         "description": "Quentin Johnston",
+         "price": 128,
+         "point": 49.5
+        },
+        {
+         "name": "Over",
+         "description": "Quentin Johnston",
+         "price": 194,
+         "point": 59.5
+        },
+        {
+         "name": "Over",
+         "description": "Quentin Johnston",
+         "price": 290,
+         "point": 69.5
+        },
+        {
+         "name": "Over",
+         "description": "Quentin Johnston",
+         "price": 410,
+         "point": 79.5
+        },
+        {
+         "name": "Over",
+         "description": "Quentin Johnston",
+         "price": 630,
+         "point": 89.5
+        },
+        {
+         "name": "Over",
+         "description": "Quentin Johnston",
+         "price": 850,
+         "point": 99.5
+        },
+        {
+         "name": "Over",
+         "description": "Quentin Johnston",
+         "price": 1200,
+         "point": 109.5
+        },
+        {
+         "name": "Over",
+         "description": "Quentin Johnston",
+         "price": 1700,
+         "point": 124.5
+        },
+        {
+         "name": "Over",
+         "description": "Omarion Hampton",
+         "price": -260,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Omarion Hampton",
+         "price": -114,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Omarion Hampton",
+         "price": 154,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "Omarion Hampton",
+         "price": 240,
+         "point": 19.5
+        },
+        {
+         "name": "Over",
+         "description": "Omarion Hampton",
+         "price": 370,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "Omarion Hampton",
+         "price": 520,
+         "point": 29.5
+        },
+        {
+         "name": "Over",
+         "description": "Omarion Hampton",
+         "price": 880,
+         "point": 39.5
+        },
+        {
+         "name": "Over",
+         "description": "David Njoku",
+         "price": -1450,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "David Njoku",
+         "price": -580,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "David Njoku",
+         "price": -310,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "David Njoku",
+         "price": -198,
+         "point": 19.5
+        },
+        {
+         "name": "Over",
+         "description": "David Njoku",
+         "price": -125,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "David Njoku",
+         "price": 118,
+         "point": 29.5
+        },
+        {
+         "name": "Over",
+         "description": "David Njoku",
+         "price": 225,
+         "point": 39.5
+        },
+        {
+         "name": "Over",
+         "description": "David Njoku",
+         "price": 400,
+         "point": 49.5
+        },
+        {
+         "name": "Over",
+         "description": "David Njoku",
+         "price": 680,
+         "point": 59.5
+        },
+        {
+         "name": "Over",
+         "description": "David Njoku",
+         "price": 1000,
+         "point": 69.5
+        },
+        {
+         "name": "Over",
+         "description": "David Njoku",
+         "price": 1400,
+         "point": 79.5
+        },
+        {
+         "name": "Over",
+         "description": "Cyrus Allen",
+         "price": -550,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Cyrus Allen",
+         "price": -320,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Cyrus Allen",
+         "price": -220,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "Cyrus Allen",
+         "price": -152,
+         "point": 19.5
+        },
+        {
+         "name": "Over",
+         "description": "Cyrus Allen",
+         "price": -108,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "Cyrus Allen",
+         "price": 124,
+         "point": 29.5
+        },
+        {
+         "name": "Over",
+         "description": "Cyrus Allen",
+         "price": 198,
+         "point": 39.5
+        },
+        {
+         "name": "Over",
+         "description": "Cyrus Allen",
+         "price": 300,
+         "point": 49.5
+        },
+        {
+         "name": "Over",
+         "description": "Cyrus Allen",
          "price": 430,
          "point": 59.5
         },
         {
          "name": "Over",
-         "description": "Samaje Perine",
+         "description": "Cyrus Allen",
          "price": 640,
          "point": 69.5
         },
         {
          "name": "Over",
-         "description": "Samaje Perine",
+         "description": "Cyrus Allen",
          "price": 880,
          "point": 79.5
         },
         {
          "name": "Over",
-         "description": "Samaje Perine",
-         "price": 1260,
+         "description": "Ladd McConkey",
+         "price": -1400,
+         "point": 19.5
+        },
+        {
+         "name": "Over",
+         "description": "Ladd McConkey",
+         "price": -750,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "Ladd McConkey",
+         "price": -490,
+         "point": 29.5
+        },
+        {
+         "name": "Over",
+         "description": "Ladd McConkey",
+         "price": -270,
+         "point": 39.5
+        },
+        {
+         "name": "Over",
+         "description": "Ladd McConkey",
+         "price": -158,
+         "point": 49.5
+        },
+        {
+         "name": "Over",
+         "description": "Ladd McConkey",
+         "price": 104,
+         "point": 59.5
+        },
+        {
+         "name": "Over",
+         "description": "Ladd McConkey",
+         "price": 162,
+         "point": 69.5
+        },
+        {
+         "name": "Over",
+         "description": "Ladd McConkey",
+         "price": 230,
+         "point": 79.5
+        },
+        {
+         "name": "Over",
+         "description": "Ladd McConkey",
+         "price": 320,
          "point": 89.5
         },
         {
          "name": "Over",
-         "description": "Samaje Perine",
-         "price": 1500,
+         "description": "Ladd McConkey",
+         "price": 470,
          "point": 99.5
+        },
+        {
+         "name": "Over",
+         "description": "Ladd McConkey",
+         "price": 640,
+         "point": 109.5
+        },
+        {
+         "name": "Over",
+         "description": "Ladd McConkey",
+         "price": 920,
+         "point": 124.5
+        }
+       ]
+      },
+      {
+       "key": "player_receptions",
+       "last_update": "2027-01-02T19:39:07Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Cyrus Allen",
+         "price": -138,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Cyrus Allen",
+         "price": 104,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Emmett Johnson",
+         "price": 102,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Emmett Johnson",
+         "price": -136,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Oronde Gadsden II",
+         "price": 172,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Oronde Gadsden II",
+         "price": -235,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenneth Walker III",
+         "price": -138,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Kenneth Walker III",
+         "price": 104,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "David Njoku",
+         "price": -162,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "David Njoku",
+         "price": 122,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Quentin Johnston",
+         "price": 102,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Quentin Johnston",
+         "price": -136,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Charlie Kolar",
+         "price": 158,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Charlie Kolar",
+         "price": -215,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Travis Kelce",
+         "price": -120,
+         "point": 4.5
+        },
+        {
+         "name": "Under",
+         "description": "Travis Kelce",
+         "price": -110,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Rashee Rice",
+         "price": -106,
+         "point": 4.5
+        },
+        {
+         "name": "Under",
+         "description": "Rashee Rice",
+         "price": -125,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Noah Gray",
+         "price": -114,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Noah Gray",
+         "price": -114,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Ladd McConkey",
+         "price": -118,
+         "point": 4.5
+        },
+        {
+         "name": "Under",
+         "description": "Ladd McConkey",
+         "price": -112,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Omarion Hampton",
+         "price": -154,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Omarion Hampton",
+         "price": 116,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Downs",
+         "price": 120,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Josh Downs",
+         "price": -160,
+         "point": 3.5
+        }
+       ]
+      },
+      {
+       "key": "player_receptions_alternate",
+       "last_update": "2027-01-02T19:39:07Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Emmett Johnson",
+         "price": -470,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Emmett Johnson",
+         "price": 100,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Emmett Johnson",
+         "price": 290,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Emmett Johnson",
+         "price": 700,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Noah Gray",
+         "price": -580,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Noah Gray",
+         "price": -118,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Noah Gray",
+         "price": 265,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Noah Gray",
+         "price": 640,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Quentin Johnston",
+         "price": -800,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Quentin Johnston",
+         "price": -250,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Quentin Johnston",
+         "price": 102,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Quentin Johnston",
+         "price": 225,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Quentin Johnston",
+         "price": 430,
+         "point": 5.5
+        },
+        {
+         "name": "Over",
+         "description": "Quentin Johnston",
+         "price": 850,
+         "point": 6.5
+        },
+        {
+         "name": "Over",
+         "description": "Quentin Johnston",
+         "price": 1400,
+         "point": 7.5
+        },
+        {
+         "name": "Over",
+         "description": "Ladd McConkey",
+         "price": -700,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Ladd McConkey",
+         "price": -260,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Ladd McConkey",
+         "price": -118,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Ladd McConkey",
+         "price": 174,
+         "point": 5.5
+        },
+        {
+         "name": "Over",
+         "description": "Ladd McConkey",
+         "price": 320,
+         "point": 6.5
+        },
+        {
+         "name": "Over",
+         "description": "Ladd McConkey",
+         "price": 580,
+         "point": 7.5
+        },
+        {
+         "name": "Over",
+         "description": "Ladd McConkey",
+         "price": 920,
+         "point": 8.5
+        },
+        {
+         "name": "Over",
+         "description": "Ladd McConkey",
+         "price": 1500,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "David Njoku",
+         "price": -500,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "David Njoku",
+         "price": -166,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "David Njoku",
+         "price": 148,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "David Njoku",
+         "price": 310,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "David Njoku",
+         "price": 630,
+         "point": 5.5
+        },
+        {
+         "name": "Over",
+         "description": "David Njoku",
+         "price": 1100,
+         "point": 6.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenneth Walker III",
+         "price": -400,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenneth Walker III",
+         "price": -138,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenneth Walker III",
+         "price": 174,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenneth Walker III",
+         "price": 360,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenneth Walker III",
+         "price": 640,
+         "point": 5.5
+        },
+        {
+         "name": "Over",
+         "description": "Travis Kelce",
+         "price": -800,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Travis Kelce",
+         "price": -280,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Travis Kelce",
+         "price": -125,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Travis Kelce",
+         "price": 164,
+         "point": 5.5
+        },
+        {
+         "name": "Over",
+         "description": "Travis Kelce",
+         "price": 300,
+         "point": 6.5
+        },
+        {
+         "name": "Over",
+         "description": "Travis Kelce",
+         "price": 550,
+         "point": 7.5
+        },
+        {
+         "name": "Over",
+         "description": "Travis Kelce",
+         "price": 920,
+         "point": 8.5
+        },
+        {
+         "name": "Over",
+         "description": "Travis Kelce",
+         "price": 1500,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Omarion Hampton",
+         "price": -700,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Omarion Hampton",
+         "price": -152,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Omarion Hampton",
+         "price": 194,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Omarion Hampton",
+         "price": 430,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Omarion Hampton",
+         "price": 880,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Downs",
+         "price": -700,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Downs",
+         "price": -215,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Downs",
+         "price": 118,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Downs",
+         "price": 255,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Downs",
+         "price": 520,
+         "point": 5.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Downs",
+         "price": 920,
+         "point": 6.5
+        },
+        {
+         "name": "Over",
+         "description": "Josh Downs",
+         "price": 1500,
+         "point": 7.5
+        },
+        {
+         "name": "Over",
+         "description": "Cyrus Allen",
+         "price": -670,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Cyrus Allen",
+         "price": -140,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Cyrus Allen",
+         "price": 220,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Cyrus Allen",
+         "price": 550,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Rashee Rice",
+         "price": -650,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Rashee Rice",
+         "price": -245,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Rashee Rice",
+         "price": -110,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Rashee Rice",
+         "price": 182,
+         "point": 5.5
+        },
+        {
+         "name": "Over",
+         "description": "Rashee Rice",
+         "price": 320,
+         "point": 6.5
+        },
+        {
+         "name": "Over",
+         "description": "Rashee Rice",
+         "price": 580,
+         "point": 7.5
+        },
+        {
+         "name": "Over",
+         "description": "Rashee Rice",
+         "price": 920,
+         "point": 8.5
+        },
+        {
+         "name": "Over",
+         "description": "Rashee Rice",
+         "price": 1500,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Charlie Kolar",
+         "price": -1100,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Charlie Kolar",
+         "price": -198,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Charlie Kolar",
+         "price": 154,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Charlie Kolar",
+         "price": 370,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Charlie Kolar",
+         "price": 800,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Charlie Kolar",
+         "price": 1500,
+         "point": 5.5
+        }
+       ]
+      },
+      {
+       "key": "player_rush_reception_yds",
+       "last_update": "2027-01-02T19:39:07Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Kenneth Walker III",
+         "price": -113,
+         "point": 105.5
+        },
+        {
+         "name": "Under",
+         "description": "Kenneth Walker III",
+         "price": -113,
+         "point": 105.5
+        },
+        {
+         "name": "Over",
+         "description": "Omarion Hampton",
+         "price": -113,
+         "point": 68.5
+        },
+        {
+         "name": "Under",
+         "description": "Omarion Hampton",
+         "price": -113,
+         "point": 68.5
+        },
+        {
+         "name": "Over",
+         "description": "Emmett Johnson",
+         "price": -115,
+         "point": 29.5
+        },
+        {
+         "name": "Under",
+         "description": "Emmett Johnson",
+         "price": -111,
+         "point": 29.5
+        }
+       ]
+      },
+      {
+       "key": "player_rush_yds",
+       "last_update": "2027-01-02T19:39:07Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Patrick Mahomes",
+         "price": -113,
+         "point": 9.5
+        },
+        {
+         "name": "Under",
+         "description": "Patrick Mahomes",
+         "price": -113,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenneth Walker III",
+         "price": -113,
+         "point": 83.5
+        },
+        {
+         "name": "Under",
+         "description": "Kenneth Walker III",
+         "price": -113,
+         "point": 83.5
+        },
+        {
+         "name": "Over",
+         "description": "Keaton Mitchell",
+         "price": -113,
+         "point": 4.5
+        },
+        {
+         "name": "Under",
+         "description": "Keaton Mitchell",
+         "price": -113,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Emmett Johnson",
+         "price": -113,
+         "point": 14.5
+        },
+        {
+         "name": "Under",
+         "description": "Emmett Johnson",
+         "price": -113,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "Omarion Hampton",
+         "price": -113,
+         "point": 54.5
+        },
+        {
+         "name": "Under",
+         "description": "Omarion Hampton",
+         "price": -113,
+         "point": 54.5
+        },
+        {
+         "name": "Over",
+         "description": "Justin Herbert",
+         "price": -113,
+         "point": 23.5
+        },
+        {
+         "name": "Under",
+         "description": "Justin Herbert",
+         "price": -113,
+         "point": 23.5
+        }
+       ]
+      },
+      {
+       "key": "player_rush_yds_alternate",
+       "last_update": "2027-01-02T19:39:07Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Patrick Mahomes",
+         "price": -260,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Patrick Mahomes",
+         "price": -114,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Patrick Mahomes",
+         "price": 168,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "Patrick Mahomes",
+         "price": 280,
+         "point": 19.5
+        },
+        {
+         "name": "Over",
+         "description": "Patrick Mahomes",
+         "price": 450,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "Patrick Mahomes",
+         "price": 680,
+         "point": 29.5
+        },
+        {
+         "name": "Over",
+         "description": "Omarion Hampton",
+         "price": -1450,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "Omarion Hampton",
+         "price": -750,
+         "point": 29.5
+        },
+        {
+         "name": "Over",
+         "description": "Omarion Hampton",
+         "price": -310,
+         "point": 39.5
+        },
+        {
+         "name": "Over",
+         "description": "Omarion Hampton",
+         "price": -158,
+         "point": 49.5
+        },
+        {
+         "name": "Over",
+         "description": "Omarion Hampton",
+         "price": 116,
+         "point": 59.5
+        },
+        {
+         "name": "Over",
+         "description": "Omarion Hampton",
+         "price": 194,
+         "point": 69.5
+        },
+        {
+         "name": "Over",
+         "description": "Omarion Hampton",
+         "price": 300,
+         "point": 79.5
+        },
+        {
+         "name": "Over",
+         "description": "Omarion Hampton",
+         "price": 430,
+         "point": 89.5
+        },
+        {
+         "name": "Over",
+         "description": "Omarion Hampton",
+         "price": 640,
+         "point": 99.5
+        },
+        {
+         "name": "Over",
+         "description": "Omarion Hampton",
+         "price": 880,
+         "point": 109.5
+        },
+        {
+         "name": "Over",
+         "description": "Omarion Hampton",
+         "price": 1400,
+         "point": 124.5
+        },
+        {
+         "name": "Over",
+         "description": "Emmett Johnson",
+         "price": -600,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Emmett Johnson",
+         "price": -230,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Emmett Johnson",
+         "price": -114,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "Emmett Johnson",
+         "price": 154,
+         "point": 19.5
+        },
+        {
+         "name": "Over",
+         "description": "Emmett Johnson",
+         "price": 230,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "Emmett Johnson",
+         "price": 350,
+         "point": 29.5
+        },
+        {
+         "name": "Over",
+         "description": "Emmett Johnson",
+         "price": 680,
+         "point": 39.5
+        },
+        {
+         "name": "Over",
+         "description": "Justin Herbert",
+         "price": -800,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Justin Herbert",
+         "price": -330,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "Justin Herbert",
+         "price": -180,
+         "point": 19.5
+        },
+        {
+         "name": "Over",
+         "description": "Justin Herbert",
+         "price": -102,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "Justin Herbert",
+         "price": 154,
+         "point": 29.5
+        },
+        {
+         "name": "Over",
+         "description": "Justin Herbert",
+         "price": 320,
+         "point": 39.5
+        },
+        {
+         "name": "Over",
+         "description": "Justin Herbert",
+         "price": 630,
+         "point": 49.5
+        },
+        {
+         "name": "Over",
+         "description": "Justin Herbert",
+         "price": 1000,
+         "point": 59.5
+        },
+        {
+         "name": "Over",
+         "description": "Justin Herbert",
+         "price": 1500,
+         "point": 69.5
+        },
+        {
+         "name": "Over",
+         "description": "Keaton Mitchell",
+         "price": -114,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Keaton Mitchell",
+         "price": 210,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Keaton Mitchell",
+         "price": 390,
+         "point": 14.5
+        },
+        {
+         "name": "Over",
+         "description": "Keaton Mitchell",
+         "price": 640,
+         "point": 19.5
+        },
+        {
+         "name": "Over",
+         "description": "Keaton Mitchell",
+         "price": 880,
+         "point": 24.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenneth Walker III",
+         "price": -700,
+         "point": 49.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenneth Walker III",
+         "price": -360,
+         "point": 59.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenneth Walker III",
+         "price": -225,
+         "point": 69.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenneth Walker III",
+         "price": -138,
+         "point": 79.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenneth Walker III",
+         "price": 114,
+         "point": 89.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenneth Walker III",
+         "price": 168,
+         "point": 99.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenneth Walker III",
+         "price": 235,
+         "point": 109.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenneth Walker III",
+         "price": 400,
+         "point": 124.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenneth Walker III",
+         "price": 880,
+         "point": 149.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenneth Walker III",
+         "price": 1500,
+         "point": 174.5
         }
        ]
       }
