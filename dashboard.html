@@ -140,7 +140,9 @@
 @media(min-width:1000px){
 .tb-duo{grid-template-columns:minmax(0,1fr) 340px;align-items:start}
 .tb-slot{align-self:stretch;min-height:0}
-.tb-slot #slip{position:sticky;top:12px;height:33.333%;min-height:300px;overflow-y:auto}
+.tb-slot{container-type:size;min-height:600px}
+.tb-stick{position:sticky;top:12px}
+.tb-slot #slip{height:33.333cqh;min-height:300px;overflow-y:auto}
 .tb-slot .tb-totals{grid-template-columns:repeat(3,auto);gap:10px;margin:10px 0}.tb-slot .tb-totals b{font-size:18px}
 .tb-slot .tb-step.h,.tb-slot .tb-step .min{display:none}
 .tb-slot .tb-step{grid-template-columns:16px minmax(0,1fr) minmax(0,1fr) 68px;gap:2px 8px;padding:7px 0}
@@ -149,6 +151,13 @@
 .tb-slot .tb-step .tb-more{grid-column:4;grid-row:2;min-height:30px;padding:3px 0}
 #legs .tb-leg{grid-template-columns:22px minmax(0,190px) minmax(130px,1fr) 54px 118px 54px 76px;column-gap:10px}
 }
+.tb-stick{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.tb-go{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.tb-go input{font:inherit;color:inherit;background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);min-height:40px;padding:0 10px;width:110px;flex:1}
+.tb-go button{font:inherit;font-weight:var(--cds-font-weight-medium);background:var(--color-fg);color:var(--color-panel);border:1px solid var(--color-fg);border-radius:var(--cds-radius);min-height:40px;padding:0 16px;cursor:pointer;flex:1;white-space:nowrap}
+.tb-go button:disabled{opacity:.45;cursor:default}
+#track p{margin-top:8px}#track .tb-list{margin-top:10px;padding-top:10px}#track .tb-list:empty{display:none}
+#track .tb-more{flex:none;align-self:start;padding:3px 10px;min-height:32px}
 </style>
 
 <div class="tb">
@@ -188,11 +197,19 @@
         <details class="tb-why"><summary>Why these picks?</summary><p>Each pick is a plus-money leg where our model gives the player a better chance than FanDuel's price does. The open dot is the chance built into FanDuel's odds, and the filled dot is our model's chance, based on his last 10 games, the defense he faces and how the game is expected to go. The shaded bar between the dots is your edge: a +150 leg only has to hit 40% of the time to break even, so if it really hits 50%, you come out ahead over time. Look for a wide bar, then check the matchup and his recent games. The model is still being graded against real results, so treat it as a reason to look closer, not a promise.</p></details>
       </section>
 
-      <div class="tb-slot">
+      <div class="tb-slot"><div class="tb-stick">
       <section class="tb-card" id="slip" data-embeddable>
         <h2>Bet slip</h2>
         <div data-draw="slip" data-source="slate" aria-live="polite"></div>
       </section>
+      <section class="tb-card" id="track">
+        <label class="tb-small" for="fd-price">FanDuel's price for this slip, if you have it</label>
+        <div class="tb-go"><input id="fd-price" inputmode="text" autocomplete="off" placeholder="+450"><button type="button" id="track-go" disabled>Track this bet</button></div>
+        <p class="tb-small" id="t-bad" hidden>Enter the price like +450 or -110, or leave it blank.</p>
+        <p class="tb-small" id="t-fail" hidden>That wasn’t saved. Check that you’re signed in and try again.</p>
+        <p class="tb-small" id="t-dup" hidden>This slip is already tracked.</p>
+        <ul class="tb-list" data-draw="tracked" data-source="tracked" aria-label="Tracked bets for this slate"></ul>
+      </section></div>
       </div>
       </div>
 
@@ -287,7 +304,7 @@ $('f-chance').oninput = (e) => { S.f.chance = +e.target.value; changed(); };
 $('f-form').oninput = (e) => { S.f.form = +e.target.value; changed(); };
 $('f-clear').onclick = () => { S.f = {...NONE, stats: []}; S.sort = 'ev'; changed(); };
 const chip = (text, go) => { const b = el('button', 'tb-chip', text); b.type = 'button'; b.onclick = go; return b; };
-const slipChanged = () => redraw('board', 'sum', 'slip');
+const slipChanged = () => { redraw('board', 'sum', 'slip'); canTrack(); };
 const wait = (box) => { const s = dash.data('slate').status; box.replaceChildren(el('p', 'tb-small', s === 'error' ? 'This part could not load.' : 'Loading')); };
 const redraw = (...n) => n.forEach((x) => dash.draw(x));
 
@@ -382,6 +399,43 @@ dash.draw('sum', (box) => {
   const q = price(legs), a = el('a', '', 'See slip'); a.href = '#slip';
   a.onclick = (e) => { e.preventDefault(); $('slip').scrollIntoView({block: 'start'}); };
   box.replaceChildren(el('b', '', `${legs.length} ${legs.length === 1 ? 'leg' : 'legs'} · ${q.shared ? 'under ' : ''}${q.pays}`), el('span', '', `${small(q.p)} chance`), el('span', '', `take at ${q.fair} or above`), a);
+});
+
+/* Tracked bets: one private row per slip, graded each morning by the tracker task. */
+const SPORT = 'NFL';
+const etDay = (t) => new Intl.DateTimeFormat('en-CA', {timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit'}).format(new Date(t));
+const keyOf = (legs) => legs.map(id).sort().join(' + ');
+const slateDay = (v) => etDay(v.games.reduce((a, g) => (g.start < a ? g.start : a), v.games[0].start));
+function tracked(v) { const d = dash.data('tracked'); return d.status === 'ok' && v && v.games.length ? d.data.filter((t) => t.date === slateDay(v)) : []; }
+function canTrack() {
+  const v = get(), legs = v ? inSlip(v) : [], dup = legs.length > 0 && tracked(v).some((t) => t.key === keyOf(legs));
+  $('track-go').disabled = !legs.length || dup; $('t-dup').hidden = !dup;
+}
+async function store() {
+  const [db, user] = await Promise.all([claude.use('db'), claude.use('user')]);
+  return db.collection(`data/users/${await user.id()}/bets/slips`);
+}
+$('track-go').onclick = async () => {
+  const v = get(), legs = v ? inSlip(v) : [], typed = $('fd-price').value.replace(/[\s,]/g, '').replace(/^\u2212/, '-'), ok = !typed || (/^[+-]?\d{3,7}$/.test(typed) && Math.abs(+typed) >= 100);
+  $('t-bad').hidden = ok; $('t-fail').hidden = true;
+  if (!ok || !legs.length) return;
+  const q = price(legs); $('track-go').disabled = true;
+  const keep = ['player', 'team', 'game', 'stat', 'line', 'odds', 'model', 'implied', 'ev', 'hits3', 'hits5', 'hits', 'games', 'pos', 'defense', 'allowed_rank', 'trust'];
+  try {
+    await (await store()).add({sport: SPORT, date: slateDay(v), tracked_at: new Date().toISOString(), key: keyOf(legs), count: legs.length, model: q.p, fair: q.fair, max_price: q.pays, same_game: q.shared,
+      fd_price: typed ? +typed : null, legs: JSON.stringify(legs.map((l) => Object.fromEntries(keep.map((k) => [k, l[k] ?? null]))))});
+    $('fd-price').value = '';
+  } catch { $('t-fail').hidden = false; canTrack(); }
+};
+dash.draw('tracked', (box) => {
+  box.replaceChildren(...tracked(get()).map((t) => {
+    const li = el('li'), w = el('span', '', `Tracked: ${t.count} ${+t.count === 1 ? 'leg' : 'legs'}${t.fd_price ? ' at ' + us(+t.fd_price) : ''}`), b = el('button', 'tb-more', 'Remove');
+    w.append(el('small', '', JSON.parse(t.legs).map((l) => `${l.player} ${l.line}`).join(', ')));
+    b.type = 'button'; b.setAttribute('aria-label', 'Remove this tracked bet');
+    b.onclick = async () => { b.disabled = true; try { await (await store()).doc(t.id).delete(); } catch { b.disabled = false; $('t-fail').hidden = false; } };
+    li.append(w, b); return li;
+  }));
+  canTrack();
 });
 
 /* One row per leg, in the order added, with the whole slip's price and chance after that leg. */
