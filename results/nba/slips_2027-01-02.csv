@@ -1,0 +1,5 @@
+date,game,player,player_id,team,market,line,odds,model,source
+2027-01-02,BOS @ POR,Jrue Holiday,3995,POR,3pm,3+,200,0.399,auto
+2027-01-02,BOS @ POR,Ja Morant,4279888,POR,pts,20+,320,0.359,auto
+2027-01-02,BOS @ POR,Toumani Camara,4431736,POR,3pm,4+,200,0.417,auto
+2027-01-02,BOS @ POR,Jordan Walsh,4683689,BOS,3pm,2+,280,0.397,auto
